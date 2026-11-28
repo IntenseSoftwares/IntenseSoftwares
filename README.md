@@ -4,7 +4,10 @@
 
 This repository hosts the static GitHub Pages site for Intense Softwares.
 
-- Website: https://intensesoftwares.github.io/
-- KMV Notice Board: https://intensesoftwares.github.io/kmv-notice-board/
-- Privacy Policy: https://intensesoftwares.github.io/privacy/
-- Support: https://intensesoftwares.github.io/support/
+- Website: https://intensesoftwares.github.io/IntenseSoftwares/
+- KMV Notice Board: https://intensesoftwares.github.io/IntenseSoftwares/kmv-notice-board/
+- KMV Notice Board Privacy: https://intensesoftwares.github.io/IntenseSoftwares/kmv-notice-board/privacy/
+- Paint 2D: https://intensesoftwares.github.io/IntenseSoftwares/paint-2d/
+- Paint 2D Privacy: https://intensesoftwares.github.io/IntenseSoftwares/paint-2d/privacy/
+- Paint 2D Terms: https://intensesoftwares.github.io/IntenseSoftwares/paint-2d/terms/
+- KMV Notice Board Support: https://intensesoftwares.github.io/IntenseSoftwares/support/

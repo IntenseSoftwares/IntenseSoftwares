@@ -116,18 +116,6 @@ button {
   white-space: nowrap;
 }
 
-.brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.7rem;
-  color: var(--text);
-  font-size: 1rem;
-  font-weight: 760;
-  letter-spacing: -0.025em;
-  text-decoration: none;
-  white-space: nowrap;
-}
-
 .brand-name {
   display: inline-flex;
   align-items: center;
@@ -432,15 +420,13 @@ h3 {
   font-weight: 780;
 }
 
-.phone-title span {
-  display: grid;
-  width: 1.6rem;
-  height: 1.6rem;
-  place-items: center;
-  color: #fff;
-  background: var(--accent);
-  border-radius: 0.45rem;
-  font-size: 0.53rem;
+.phone-logo {
+  display: block;
+  width: 2rem;
+  height: 2rem;
+  flex: 0 0 auto;
+  object-fit: contain;
+  border-radius: 0.35rem;
 }
 
 .phone-label {
@@ -508,9 +494,16 @@ h3 {
   color: var(--muted);
 }
 
+.app-grid {
+  display: grid;
+  gap: 1.15rem;
+}
+
 .app-card {
   display: grid;
-  gap: 1.5rem;
+  grid-template-columns: 3.65rem minmax(0, 1fr);
+  align-items: start;
+  gap: 1.1rem;
   padding: clamp(1.35rem, 4vw, 2.15rem);
   background: var(--surface);
   border: 1px solid var(--border);
@@ -518,18 +511,32 @@ h3 {
   box-shadow: var(--shadow);
 }
 
-.app-card-icon {
-  display: grid;
-  width: 3.6rem;
-  height: 3.6rem;
-  place-items: center;
-  color: #fff;
-  background: var(--accent);
-  border-radius: 1rem;
-  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 22%);
-  font-size: 1rem;
-  font-weight: 800;
-  letter-spacing: -0.08em;
+.app-card-logo {
+  display: block;
+  width: 3.65rem;
+  aspect-ratio: 1;
+  padding: 0.12rem;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 0.9rem;
+}
+
+.app-card-logo.paint-logo {
+  padding: 0.22rem;
+}
+
+.platform-label {
+  margin: 0 0 0.35rem;
+  color: var(--accent-strong);
+  font-size: 0.75rem;
+  font-weight: 760;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.app-card h3 {
+  margin-bottom: 0.7rem;
 }
 
 .app-card p {
@@ -635,6 +642,91 @@ h3 {
 
 .page-hero .lede {
   max-width: 65ch;
+}
+
+.product-logo-wrap {
+  display: grid;
+  width: clamp(8rem, 18vw, 11rem);
+  aspect-ratio: 1;
+  place-items: center;
+  margin: 0 0 1.5rem;
+  padding: 0.5rem;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.product-logo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.paint-preview {
+  max-width: 34rem;
+}
+
+.paint-window {
+  overflow: hidden;
+  background: #f1f3f8;
+  border: 1px solid #d3d9e5;
+  border-radius: 1rem;
+  box-shadow: 0 25px 55px rgb(25 36 63 / 18%);
+}
+
+.paint-window-bar {
+  display: flex;
+  min-height: 2.8rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.55rem 0.85rem;
+  color: #30394d;
+  background: #e8ebf2;
+  border-bottom: 1px solid #d3d9e5;
+  font-size: 0.82rem;
+  font-weight: 650;
+}
+
+.paint-window-controls {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.paint-window-controls span {
+  width: 0.6rem;
+  height: 0.6rem;
+  background: #b8c0ce;
+  border-radius: 50%;
+}
+
+.paint-canvas {
+  display: grid;
+  min-height: 17rem;
+  place-items: center;
+  margin: 0.9rem;
+  padding: 1rem;
+  background: #fff;
+  border: 1px solid #e0e5ed;
+}
+
+.paint-canvas svg {
+  width: min(100%, 17rem);
+  height: auto;
+}
+
+.policy-app-logo {
+  display: block;
+  width: 3.5rem;
+  height: 3.5rem;
+  margin-bottom: 1rem;
+  padding: 0.12rem;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 0.8rem;
 }
 
 .kicker {
@@ -803,6 +895,7 @@ h3 {
   border-top: 1px solid rgb(255 255 255 / 13%);
   color: #98a8c9;
   font-size: 0.84rem;
+  text-align: center;
 }
 
 @media (min-width: 700px) {
@@ -831,13 +924,8 @@ h3 {
     gap: clamp(3rem, 8vw, 7rem);
   }
 
-  .app-card {
-    grid-template-columns: auto minmax(0, 1fr);
-  }
-
-  .app-card .actions,
-  .app-card .feature-list {
-    grid-column: 2;
+  .app-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .split-grid {
