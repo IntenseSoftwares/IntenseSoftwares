@@ -25,7 +25,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="../" aria-label="Intense Softwares home">
-        <img class="brand-logo" src="../assets/logo.png" alt="">
+        <img class="brand-logo" data-brand-logo data-logo-light="../assets/logo.png" data-logo-dark="../assets/logowhite.png" src="../assets/logo.png" alt="">
         <span class="brand-name"><span>Intense</span><span>Softwares</span></span>
       </a>
       <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false"
@@ -39,6 +39,7 @@
         <ul>
           <li><a href="../">Home</a></li>
           <li><a href="../#apps">Apps</a></li>
+          <li><a href="https://github.com/IntenseSoftwares">GitHub</a></li>
           <li><a href="../support/">Support</a></li>
         </ul>
       </nav>
@@ -46,46 +47,45 @@
   </header>
 
   <main id="main-content">
-    <section class="page-hero" aria-labelledby="page-title">
-      <div class="container hero-grid">
-        <div>
-          <div class="product-logo-wrap">
-            <img class="product-logo" src="assets/logo.png" alt="Paint 2D application logo">
+    <section class="page-hero paint-hero" aria-labelledby="page-title">
+      <div class="container">
+        <div class="paint-hero-copy">
+          <div>
+            <div class="product-logo-wrap">
+              <img class="product-logo" src="assets/logo.png" alt="Paint 2D application logo">
+            </div>
+            <p class="eyebrow">Windows 2D image editor</p>
+            <p class="kicker">Developed by Intense Softwares</p>
+            <h1 id="page-title">Paint 2D</h1>
+            <p class="lede">A focused Windows workspace for drawing, image editing and transparent artwork, with a collection of brushes, shapes, selections and canvas tools.</p>
           </div>
-          <p class="eyebrow">Windows drawing application</p>
-          <p class="kicker">Developed by Intense Softwares</p>
-          <h1 id="page-title">Paint 2D</h1>
-          <p class="lede">
-            A lightweight drawing application for Windows, focused entirely on 2D work.
-            It takes inspiration from the simplicity of Paint 3D while leaving 3D modelling out of scope.
-          </p>
-          <p class="notice">
-            Paint 2D is an independent application. It is not affiliated with, sponsored by or endorsed by Microsoft Corporation.
-          </p>
-          <div class="actions">
+          <div>
+            <p class="notice"><strong>Independent application:</strong> Paint 2D is not affiliated with, sponsored by or endorsed by Microsoft Corporation. It focuses on 2D image work and does not include 3D modelling or AI-powered editing or generation.</p>
+            <div class="actions">
             <ms-store-badge productid="9n5748t4c8bj" window-mode="full" theme="auto" size="large" language="en-in"
               animation="on"></ms-store-badge>
+            </div>
           </div>
         </div>
 
-        <div class="app-preview paint-preview" role="img"
-          aria-label="Conceptual preview of a Paint 2D window with a simple two-dimensional drawing">
-          <div class="paint-window" aria-hidden="true">
-            <div class="paint-window-bar">
-              <span>Paint 2D</span>
-              <span class="paint-window-controls"><span></span><span></span><span></span></span>
-            </div>
-            <div class="paint-canvas">
-              <svg viewBox="0 0 300 220" aria-hidden="true">
-                <path d="M35 167c31-59 64-77 93-47 24 24 45 18 72-29 19-33 42-40 69-21v100H35z" fill="#dfe8ff"></path>
-                <path d="M39 164c34-53 61-68 87-42 23 23 48 13 72-32 19-34 41-38 66-20" fill="none" stroke="#3159cf" stroke-linecap="round" stroke-width="10"></path>
-                <circle cx="205" cy="61" r="22" fill="#ffc85a"></circle>
-                <path d="M66 175h176" stroke="#e7ebf3" stroke-linecap="round" stroke-width="3"></path>
-              </svg>
-            </div>
-          </div>
-          <p class="preview-caption">Conceptual preview, not a screenshot of the application.</p>
+        <div class="paint-showcase">
+          <figure class="paint-showcase-main">
+            <img src="assets/paint-showcase-main.webp" alt="Paint 2D showing brush tools, an eraser, color controls and a transparent canvas with a hand-drawn image and Earth artwork" width="1600" height="875" fetchpriority="high">
+          </figure>
+          <figure class="paint-detail paint-detail-selection">
+            <img src="assets/paint-showcase-selection.webp" alt="Freeform selection outline and transform handles around a bird image" width="340" height="660" loading="lazy">
+            <figcaption>Freeform selection &amp; transforms</figcaption>
+          </figure>
+          <figure class="paint-detail paint-detail-crop">
+            <img src="assets/paint-showcase-crop.webp" alt="Crop workspace showing a pair of image crops and adjustable framing handles" width="1150" height="605" loading="lazy">
+            <figcaption>Crop and frame images</figcaption>
+          </figure>
+          <figure class="paint-detail paint-detail-text">
+            <img src="assets/paint-showcase-text.webp" alt="Text controls for font, size, rotation, formatting and color" width="300" height="505" loading="lazy">
+            <figcaption>Text, color &amp; alignment</figcaption>
+          </figure>
         </div>
+        <p class="paint-showcase-caption">A look at the real Paint 2D workspace and editing tools.</p>
       </div>
     </section>
 
@@ -96,12 +96,8 @@
           <h2 id="about-title">A simple place for 2D drawing.</h2>
         </div>
         <div>
-          <p class="lede">
-            Paint 2D is being developed as a straightforward Windows drawing application. Its inspiration is the
-            simplicity and accessibility associated with the discontinued Paint 3D experience, with a clear focus on
-            two-dimensional work.
-          </p>
-          <p>It does not attempt to recreate Paint 3D's 3D modelling functionality and is not a Microsoft product.</p>
+          <p class="lede">Paint 2D is a focused Windows image editor for everyday 2D drawing and image adjustments. Its tools cover freehand painting, shapes, text, selection and cropping, with options for transparent canvases and common image formats.</p>
+          <p>It is an independent application. It does not include 3D modelling or AI-powered editing and generation features.</p>
         </div>
       </div>
     </section>
@@ -111,23 +107,34 @@
         <div class="section-heading">
           <p class="eyebrow">Product scope</p>
           <h2 id="scope-title">Focused on what is established.</h2>
-          <p>Paint 2D is a Windows application for 2D drawing. Detailed tool and file-format information will be added when confirmed.</p>
+          <p>Explore the tools and file handling available in the current application.</p>
         </div>
-        <div class="info-grid">
-          <article class="info-card">
-            <div class="info-card-icon" aria-hidden="true">2D</div>
-            <h3>Two-dimensional work</h3>
-            <p>The application is focused on drawing in two dimensions.</p>
+        <div class="feature-detail-grid">
+          <article class="feature-detail-card">
+            <h3>Workspace, brushes &amp; colour</h3>
+            <p>Move between Select, Crop, Brushes, Shapes, Text and Canvas. Choose from ten brush styles and adjust colour, thickness and opacity.</p>
+            <ul class="feature-chip-list" aria-label="Brush styles and colour tools">
+              <li>Pencil</li><li>Pen</li><li>Marker</li><li>Calligraphy Pen</li><li>Flat Brush</li><li>Oil Brush</li><li>Watercolor</li><li>Crayon</li><li>Spray Paint</li><li>Pixel Brush</li><li>Eraser</li><li>Paint Bucket</li><li>Eyedropper</li>
+            </ul>
           </article>
-          <article class="info-card">
-            <div class="info-card-icon" aria-hidden="true">PC</div>
-            <h3>For Windows</h3>
-            <p>Paint 2D is being developed as a Windows desktop application.</p>
+          <article class="feature-detail-card">
+            <h3>Select &amp; edit</h3>
+            <p>Use rectangular or freeform selection to isolate artwork, then move, resize or rotate it. Cut, copy, paste and delete selected content.</p>
           </article>
-          <article class="info-card">
-            <div class="info-card-icon" aria-hidden="true">—</div>
-            <h3>No 3D modelling</h3>
-            <p>Its scope does not include Paint 3D's additional 3D modelling functionality.</p>
+          <article class="feature-detail-card">
+            <h3>Crop &amp; shape</h3>
+            <p>Crop freely or choose a preset ratio. Draw with 25 shape types, including lines, curves, ellipses, rectangles, polygons, arrows, stars and symbols.</p>
+            <ul class="feature-chip-list" aria-label="Crop aspect-ratio presets and shape controls">
+              <li>16:9</li><li>5:3</li><li>3:2</li><li>4:3</li><li>1:1</li><li>9:16</li><li>Stroke</li><li>Fill</li><li>Thickness</li><li>Opacity</li>
+            </ul>
+          </article>
+          <article class="feature-detail-card">
+            <h3>Text &amp; canvas</h3>
+            <p>Choose a system font, font size and text color, then add a background fill or rotation. Resize and rotate the canvas, flip it horizontally or vertically, and work with transparency and image alpha.</p>
+          </article>
+          <article class="feature-detail-card">
+            <h3>Files &amp; workflow</h3>
+            <p>Open PNG, JPEG, BMP, GIF, TIFF and WebP. Save or export PNG, JPEG, BMP, GIF and TIFF. Undo, redo, zoom, reopen recent files and print.</p>
           </article>
         </div>
       </div>
@@ -163,19 +170,19 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div>
-          <div class="footer-brand">
-            <img class="brand-logo" src="../assets/logowhite.png" alt="">
-            <span class="brand-name"><span>Intense</span><span>Softwares</span></span>
-          </div>
-        </div>
+        <a class="footer-brand" href="../" aria-label="Intense Softwares home">
+          <img class="brand-logo" data-brand-logo data-logo-light="../assets/logo.png" data-logo-dark="../assets/logowhite.png" src="../assets/logo.png" alt="">
+          <span class="brand-name"><span>Intense</span><span>Softwares</span></span>
+        </a>
         <p class="footer-note">Independent software and applications for Android and Windows.</p>
       </div>
       <nav class="footer-links" aria-label="Footer navigation">
-        <a href="../">Intense Softwares home</a>
-        <a href="privacy/">Paint 2D Privacy</a>
-        <a href="terms/">Paint 2D Terms</a>
-        <a href="mailto:contact.intensenetwork@gmail.com">Contact via Email</a>
+        <a href="../">Home</a>
+        <a href="../#apps">Apps</a>
+        <a href="https://github.com/IntenseSoftwares">GitHub</a>
+        <a href="../support/">Support</a>
+        <a href="../privacy/">Privacy Policy</a>
+        <a href="../terms/">Terms &amp; Conditions</a>
       </nav>
     </div>
     <p class="footer-bottom">© <span data-current-year>2026</span> Intense Softwares.</p>
