@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Intense Media Downloader (IMD) Master Icon — Intense Softwares -->
+  <rect x="32" y="32" width="960" height="960" rx="208" ry="208" fill="#111827" />
+  <rect x="44" y="44" width="936" height="936" rx="196" ry="196" fill="none" stroke="#364E80" stroke-width="24" />
+  <!-- M with trimmed vertical sides forming a crisp downward arrowhead -->
+  <polygon points="142,344 226,344 226,502 322,608 418,502 418,344 502,344 502,542 322,746 142,542" fill="#F5F7FC" />
+  <!-- I vertical shaft descending into the M arrowhead valley -->
+  <polygon points="282,258 362,258 362,514 322,558 282,514" fill="#4F76FF" />
+  <!-- D balanced beside the I+M monogram -->
+  <path d="M 558 258 L 650 258 A 249 249 0 0 1 650 756 L 558 756 Z M 644 346 L 644 668 L 650 668 A 161 161 0 0 0 650 346 Z" fill="#F5F7FC" fill-rule="evenodd" />
+</svg>

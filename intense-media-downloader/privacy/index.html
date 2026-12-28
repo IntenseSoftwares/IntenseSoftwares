@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Privacy Policy for Intense Media Downloader by Intense Softwares: local SQLite storage, no telemetry, optional cookies, and direct third-party network requests.">
+  <meta name="theme-color" content="#3159cf">
+  <link rel="canonical" href="https://intensesoftwares.github.io/IntenseSoftwares/intense-media-downloader/privacy/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Intense Media Downloader Privacy Policy">
+  <meta property="og:description"
+    content="Learn how Intense Media Downloader handles local settings, SQLite storage, Telegram exports, optional cookies and network requests.">
+  <meta property="og:url" content="https://intensesoftwares.github.io/IntenseSoftwares/intense-media-downloader/privacy/">
+  <title>Privacy Policy — Intense Media Downloader | Intense Softwares</title>
+  <link rel="icon" href="../assets/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../" aria-label="Intense Softwares home">
+        <img class="brand-logo" data-brand-logo data-logo-light="../../assets/logo.png" data-logo-dark="../../assets/logowhite.png" src="../../assets/logo.png" alt="">
+        <span class="brand-name"><span>Intense</span><span>Softwares</span></span>
+      </a>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false"
+        aria-controls="site-navigation" aria-label="Toggle navigation">
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-linecap="round"
+            stroke-width="2"></path>
+        </svg>
+      </button>
+      <nav class="site-nav" id="site-navigation" data-site-nav data-open="false" aria-label="Primary navigation">
+        <ul>
+          <li><a href="../../">Home</a></li>
+          <li><a href="../../#apps">Apps</a></li>
+          <li><a href="https://github.com/IntenseSoftwares">GitHub</a></li>
+          <li><a href="../../support/">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <img class="policy-app-logo imd-logo" src="../assets/imd-icon.svg" alt="Intense Media Downloader application icon" width="56" height="56">
+        <p class="eyebrow">Intense Media Downloader for Windows</p>
+        <h1 id="page-title">Privacy Policy</h1>
+        <p class="lede">Intense Media Downloader runs locally without analytics, telemetry, user accounts or developer-operated data collection servers. It makes direct network requests from your device to the external services and update sources described below.</p>
+        <p class="kicker">Last updated: 29 December 2026</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container policy-layout">
+        <aside class="policy-nav" aria-label="Privacy policy sections">
+          <h2>In this policy</h2>
+          <ol>
+            <li><a href="#telemetry">No telemetry or developer collection</a></li>
+            <li><a href="#local-storage">Local settings, history &amp; SQLite</a></li>
+            <li><a href="#cookies">Optional cookie profiles</a></li>
+            <li><a href="#clipboard">Clipboard access</a></li>
+            <li><a href="#telegram">Telegram exports &amp; bulk imports</a></li>
+            <li><a href="#network">Network requests</a></li>
+            <li><a href="#dependencies">Dependencies &amp; app updates</a></li>
+            <li><a href="#third-parties">Third-party policies</a></li>
+            <li><a href="#changes">Policy changes</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ol>
+        </aside>
+
+        <article class="policy-content">
+          <section id="telemetry">
+            <h2>1. No telemetry or developer-operated data collection</h2>
+            <p>Intense Media Downloader does not include analytics, advertising SDKs, telemetry, crash reporting or cloud accounts. Intense Softwares does not operate a backend server that receives your usage history, downloaded media, imported files, settings, cookies or credentials.</p>
+          </section>
+
+          <section id="local-storage">
+            <h2>2. Local settings, history and SQLite storage</h2>
+            <p>Application state is stored locally on your Windows device inside <code>%APPDATA%\Intense Media Downloader</code>. This includes:</p>
+            <ul>
+              <li>Application preferences in <code>settings.json</code>.</li>
+              <li>Download history, session manifests, persistent queue state, bulk import link metadata, library scan results, cached collection/release metadata and diagnostic logs in the local SQLite database (<code>intense_media.db</code>).</li>
+              <li>Downloaded artwork cache, temporary working files, migration backups and managed external tool binaries.</li>
+            </ul>
+            <p>Removing entries from Downloads, History, Failed or Import History only deletes local database records. Files already saved to your chosen output folder are not deleted unless you explicitly confirm file deletion inside the app.</p>
+          </section>
+
+          <section id="cookies">
+            <h2>3. Optional cookie profiles</h2>
+            <p>Cookie profiles are optional and not configured by default. If you choose to import a <code>cookies.txt</code> or JSON cookie export for a compatible non-Spotify provider:</p>
+            <ul>
+              <li>Cookies are stored locally inside the application data directory only.</li>
+              <li>Cookies for Spotify domains (<code>spotify.com</code>, <code>scdn.co</code>) are automatically stripped on import and are never sent to Spotify hosts.</li>
+              <li>Raw cookie values are never displayed in the user interface, written to application logs or uploaded to Intense Softwares.</li>
+              <li>You can verify or remove imported cookie profiles at any time in Settings.</li>
+            </ul>
+          </section>
+
+          <section id="clipboard">
+            <h2>4. Clipboard access</h2>
+            <p>Automatic clipboard monitoring is turned off by default. Clicking a <strong>Paste</strong> button reads plain text from your Windows clipboard locally only at that moment. If you explicitly opt into clipboard link monitoring after reviewing the in-app consent dialog, the app checks copied text locally when you return to the window solely to detect supported Spotify, YouTube or direct media links. Clipboard contents are never uploaded, logged or kept in a clipboard history.</p>
+          </section>
+
+          <section id="telegram">
+            <h2>5. Telegram exports and bulk imports</h2>
+            <p>Telegram Desktop exports (<code>.zip</code> archives, extracted HTML folders and JSON files), CSV/text files and pasted paragraphs are processed strictly locally. ZIP archives are read directly in memory without extracting files to disk, and exported JavaScript, CSS, images or attachments are ignored and never executed.</p>
+            <p>Only extracted link metadata (URL, provider, type, title, optional message date and status) is saved in the local SQLite import history—not complete Telegram conversations. You can clear Import History independently of your download history and saved media files.</p>
+          </section>
+
+          <section id="network">
+            <h2>6. Network requests</h2>
+            <p>Because Intense Media Downloader retrieves media metadata, downloads content, enriches tags and checks for updates, your device connects directly to third-party services over the internet (or through an optional HTTP/SOCKS proxy you configure). Depending on the features you use, requests may be made to:</p>
+            <ul>
+              <li><strong>Spotify</strong> (<code>open.spotify.com</code>, <code>spotify.link</code>, <code>i.scdn.co</code>) for public metadata and cover artwork without API keys, login or cookies.</li>
+              <li><strong>YouTube &amp; YouTube Music</strong> (<code>www.youtube.com</code>, <code>music.youtube.com</code>, <code>youtu.be</code>, <code>i.ytimg.com</code>, <code>yt3.googleusercontent.com</code>) for resolving tracks, playlists, channel releases, formats, artwork and media streams.</li>
+              <li><strong>Metadata &amp; artwork providers</strong> (when enabled in Settings): MusicBrainz (<code>musicbrainz.org</code>), Cover Art Archive (<code>coverartarchive.org</code>) and iTunes Search (<code>itunes.apple.com</code>).</li>
+              <li><strong>Direct &amp; HLS URLs</strong> that you explicitly enter in M3U8 &amp; Direct Downloads.</li>
+              <li><strong>GitHub</strong> (<code>api.github.com</code> and <code>github.com</code>) for application and external tool update checks and downloads.</li>
+            </ul>
+          </section>
+
+          <section id="dependencies">
+            <h2>7. Dependency checks and application updates</h2>
+            <p>When enabled, Intense Media Downloader checks GitHub Releases for updates to:</p>
+            <ul>
+              <li><strong>External media tools:</strong> <code>yt-dlp</code> (stable or nightly channel from <code>yt-dlp/yt-dlp</code> or <code>yt-dlp/yt-dlp-nightly-builds</code>), <code>Deno</code> (<code>denoland/deno</code>) and <code>FFmpeg</code>/<code>FFprobe</code> (<code>BtbN/FFmpeg-Builds</code>, plus the optional <code>IntenseSoftwares/Intense-Projects-Libraries</code> fallback when enabled). Release version and HTTP caching headers (<code>ETag</code> / <code>Last-Modified</code>) are cached locally in SQLite. Downloaded tool archives are verified against published SHA-256 checksums before replacing existing binaries.</li>
+              <li><strong>Application updates:</strong> Checks <code>IntenseSoftwares/IntenseMediaDownloader</code> Releases (<code>latest.json</code>) and verifies installer signatures using Tauri’s Ed25519 updater key before installing.</li>
+            </ul>
+          </section>
+
+          <section id="third-parties">
+            <h2>8. Third-party terms and privacy policies</h2>
+            <p>When Intense Media Downloader connects to Spotify, YouTube, YouTube Music, GitHub, MusicBrainz, Cover Art Archive, iTunes Search or any direct download host you supply, those services receive standard network request data (such as your IP address and requested URL) and handle it under their own terms and privacy policies. Intense Softwares does not control third-party services.</p>
+          </section>
+
+          <section id="changes">
+            <h2>9. Changes to this policy</h2>
+            <p>This policy may be updated when Intense Media Downloader’s behavior or privacy practices change. The date at the top of this page will be revised whenever updates are published.</p>
+          </section>
+
+          <section id="contact">
+            <h2>10. Contact</h2>
+            <p>For privacy-related questions, contact Intense Softwares at <a href="mailto:contact.intensenetwork@gmail.com">contact.intensenetwork@gmail.com</a>.</p>
+            <p>Visit the <a href="../">Intense Media Downloader product page</a> or return to the <a href="../../">Intense Softwares homepage</a>.</p>
+          </section>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <a class="footer-brand" href="../../" aria-label="Intense Softwares home">
+          <img class="brand-logo" data-brand-logo data-logo-light="../../assets/logo.png" data-logo-dark="../../assets/logowhite.png" src="../../assets/logo.png" alt="">
+          <span class="brand-name"><span>Intense</span><span>Softwares</span></span>
+        </a>
+        <p class="footer-note">Independent software and applications for Android and Windows.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="../../">Home</a>
+        <a href="../../#apps">Apps</a>
+        <a href="https://github.com/IntenseSoftwares">GitHub</a>
+        <a href="../../support/">Support</a>
+        <a href="../../privacy/">Privacy Policy</a>
+        <a href="../../terms/">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+    <p class="footer-bottom">© <span data-current-year>2026</span> Intense Softwares.</p>
+  </footer>
+</body>
+
+</html>

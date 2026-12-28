@@ -12,4 +12,9 @@ This repository hosts the static GitHub Pages site for Intense Softwares.
 - Paint 2D: https://intensesoftwares.github.io/IntenseSoftwares/paint-2d/
 - Paint 2D Privacy: https://intensesoftwares.github.io/IntenseSoftwares/paint-2d/privacy/
 - Paint 2D Terms: https://intensesoftwares.github.io/IntenseSoftwares/paint-2d/terms/
+- Intense Media Downloader: https://intensesoftwares.github.io/IntenseSoftwares/intense-media-downloader/
+- Intense Media Downloader Privacy: https://intensesoftwares.github.io/IntenseSoftwares/intense-media-downloader/privacy/
+- Intense Media Downloader Terms: https://intensesoftwares.github.io/IntenseSoftwares/intense-media-downloader/terms/
+- Intense Media Downloader Repository: https://github.com/IntenseSoftwares/IntenseMediaDownloader
+- Intense Media Downloader Latest Release: https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest
 - KMV Notice Board Support: https://intensesoftwares.github.io/IntenseSoftwares/support/
