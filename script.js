@@ -90,4 +90,82 @@
   document.querySelectorAll('[data-current-year]').forEach((element) => {
     element.textContent = String(new Date().getFullYear());
   });
+
+  // Dynamically populate latest GitHub Release versions for elements marked with
+  // `data-gh-release-version="owner/repo"` so the website never needs manual version edits.
+  const versionEls = [...document.querySelectorAll('[data-gh-release-version]')];
+  if (versionEls.length) {
+    const CACHE_TTL_MS = 15 * 60 * 1000;
+    const REPO_RE = /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/;
+    const normalizeTag = (raw) => {
+      if (typeof raw !== 'string') return '';
+      const clean = raw.trim();
+      if (!clean) return '';
+      return /^\d/.test(clean) ? `v${clean}` : clean;
+    };
+
+    const readCache = (repo) => {
+      const key = `gh-latest-release:${repo}`;
+      try {
+        const raw = localStorage.getItem(key);
+        if (!raw) return null;
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed.tag === 'string' && typeof parsed.ts === 'number') {
+          return parsed;
+        }
+      } catch {
+        // Ignore storage errors (private mode / blocked storage).
+      }
+      return null;
+    };
+
+    const writeCache = (repo, tag) => {
+      const key = `gh-latest-release:${repo}`;
+      try {
+        localStorage.setItem(key, JSON.stringify({ tag, ts: Date.now() }));
+      } catch {
+        // Ignore storage errors.
+      }
+    };
+
+    const applyVersion = (repo, tag) => {
+      if (!tag) return;
+      versionEls.forEach((el) => {
+        if ((el.dataset.ghReleaseVersion || '').trim() !== repo) return;
+        const prefix = el.dataset.ghPrefix || '';
+        const suffix = el.dataset.ghSuffix || '';
+        el.textContent = `${prefix}${tag}${suffix}`;
+        el.dataset.ghResolved = 'true';
+      });
+    };
+
+    const byRepo = new Set();
+    versionEls.forEach((el) => {
+      const repo = (el.dataset.ghReleaseVersion || '').trim();
+      if (REPO_RE.test(repo)) byRepo.add(repo);
+    });
+
+    byRepo.forEach((repo) => {
+      const cached = readCache(repo);
+      if (cached && cached.tag) {
+        applyVersion(repo, cached.tag);
+        if (Date.now() - cached.ts < CACHE_TTL_MS) return;
+      }
+
+      fetch(`https://api.github.com/repos/${repo}/releases/latest`, {
+        headers: { Accept: 'application/vnd.github+json' },
+      })
+        .then((res) => (res.ok ? res.json() : null))
+        .then((data) => {
+          const tag = normalizeTag(data && data.tag_name);
+          if (tag) {
+            writeCache(repo, tag);
+            applyVersion(repo, tag);
+          }
+        })
+        .catch(() => {
+          // Keep cached value or graceful static fallback text when offline/rate-limited.
+        });
+    });
+  }
 })();
