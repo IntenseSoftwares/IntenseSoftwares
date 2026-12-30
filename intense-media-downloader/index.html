@@ -5,13 +5,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description"
-    content="Intense Media Downloader is a Windows desktop application by Intense Softwares for Spotify, YouTube Music, YouTube, public Instagram/Threads/Facebook posts, Telegram bulk-link imports, M3U8/direct downloads, and Universal downloading & local format conversion.">
+    content="Free, open-source Windows desktop media downloader and converter with no ads and no telemetry. Supports Spotify, YouTube Music, YouTube, public Instagram/Threads/Facebook posts, Telegram bulk imports, M3U8/direct downloads, and local format conversion.">
   <meta name="theme-color" content="#3159cf">
   <link rel="canonical" href="https://intensesoftwares.github.io/IntenseSoftwares/intense-media-downloader/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Intense Media Downloader — Windows Desktop Application">
+  <meta property="og:title" content="Intense Media Downloader — Free, Open-Source Windows Media Downloader">
   <meta property="og:description"
-    content="An all-in-one Windows media downloader and universal converter for Spotify, YouTube Music, YouTube, direct URLs, webpages, M3U8 streams, images, audio, video, documents and archives.">
+    content="Free, open-source Windows desktop media downloader and local converter with no ads and no telemetry. Spotify, YouTube Music, YouTube, public social media, M3U8 streams, bulk imports, and local conversion.">
   <meta property="og:url" content="https://intensesoftwares.github.io/IntenseSoftwares/intense-media-downloader/">
   <title>Intense Media Downloader — Windows Desktop Application | Intense Softwares</title>
   <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
@@ -52,10 +52,10 @@
           <div class="product-logo-wrap imd-logo-wrap">
             <img class="product-logo" src="assets/imd-icon.svg" alt="Intense Media Downloader application icon" width="176" height="176">
           </div>
-          <p class="eyebrow">Windows desktop application</p>
-          <p class="kicker">Developed by Intense Softwares</p>
+          <p class="eyebrow">Free · Open Source · No Ads · No Telemetry</p>
+          <p class="kicker">Windows desktop application by Intense Softwares</p>
           <h1 id="page-title">Intense Media Downloader</h1>
-          <p class="lede">An all-in-one Windows media downloader and universal converter featuring Music &amp; Video (Spotify, YouTube Music &amp; YouTube), public Instagram, Threads &amp; Facebook downloads, universal Bulk Import, webpage extraction, M3U8 streams, local file conversion, unified Downloads activity (Active, Completed &amp; All), Failed diagnostics, Music Library scanning, and detailed top-to-bottom guided tutorials.</p>
+          <p class="lede">A free, open-source Windows media downloader and local converter with no ads, no telemetry, and no account required. Supports Spotify, YouTube Music, YouTube, public Instagram, Threads &amp; Facebook posts, Telegram bulk imports, direct HTTP/HTTPS downloads, M3U8/HLS streams, and local format conversion.</p>
           <div class="actions">
             <a class="button button-primary" href="#downloads">
               Download for Windows
@@ -77,20 +77,20 @@
           <h2>At a glance</h2>
           <dl class="imd-facts">
             <div>
+              <dt>Cost &amp; license</dt>
+              <dd>Free &amp; open source (MIT Attribution)</dd>
+            </div>
+            <div>
+              <dt>Ads &amp; telemetry</dt>
+              <dd>None — local SQLite storage, no accounts</dd>
+            </div>
+            <div>
               <dt>Platform</dt>
               <dd>Windows 10 &amp; Windows 11 (x64)</dd>
             </div>
             <div>
               <dt>Latest release</dt>
               <dd><span data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">Latest release</span> (GitHub Releases)</dd>
-            </div>
-            <div>
-              <dt>Spotify API keys</dt>
-              <dd>Not required</dd>
-            </div>
-            <div>
-              <dt>Storage &amp; privacy</dt>
-              <dd>Local SQLite database, no telemetry</dd>
             </div>
             <div>
               <dt>External media tools</dt>
@@ -114,60 +114,63 @@
         </div>
         <div class="feature-detail-grid">
           <article class="feature-detail-card">
-            <h3>1. Music &amp; Video (Spotify, YouTube &amp; YouTube Music)</h3>
-            <p>Download music and videos from Spotify, YouTube and YouTube Music without developer API keys or login. Audio mode routes YouTube tracks through YouTube Music to prioritize official label-distributed Art Tracks (<code>MUSIC_VIDEO_TYPE_ATV</code>) and enforces strict square artwork eligibility—ordinary video thumbnails never become album or release artwork, and pending reviews never commit folder icons early.</p>
-            <ul class="feature-chip-list" aria-label="Audio formats and options">
-              <li>MP3</li><li>M4A</li><li>AAC</li><li>OPUS</li><li>FLAC</li><li>WAV</li><li>Candidate review</li>
+            <h3>1. Free, Open Source &amp; Private</h3>
+            <p>100% free with source code published on GitHub. No ads, no subscriptions, no telemetry, no analytics, and no cloud accounts. Settings, history, caches, logs, and optional DPAPI-encrypted cookies stay local on your PC.</p>
+            <ul class="feature-chip-list" aria-label="Privacy and licensing">
+              <li>Free</li><li>Open Source</li><li>No Ads</li><li>No Telemetry</li><li>Local SQLite</li>
             </ul>
           </article>
           <article class="feature-detail-card">
-            <h3>2. YouTube audio &amp; video</h3>
-            <p>Switch cleanly between Audio and Video modes. Video mode uses regular <code>www.youtube.com</code>, lists available <code>yt-dlp</code> resolutions and formats, and merges video and audio streams with FFmpeg without unnecessary re-encoding.</p>
-            <ul class="feature-chip-list" aria-label="Video containers and codecs">
-              <li>MP4</li><li>MKV</li><li>WebM</li><li>Up to 4K</li><li>H.264 / VP9 / AV1</li>
+            <h3>2. Music &amp; Video (Spotify, YouTube Music &amp; YouTube)</h3>
+            <p>Zero-credential Spotify tracks, albums, playlists, and local list imports. Audio mode queries YouTube Music's Songs filter to prioritize official Art Tracks (<code>MUSIC_VIDEO_TYPE_ATV</code>) and validated catalogue songs with source-title normalization, strict identity verification, and separate match score vs. validation diagnostics. Video mode uses <code>yt-dlp</code> format selection and FFmpeg stream merging.</p>
+            <ul class="feature-chip-list" aria-label="Audio and video formats">
+              <li>MP3 / M4A / AAC</li><li>OPUS / FLAC / WAV</li><li>MP4 / MKV / WebM</li><li>Candidate Review</li>
             </ul>
           </article>
           <article class="feature-detail-card">
-            <h3>3. Playlists &amp; artist/channel releases</h3>
-            <p>Download complete playlists, albums and YouTube channel tabs—including artist Releases—while preserving track order, grouping and customizable folder templates such as <code>Artist / Album</code> or <code>Channel / Release</code>.</p>
-            <ul class="feature-chip-list" aria-label="Channel tab options">
-              <li>Releases</li><li>Playlists</li><li>Videos</li><li>Shorts</li><li>Streams</li>
+            <h3>3. Playlists, Channel Releases &amp; Square Artwork</h3>
+            <p>Downloads complete playlists, albums, and YouTube channel tabs (Releases, Playlists, Videos, Shorts, Streams) using customizable folder templates. Audio mode only commits verified square 1:1 music artwork and Windows folder icons, keeping ordinary video thumbnails out of album folders.</p>
+            <ul class="feature-chip-list" aria-label="Collection features">
+              <li>Releases</li><li>Playlists</li><li>Folder templates</li><li>MusicBrainz / iTunes</li><li>Folder icons</li>
             </ul>
           </article>
           <article class="feature-detail-card">
-            <h3>4. Universal Bulk Import &amp; Telegram exports</h3>
-            <p>Import Telegram Desktop HTML or JSON chat exports (<code>.zip</code>, folders or files) directly in memory without extracting scripts, or paste lists and ordinary paragraphs containing mixed URLs. Extracts and routes Spotify, YouTube, Instagram, Threads, Facebook, M3U8, direct files and webpages with duplicate detection.</p>
+            <h3>4. Public Social Media Downloader</h3>
+            <p>Extracts public <strong>Instagram</strong>, <strong>Threads</strong>, and <strong>Facebook</strong> Reels, videos, photos, and carousels anonymously with no Meta login or API keys. Distinguishes downloadable original media from preview-only results, supports optional DPAPI-encrypted cookies for private content, per-item conversions, and combined ZIP, PDF, contact-sheet, GIF, or video outputs.</p>
+            <ul class="feature-chip-list" aria-label="Social media features">
+              <li>Instagram</li><li>Threads</li><li>Facebook</li><li>Carousels</li><li>ZIP / PDF / Concat</li>
+            </ul>
+          </article>
+          <article class="feature-detail-card">
+            <h3>5. Universal Bulk Import &amp; Telegram Exports</h3>
+            <p>Reads Telegram Desktop <code>.zip</code>, HTML, and JSON exports directly in memory (without extracting scripts), plus CSV/TXT/Markdown files or pasted paragraphs. Extracts, deduplicates, and routes Spotify, YouTube, Instagram, Threads, Facebook, M3U8, direct files, and webpages.</p>
             <ul class="feature-chip-list" aria-label="Supported import types">
               <li>ZIP exports</li><li>HTML folders</li><li>JSON</li><li>CSV / M3U</li><li>Pasted text</li>
             </ul>
           </article>
           <article class="feature-detail-card">
-            <h3>5. M3U8 &amp; direct downloads</h3>
-            <p>Inspect and download direct HTTP files with redirect handling and Range resume, plus HLS (<code>.m3u8</code>) playlists with variant resolution selection, live stream recording controls and honest DRM refusal.</p>
-          </article>
-          <article class="feature-detail-card">
-            <h3>6. Metadata, verified artwork &amp; folder icons</h3>
-            <p>Enrich missing tags via MusicBrainz, Cover Art Archive and iTunes Search, commit only verified square 1:1 music artwork transactionally in Audio mode (leaving video thumbnails out of album folders), and generate clean Windows folder icons (<code>.ico</code> + <code>desktop.ini</code>) without unnecessary thumbnail checksum sidecars.</p>
-          </article>
-          <article class="feature-detail-card">
-            <h3>7. Universal Downloader &amp; Converter</h3>
-            <p>Download direct HTTP/HTTPS files (even without extensions), extract downloadable resources from ordinary webpages, run download-and-convert in one operation, and batch-convert local files or folders privately with zero cloud uploads. Powered by a central capability registry that only exposes genuinely supported pairs.</p>
+            <h3>6. Universal Downloader &amp; Local Converter</h3>
+            <p>Downloads direct HTTP/HTTPS files (including extensionless links) with SSRF/private-network guards and <code>Range</code> resume, extracts resources from webpages, and batch-converts local files offline using Rust crates, FFmpeg, and optional user-installed engines.</p>
             <ul class="feature-chip-list" aria-label="Universal conversion categories">
-              <li>Images &amp; SVG</li><li>Audio &amp; Video (FFmpeg)</li><li>SVG → PDF</li><li>Markdown → HTML</li><li>Archives (ZIP / TAR / 7Z)</li><li>Optional LibreOffice &amp; Pandoc</li>
+              <li>Images &amp; SVG</li><li>Audio &amp; Video</li><li>SVG → PDF</li><li>Markdown → HTML</li><li>Archives</li><li>Optional LibreOffice / Pandoc</li>
             </ul>
           </article>
           <article class="feature-detail-card">
-            <h3>8. Public Social Media Downloader</h3>
-            <p>Paste public <strong>Instagram</strong>, <strong>Threads</strong> and <strong>Facebook</strong> links—including Reels, videos, photos and mixed carousels—to preview and download anonymously with <strong>no Meta login or API keys required</strong>. Uses official Meta tokenless oEmbed APIs for preview assistance, DPAPI-encrypted optional sessions only when genuinely private, per-item conversions, and combined ZIP, PDF, contact-sheet, GIF or FFmpeg video outputs.</p>
-            <ul class="feature-chip-list" aria-label="Social media features">
-              <li>Instagram</li><li>Threads</li><li>Facebook</li><li>No login for public</li><li>Carousels</li><li>ZIP / PDF / Concat</li>
+            <h3>7. M3U8 / HLS Streams</h3>
+            <p>Parses master and media <code>.m3u8</code> playlists with variant resolution/bandwidth selection, VOD and live recording controls, FFmpeg remuxing, and explicit DRM refusal.</p>
+          </article>
+          <article class="feature-detail-card">
+            <h3>8. Unified Downloads, Failed &amp; Notifications</h3>
+            <p>Tracks every subsystem in one <strong>Downloads</strong> page (<strong>Active</strong>, <strong>Completed</strong>, <strong>All</strong>, plus Sessions &amp; Batches) and one <strong>Failed</strong> page separating errors from review/auth items. Includes per-event notification controls, adjustable playback volume (0–100%), built-in chimes, validated custom sounds, and persistent deduplication.</p>
+            <ul class="feature-chip-list" aria-label="Management features">
+              <li>Active / Completed / All</li><li>Provider filters</li><li>Failed diagnostics</li><li>Volume-adjustable sounds</li>
             </ul>
           </article>
           <article class="feature-detail-card">
-            <h3>9. Unified Downloads, Failed, Music Library &amp; Guided Tutorials</h3>
-            <p>Track every Music &amp; Video, Social Media, Universal, Direct HTTP, HLS and local conversion job in one unified <strong>Downloads</strong> page with <strong>Active</strong>, <strong>Completed</strong> and <strong>All</strong> lifecycle filters (plus grouped Sessions &amp; Batches), with zero duplicate history page and all SQLite records preserved. Diagnose and retry errors in one <strong>Failed</strong> view, manage local files in <strong>Music Library</strong>, and explore every page using deterministic top-to-bottom guided tutorials.</p>
+            <h3>9. Music Library, Tutorials &amp; Themes</h3>
+            <p>Scans local audio folders with metadata/artwork editing, duplicate detection, and confirmation-gated file operations. Includes a first-launch tour, top-to-bottom per-page guided tutorials, Light/Dark/System themes, and signed in-app updates.</p>
             <ul class="feature-chip-list" aria-label="Additional features">
-              <li>Active / Completed / All</li><li>Provider &amp; category filters</li><li>Guided tutorials</li><li>Music Library</li><li>Light &amp; dark themes</li><li>GitHub app updates</li>
+              <li>Music Library</li><li>Guided tutorials</li><li>Light &amp; Dark themes</li><li>Signed updates</li>
             </ul>
           </article>
         </div>
