@@ -55,10 +55,13 @@
           <p class="eyebrow">Windows desktop application</p>
           <p class="kicker">Developed by Intense Softwares</p>
           <h1 id="page-title">Intense Media Downloader</h1>
-          <p class="lede">An all-in-one Windows media downloader and universal converter featuring Music &amp; Video (Spotify, YouTube Music &amp; YouTube), public Instagram, Threads &amp; Facebook downloads, universal Bulk Import, webpage extraction, M3U8 streams, local file conversion, unified Downloads/History/Failed management, and guided tutorials.</p>
+          <p class="lede">An all-in-one Windows media downloader and universal converter featuring Music &amp; Video (Spotify, YouTube Music &amp; YouTube), public Instagram, Threads &amp; Facebook downloads, universal Bulk Import, webpage extraction, M3U8 streams, local file conversion, unified Downloads activity (Active, Completed &amp; All), Failed diagnostics, Music Library scanning, and detailed top-to-bottom guided tutorials.</p>
           <div class="actions">
-            <a class="button button-primary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest">
+            <a class="button button-primary" href="#downloads">
               Download for Windows
+            </a>
+            <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/wiki">
+              Wiki Docs
             </a>
             <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader">
               GitHub
@@ -112,7 +115,7 @@
         <div class="feature-detail-grid">
           <article class="feature-detail-card">
             <h3>1. Music &amp; Video (Spotify, YouTube &amp; YouTube Music)</h3>
-            <p>Download music and videos from Spotify, YouTube and YouTube Music without developer API keys or login. Audio mode routes YouTube tracks through YouTube Music to prioritize official label-distributed Art Tracks (<code>MUSIC_VIDEO_TYPE_ATV</code>) with square album covers.</p>
+            <p>Download music and videos from Spotify, YouTube and YouTube Music without developer API keys or login. Audio mode routes YouTube tracks through YouTube Music to prioritize official label-distributed Art Tracks (<code>MUSIC_VIDEO_TYPE_ATV</code>) and enforces strict square artwork eligibility—ordinary video thumbnails never become album or release artwork, and pending reviews never commit folder icons early.</p>
             <ul class="feature-chip-list" aria-label="Audio formats and options">
               <li>MP3</li><li>M4A</li><li>AAC</li><li>OPUS</li><li>FLAC</li><li>WAV</li><li>Candidate review</li>
             </ul>
@@ -143,8 +146,8 @@
             <p>Inspect and download direct HTTP files with redirect handling and Range resume, plus HLS (<code>.m3u8</code>) playlists with variant resolution selection, live stream recording controls and honest DRM refusal.</p>
           </article>
           <article class="feature-detail-card">
-            <h3>6. Metadata, artwork &amp; folder icons</h3>
-            <p>Enrich missing tags via MusicBrainz, Cover Art Archive and iTunes Search, embed and verify square 1:1 album artwork, and automatically generate Windows folder icons (<code>.ico</code> + <code>desktop.ini</code>) for albums, releases and channels.</p>
+            <h3>6. Metadata, verified artwork &amp; folder icons</h3>
+            <p>Enrich missing tags via MusicBrainz, Cover Art Archive and iTunes Search, commit only verified square 1:1 music artwork transactionally in Audio mode (leaving video thumbnails out of album folders), and generate clean Windows folder icons (<code>.ico</code> + <code>desktop.ini</code>) without unnecessary thumbnail checksum sidecars.</p>
           </article>
           <article class="feature-detail-card">
             <h3>7. Universal Downloader &amp; Converter</h3>
@@ -154,17 +157,17 @@
             </ul>
           </article>
           <article class="feature-detail-card">
-            <h3>8. Public Social Media Downloader (v4.0)</h3>
+            <h3>8. Public Social Media Downloader</h3>
             <p>Paste public <strong>Instagram</strong>, <strong>Threads</strong> and <strong>Facebook</strong> links—including Reels, videos, photos and mixed carousels—to preview and download anonymously with <strong>no Meta login or API keys required</strong>. Uses official Meta tokenless oEmbed APIs for preview assistance, DPAPI-encrypted optional sessions only when genuinely private, per-item conversions, and combined ZIP, PDF, contact-sheet, GIF or FFmpeg video outputs.</p>
             <ul class="feature-chip-list" aria-label="Social media features">
               <li>Instagram</li><li>Threads</li><li>Facebook</li><li>No login for public</li><li>Carousels</li><li>ZIP / PDF / Concat</li>
             </ul>
           </article>
           <article class="feature-detail-card">
-            <h3>9. Unified Downloads, History, Failed &amp; Guided Tutorials</h3>
-            <p>Manage every Music &amp; Video, Social Media, Universal, Direct HTTP, HLS and local conversion job from one unified <strong>Downloads</strong> queue, review everything in one <strong>History</strong> view, and diagnose/retry failures in one <strong>Failed</strong> view—each routed back to its original backend engine. Includes a first-launch welcome tour, per-page <strong>Tutorial</strong> buttons and a <strong>Settings → Tutorials &amp; Help</strong> panel, plus local Music Library scanning.</p>
+            <h3>9. Unified Downloads, Failed, Music Library &amp; Guided Tutorials</h3>
+            <p>Track every Music &amp; Video, Social Media, Universal, Direct HTTP, HLS and local conversion job in one unified <strong>Downloads</strong> page with <strong>Active</strong>, <strong>Completed</strong> and <strong>All</strong> lifecycle filters (plus grouped Sessions &amp; Batches), with zero duplicate history page and all SQLite records preserved. Diagnose and retry errors in one <strong>Failed</strong> view, manage local files in <strong>Music Library</strong>, and explore every page using deterministic top-to-bottom guided tutorials.</p>
             <ul class="feature-chip-list" aria-label="Additional features">
-              <li>Unified queue</li><li>Guided tutorials</li><li>SQLite history</li><li>Light &amp; dark themes</li><li>GitHub app updates</li>
+              <li>Active / Completed / All</li><li>Provider &amp; category filters</li><li>Guided tutorials</li><li>Music Library</li><li>Light &amp; dark themes</li><li>GitHub app updates</li>
             </ul>
           </article>
         </div>
@@ -286,16 +289,18 @@
             </p>
           </article>
           <article class="info-card">
-            <h3>Official GitHub Repository</h3>
-            <p>Browse source code, documentation, issue reports and automated Windows releases.</p>
-            <p style="margin-top: 0.65rem;"><a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader">IntenseSoftwares/<wbr>IntenseMediaDownloader</a></p>
+            <h3>Official GitHub Repository &amp; Wiki</h3>
+            <p>Browse source code, comprehensive documentation, issue reports and automated Windows releases.</p>
+            <p style="margin-top: 0.65rem;">
+              <a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader">IntenseSoftwares/<wbr>IntenseMediaDownloader</a> ·
+              <a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/wiki">GitHub Wiki</a>
+            </p>
           </article>
           <article class="info-card">
             <h3>Support &amp; bug reports</h3>
-            <p>Report issues on GitHub or reach Intense Softwares by email or Telegram.</p>
+            <p>Report bugs or request help through GitHub Issues or Telegram.</p>
             <p style="margin-top: 0.65rem;">
               <a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/issues">GitHub Issues</a> ·
-              <a href="mailto:contact.intensenetwork@gmail.com">Email</a> ·
               <a href="https://t.me/IntenseSupport">Telegram</a>
             </p>
           </article>
