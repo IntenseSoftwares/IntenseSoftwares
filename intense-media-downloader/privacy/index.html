@@ -52,7 +52,7 @@
         <p class="eyebrow">Intense Media Downloader for Windows</p>
         <h1 id="page-title">Privacy Policy</h1>
         <p class="lede">Intense Media Downloader runs locally without analytics, telemetry, user accounts or developer-operated data collection servers. It makes direct network requests from your device to the external services and update sources described below.</p>
-        <p class="kicker">Last updated: 29 December 2026</p>
+        <p class="kicker">Last updated: 30 December 2026</p>
       </div>
     </section>
 
@@ -95,10 +95,11 @@
             <h2>3. Optional cookie profiles</h2>
             <p>Cookie profiles are optional and not configured by default. If you choose to import a <code>cookies.txt</code> or JSON cookie export for a compatible non-Spotify provider:</p>
             <ul>
-              <li>Cookies are stored locally inside the application data directory only.</li>
+              <li>Cookies are stored locally inside the application data directory only and encrypted at rest on Windows using <strong>Windows DPAPI</strong> (<code>CryptProtectData</code>), bound to your Windows user account.</li>
               <li>Cookies for Spotify domains (<code>spotify.com</code>, <code>scdn.co</code>) are automatically stripped on import and are never sent to Spotify hosts.</li>
-              <li>Raw cookie values are never displayed in the user interface, written to application logs or uploaded to Intense Softwares.</li>
-              <li>You can verify or remove imported cookie profiles at any time in Settings.</li>
+              <li>Raw cookie values and Meta session tokens are never displayed in the user interface, written to application logs or uploaded to Intense Softwares.</li>
+              <li>When needed for a single external tool call (such as <code>yt-dlp</code>), cookies are decrypted into a short-lived temporary file that is overwritten and deleted immediately afterward.</li>
+              <li>You can verify or remove imported cookie profiles (or click <strong>Clear Social Session Data</strong>) at any time in Settings.</li>
             </ul>
           </section>
 
@@ -119,6 +120,7 @@
             <ul>
               <li><strong>Spotify</strong> (<code>open.spotify.com</code>, <code>spotify.link</code>, <code>i.scdn.co</code>) for public metadata and cover artwork without API keys, login or cookies.</li>
               <li><strong>YouTube &amp; YouTube Music</strong> (<code>www.youtube.com</code>, <code>music.youtube.com</code>, <code>youtu.be</code>, <code>i.ytimg.com</code>, <code>yt3.googleusercontent.com</code>) for resolving tracks, playlists, channel releases, formats, artwork and media streams.</li>
+              <li><strong>Instagram, Threads &amp; Facebook</strong> (<code>www.instagram.com</code>, <code>www.threads.com</code>, <code>www.threads.net</code>, <code>www.facebook.com</code>, <code>fb.watch</code>, and official tokenless Meta oEmbed endpoints <code>graph.facebook.com</code> / <code>graph.threads.net</code>) strictly for links you submit. Public links are fetched anonymously without cookies or credentials; expiring signed CDN media URLs are kept in memory only and not saved permanently in SQLite or metadata sidecars.</li>
               <li><strong>Metadata &amp; artwork providers</strong> (when enabled in Settings): MusicBrainz (<code>musicbrainz.org</code>), Cover Art Archive (<code>coverartarchive.org</code>) and iTunes Search (<code>itunes.apple.com</code>).</li>
               <li><strong>Direct &amp; HLS URLs</strong> that you explicitly enter in M3U8 &amp; Direct Downloads.</li>
               <li><strong>GitHub</strong> (<code>api.github.com</code> and <code>github.com</code>) for application and external tool update checks and downloads.</li>
