@@ -19,7 +19,7 @@
   <link rel="preload" href="../assets/TARRGETLASERITAL.woff2" as="font" type="font/woff2" crossorigin>
   <script>try{var t=localStorage.getItem('site-theme');document.documentElement.dataset.theme=(t==='light'||t==='dark')?t:(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');}catch(e){}</script>
   <link rel="stylesheet" href="../styles.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Intense Media Downloader", "operatingSystem": "Windows 10, Windows 11, Android 8.0+", "applicationCategory": "MultimediaApplication", "softwareVersion": "5.1.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://github.com/IntenseSoftwares/IntenseMediaDownloader/blob/main/LICENSE", "publisher": {"@type": "Organization", "name": "Intense Softwares", "url": "https://intensesoftwares.github.io/IntenseSoftwares/"}, "downloadUrl": "https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Intense Media Downloader", "operatingSystem": "Windows 10, Windows 11, Android 8.0+", "applicationCategory": "MultimediaApplication", "softwareVersion": "6.0.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://github.com/IntenseSoftwares/IntenseMediaDownloader/blob/main/LICENSE", "publisher": {"@type": "Organization", "name": "Intense Softwares", "url": "https://intensesoftwares.github.io/IntenseSoftwares/"}, "downloadUrl": "https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest"}</script>
   <script src="../script.js" defer></script>
 </head>
 
@@ -105,13 +105,13 @@
           <div class="product-identity">
             <img class="product-hero-icon directory-icon-dark-edge" src="assets/imd-icon.svg" alt="Intense Media Downloader icon" width="60" height="60">
             <div>
-              <p class="eyebrow" style="margin-bottom: 0.25rem;">Windows &amp; Android &middot; <span data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">v5.1.0</span></p>
+              <p class="eyebrow" style="margin-bottom: 0.25rem;">Windows &amp; Android &middot; <span data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">v6.0.0</span></p>
               <h1 id="page-title" style="margin-bottom: 0;">Intense Media Downloader</h1>
             </div>
           </div>
-          <p class="lede">A free, open-source media downloader and local converter with no ads, no telemetry, and no cloud account required. Available on Windows, as an Android Uncensored APK (<strong>Intense Media Downloader +</strong>), and as a separate Android Play Store edition (source only until published) with full feature parity, a single-input workflow, and minimal main Settings.</p>
+          <p class="lede">A free, open-source media downloader and local converter with no ads, no telemetry, and no cloud account required. Available on Windows (NSIS installer, portable ZIP, and a Microsoft Store submission MSI), as an Android Uncensored APK (<strong>Intense Media Downloader +</strong>), and on Google Play (testing access via Group &rarr; Opt-in &rarr; Play Store).</p>
           <div class="actions" style="margin-bottom: 1.2rem;">
-            <a class="button button-primary" href="#downloads"><span>Downloads (<span data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">v5.1.0</span>)</span></a>
+            <a class="button button-primary" href="#downloads"><span>Downloads (<span data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">v6.0.0</span>)</span></a>
             <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/wiki">Wiki documentation</a>
             <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader">Source code</a>
             <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest">Release notes</a>
@@ -124,7 +124,7 @@
           <dl class="facts-list">
             <div>
               <dt>Latest release</dt>
-              <dd><span data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">v5.1.0</span> (31 Dec 2026 &middot; GitHub Releases)</dd>
+              <dd><span data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">v6.0.0</span> (1 Jan 2027 &middot; GitHub Releases)</dd>
             </div>
             <div>
               <dt>GitHub stats</dt>
@@ -144,7 +144,7 @@
             </div>
             <div>
               <dt>Android Play Store</dt>
-              <dd>Intense Media Downloader (source only; 148.4 MB unsigned release APK)</dd>
+              <dd>Intense Media Downloader (published via testing access; Group &rarr; Opt-in &rarr; Play Store)</dd>
             </div>
             <div>
               <dt>Ads and telemetry</dt>
@@ -196,7 +196,7 @@
                 <th scope="row">Availability</th>
                 <td>Live on GitHub Releases (CI-built)</td>
                 <td>Live on GitHub Releases (CI-built APK)</td>
-                <td>Not yet published on Google Play (source only)</td>
+                <td>Published on Google Play (testing access via Group &rarr; Opt-in &rarr; Play Store)</td>
               </tr>
               <tr>
                 <th scope="row">Supported downloads</th>
@@ -236,9 +236,9 @@
               </tr>
               <tr>
                 <th scope="row">Updates</th>
-                <td>Signed in-app Ed25519 updater (installer)</td>
-                <td>Manual APK updates; in-app <code>yt-dlp</code> update trigger</td>
-                <td>Manual Android Studio builds; in-app <code>yt-dlp</code> update trigger</td>
+                <td>Signed in-app Ed25519 updater (NSIS); Store-managed for MSI</td>
+                <td>Manual APK updates (more frequent releases); in-app <code>yt-dlp</code> update trigger</td>
+                <td>Google Play updates &amp; occasional In-App Review prompt; in-app <code>yt-dlp</code> update trigger</td>
               </tr>
             </tbody>
           </table>
@@ -250,8 +250,8 @@
       <div class="container">
         <div class="section-header">
           <p class="eyebrow">Downloads</p>
-          <h2 id="downloads-title">Get Intense Media Downloader <span data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">v5.1.0</span></h2>
-          <p>Windows and Android Uncensored + artifacts are built and published on GitHub Releases. Choose the installer, portable archive, or APK rather than GitHub's "Source code (zip)" unless building from source.</p>
+          <h2 id="downloads-title">Get Intense Media Downloader <span data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">v6.0.0</span></h2>
+          <p>Windows (NSIS installer, portable ZIP, and Microsoft Store submission MSI) and Android Uncensored + artifacts are built and published on GitHub Releases. The Android Play Store edition is published via Google Play testing access.</p>
         </div>
 
         <div class="download-grid">
@@ -280,7 +280,7 @@
             <p class="product-card-platform">Android 8.0+ &middot; Uncensored edition</p>
             <h3>Intense Media Downloader + (.apk)</h3>
             <p class="download-filename">Intense-Media-Downloader-Plus-Android-Uncensored.apk</p>
-            <p>Full-featured Android build saving to public <code>Download/IMD/</code>, with <code>yt-dlp</code> + FFmpeg, Spotify lookup, bulk imports, offline conversion, and Device Connect. Note: v5.1.0 CI APKs are currently debug-signed development builds until release signing secrets are configured.</p>
+            <p>Full-featured Android build saving to public <code>Download/IMD/</code>, with <code>yt-dlp</code> + FFmpeg, Spotify lookup, bulk imports, offline conversion, and Device Connect. Updated more frequently than the Play Store track. Note: CI APKs are currently debug-signed development builds until release signing secrets are configured.</p>
             <div class="actions">
               <a class="button button-primary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest/download/Intense-Media-Downloader-Plus-Android-Uncensored.apk">Download APK</a>
               <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest/download/SHA256SUMS-Android-Uncensored-Plus.txt">Android SHA-256</a>
@@ -291,10 +291,17 @@
             <p class="product-card-platform">Android 8.0+ &middot; Play Store edition</p>
             <h3>Intense Media Downloader (Play Store)</h3>
             <p class="download-filename">com.intensesoftwares.intensemediadownloader</p>
-            <p>Separate Android Studio project now with full Uncensored feature parity (<code>yt-dlp</code> + FFmpeg, Spotify/YouTube/Instagram/Threads/Facebook, bulk imports, Music Library scan, background-capable Device Connect, full queue/history/pause/resume/retry), paired with a single-input home screen (<code>Input link to download</code>) revealing per-download settings after link entry and minimal main Settings. <strong>Not yet published on Google Play</strong> (note: bundling <code>yt-dlp</code>/self-updaters and platform extractors carries Play Store review risk). 148.4 MB unsigned release APK verified with 21/21 unit tests and 16 KB zip alignment. Installs side by side with <code>IMD+</code>.</p>
+            <p>Published on Google Play with full parity, a single-input home screen (<code>Input link to download</code>), minimal Settings, and occasional Google Play In-App Review prompts. To access the app right now:</p>
+            <ol style="margin: 0.4rem 0 0.85rem 1.15rem; padding: 0; font-size: 0.92rem; line-height: 1.55;">
+              <li><a href="https://groups.google.com/g/intensemediadownloader">Join the Google Group</a></li>
+              <li><a href="https://play.google.com/apps/testing/com.intensesoftwares.intensemediadownloader">Opt in on the Play Store testing page</a></li>
+              <li>Wait about a minute, then open the <a href="https://play.google.com/store/apps/details?id=com.intensesoftwares.intensemediadownloader">Google Play Store listing</a></li>
+            </ol>
+            <p style="font-size: 0.86rem; opacity: 0.85;">For more frequent Android updates, install <strong>Intense Media Downloader +</strong> (Uncensored APK). Installs side by side with <code>IMD+</code>.</p>
             <div class="actions">
-              <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/tree/main/Android/PlayStore">View source</a>
-              <a class="button button-secondary" href="privacy/">Privacy Policy</a>
+              <a class="button button-primary" href="https://groups.google.com/g/intensemediadownloader">1. Join group</a>
+              <a class="button button-secondary" href="https://play.google.com/apps/testing/com.intensesoftwares.intensemediadownloader">2. Opt in</a>
+              <a class="button button-secondary" href="https://play.google.com/store/apps/details?id=com.intensesoftwares.intensemediadownloader">3. Play Store</a>
             </div>
           </article>
         </div>
@@ -313,7 +320,7 @@
       <div class="container">
         <div class="section-header">
           <p class="eyebrow">Capabilities</p>
-          <h2 id="features-title">Key features in <span data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">v5.1.0</span></h2>
+          <h2 id="features-title">Key features in <span data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">v6.0.0</span></h2>
           <p>Features below note where capabilities differ across editions.</p>
         </div>
 
@@ -339,6 +346,10 @@
           <article class="spec-item">
             <h3>Local converter and history</h3>
             <p>Offline media, image, document, and archive conversion on Windows; bundled FFmpeg (MP3, M4A, OPUS, FLAC, WAV, MP4, MKV, WebM), image (PNG/JPG/WebP), and archive (ZIP/TAR.GZ) tools plus on-demand Music Library scan on both Android editions (with Android codec fallback on Play Store). SQLite queues and history stay strictly local.</p>
+          </article>
+          <article class="spec-item">
+            <h3>Accessibility &amp; Microsoft Store MSI</h3>
+            <p>Windows v6.0.0 upgrades WCAG 2.1 AA contrast across all 9 theme &times; accent combinations, adds Windows Contrast Theme (<code>forced-colors</code>) styling, modal keyboard focus traps, Escape dismissal, skip links, and screen-reader ARIA labels/live regions. Releases also include an offline-WebView2 MSI asset for manual Microsoft Partner Center submission (<code>-UNSIGNED.msi</code> until Authenticode-signed).</p>
           </article>
           <article class="spec-item">
             <h3>Device Connect and notifications</h3>

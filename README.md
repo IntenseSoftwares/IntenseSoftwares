@@ -39,7 +39,7 @@ Legacy Play Store legal routes remain in place as GitHub Pages-compatible HTML r
 
 - **Windows & Android Play Store** use the clean dot-free `IMD` brand mark (`intense-media-downloader/assets/imd-icon.svg`).
 - **Android Uncensored** (**Intense Media Downloader +**) uses the dedicated `IMD+` mark and is published on GitHub Releases.
-- Play Store documentation reflects the current v5.1.0+ feature set: full Uncensored parity (`yt-dlp` + FFmpeg `0.18.1`, YouTube/YouTube Music/Spotify public oEmbed/Instagram/Threads/Facebook/M3U8/HLS/direct HTTP(S)), single-input `Input link to download` UX revealing per-download settings after link entry, minimal main Settings, local SQLite history (`imd_playstore.db` v2), bulk export import, on-demand Music Library scan, offline image/media/archive tools (with Android codec fallback), `MediaStore.Downloads` storage, and background-capable `IMD-DC-v1` Device Connect.
+- Play Store documentation reflects the current v6.0.0+ feature set: full Uncensored parity (`yt-dlp` + FFmpeg `0.18.1`, YouTube/YouTube Music/Spotify public oEmbed/Instagram/Threads/Facebook/M3U8/HLS/direct HTTP(S)), single-input `Input link to download` UX revealing per-download settings after link entry, minimal main Settings, occasional Google Play In-App Review prompts, cross-edition Settings links, local SQLite history (`imd_playstore.db` v2), bulk export import, on-demand Music Library scan, offline image/media/archive tools (with Android codec fallback), `MediaStore.Downloads` storage, and background-capable `IMD-DC-v1` Device Connect. Currently accessible via Google Play testing access (Google Group → Opt-in → Play Store listing).
 
 ## Related Repositories
 
