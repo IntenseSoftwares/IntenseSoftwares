@@ -35,6 +35,12 @@ Legacy Play Store legal routes remain in place as GitHub Pages-compatible HTML r
 - `assets/logo.png` (light theme) and `assets/logowhite.png` (dark theme).
 - `assets/TARRGETLASERITAL.woff2` (brand wordmark font).
 
+## Intense Media Downloader Edition Notes
+
+- **Windows & Android Play Store** use the clean dot-free `IMD` brand mark (`intense-media-downloader/assets/imd-icon.svg`).
+- **Android Uncensored** (**Intense Media Downloader +**) uses the dedicated `IMD+` mark and is published on GitHub Releases.
+- Play Store documentation reflects the current v5.1.0+ feature set: minimal one-input workflow, local SQLite history (`imd_playstore.db`), finite non-DRM HLS (including byte-range & separate non-DRM audio muxing), bulk link file import, on-device image/media/archive tools, `MediaStore.Downloads` storage, and in-process `IMD-DC-v1` Device Connect (still zero `yt-dlp`, FFmpeg, or streaming-platform extraction).
+
 ## Related Repositories
 
 - Intense Media Downloader: https://github.com/IntenseSoftwares/IntenseMediaDownloader

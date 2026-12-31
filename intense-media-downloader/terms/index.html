@@ -108,7 +108,7 @@
           </div>
         </div>
         <p class="lede">This is the single canonical Terms of Use document covering all three editions of Intense Media Downloader developed by Intense Softwares. Older separate Play Store terms URLs redirect here.</p>
-        <p class="meta-line">Last updated: 31 December 2026 &middot; Applies to v5.1.0</p>
+        <p class="meta-line">Last updated: 1 January 2027 &middot; Applies to v5.1.0</p>
       </div>
     </section>
 
@@ -147,12 +147,13 @@
             <h3>Windows Desktop and Android Uncensored (+)</h3>
             <p>Support user-initiated downloads from public Spotify metadata matched to YouTube Music, YouTube and YouTube Music, public Instagram, Threads, and Facebook links, direct HTTP/HTTPS URLs, finite non-DRM HLS playlists, bulk export imports, offline format conversion, Music Library scanning, and local Wi-Fi Device Connect. Windows additionally supports optional DPAPI-encrypted social/YouTube cookie profiles and optional metadata enrichers.</p>
             <h3>Android Play Store edition</h3>
-            <p>Intentionally restricted for platform compliance. Locally supports only:</p>
+            <p>Intentionally restricted for platform compliance. Locally supports:</p>
             <ul>
-              <li>Direct, publicly accessible <strong>HTTPS</strong> files where the server permits download.</li>
-              <li>Finite, unencrypted (non-DRM) <strong>HLS (<code>.m3u8</code>)</strong> playlists with publicly accessible HTTPS media segments and no credentials in segment URLs.</li>
+              <li>Direct, publicly accessible <strong>HTTPS</strong> files and multimedia files where the server permits download.</li>
+              <li>Finite, unencrypted (non-DRM) <strong>HLS (<code>.m3u8</code>)</strong> playlists with publicly accessible HTTPS media segments (including <code>#EXT-X-MAP</code>, byte-range segments, variant selection, and separate non-DRM audio track muxing via Android <code>MediaExtractor</code>/<code>MediaMuxer</code>).</li>
+              <li>Local on-device image (<code>PNG</code>, <code>JPG</code>, <code>WebP</code>), media (<code>M4A</code>, <code>WAV</code>, <code>MP4</code> via built-in Android codecs), and archive (<code>ZIP</code>, <code>TAR.GZ</code>) conversion and bulk link file import via Android's Storage Access Framework.</li>
             </ul>
-            <p>The Play Store edition does <strong>not</strong> include <code>yt-dlp</code>, FFmpeg, local extraction of streaming or social platforms (YouTube, YouTube Music, Spotify, Instagram, Threads, Facebook), HTTP (non-HTTPS) local downloads, live HLS playlists (without <code>#EXT-X-ENDLIST</code>), encrypted/DRM HLS (<code>METHOD</code> other than <code>NONE</code>), byte-range playlists, discontinuities, low-latency partial segments, I-frame-only playlists, or separate external audio renditions. On Android 15+, background <code>dataSync</code> foreground services may be limited by OS runtime quotas (up to 6 hours per rolling 24-hour window).</p>
+            <p>The Play Store edition does <strong>not</strong> include <code>yt-dlp</code>, bundled FFmpeg binaries, local extraction of streaming or social platforms (YouTube, YouTube Music, Spotify, Instagram, Threads, Facebook), cookie/authentication extraction, HTTP (non-HTTPS) local downloads, live HLS playlists (without <code>#EXT-X-ENDLIST</code>), encrypted/DRM HLS (<code>METHOD</code> other than <code>NONE</code>), discontinuities, low-latency partial segments, or I-frame-only playlists. On Android 15+, background <code>dataSync</code> foreground services may be limited by OS runtime quotas (up to 6 hours per rolling 24-hour window).</p>
           </section>
 
           <section id="lawful-use">

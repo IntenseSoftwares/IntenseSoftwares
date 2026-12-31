@@ -198,19 +198,19 @@
                 <th scope="row">Supported downloads</th>
                 <td>Spotify lookup, YouTube / YouTube Music, public Instagram, Threads, Facebook, direct HTTP/HTTPS, non-DRM HLS</td>
                 <td>Spotify lookup, YouTube / YouTube Music, public Instagram, Threads, Facebook, direct HTTP/HTTPS, non-DRM HLS</td>
-                <td>Direct public HTTPS files and finite unencrypted (non-DRM) HLS playlists only</td>
+                <td>Direct public HTTPS files, multimedia files, and finite non-DRM HLS (including byte-range &amp; separate non-DRM audio muxing)</td>
               </tr>
               <tr>
                 <th scope="row">External engines</th>
                 <td>Managed <code>yt-dlp</code>, <code>Deno</code>, <code>FFmpeg</code>, <code>FFprobe</code> (SHA-256 verified)</td>
                 <td>Bundled <code>youtubedl-android</code> (<code>yt-dlp</code> + FFmpeg)</td>
-                <td>None (uses OkHttp only; no <code>yt-dlp</code> or FFmpeg)</td>
+                <td>None (uses OkHttp, built-in Android media codecs &amp; pure-Java <code>commons-compress</code>; no <code>yt-dlp</code> or FFmpeg)</td>
               </tr>
               <tr>
                 <th scope="row">Converter &amp; bulk import</th>
                 <td>Offline media, image, doc, archive converter; Telegram/CSV/JSON/TXT bulk import; Music Library</td>
                 <td>Offline image, audio/video, archive converter; bulk export import; audio Music Library scan</td>
-                <td>Not included</td>
+                <td>On-device image (PNG/JPG/WebP), media (M4A/WAV/MP4) &amp; archive (ZIP/TAR.GZ) tools; bulk link file import (no Music Library permission)</td>
               </tr>
               <tr>
                 <th scope="row">Themes</th>
@@ -222,13 +222,13 @@
                 <th scope="row">Output storage</th>
                 <td>User-selected folder; app data in <code>%APPDATA%\Intense Media Downloader</code></td>
                 <td>Public <code>Internal Storage/Download/IMD/</code> via Scoped Storage</td>
-                <td>App-specific storage (no broad storage permission)</td>
+                <td>Public <code>Download/IntenseMediaDownloader/</code> via <code>MediaStore.Downloads</code> or app storage (no broad storage permission)</td>
               </tr>
               <tr>
                 <th scope="row">Device Connect</th>
                 <td><code>IMD-DC-v1</code> local Wi-Fi (off by default)</td>
                 <td><code>IMD-DC-v1</code> local Wi-Fi (off by default)</td>
-                <td><code>IMD-DC-v1</code> local Wi-Fi link forwarding to Windows</td>
+                <td><code>IMD-DC-v1</code> local Wi-Fi (in-process while open; off by default)</td>
               </tr>
               <tr>
                 <th scope="row">Updates</th>
@@ -287,7 +287,7 @@
             <p class="product-card-platform">Android 8.0+ &middot; Play Store edition</p>
             <h3>Intense Media Downloader (Play Store)</h3>
             <p class="download-filename">com.intensesoftwares.intensemediadownloader</p>
-            <p>Separate Google Play compliant project supporting direct public HTTPS files, finite non-DRM HLS playlists, and optional Wi-Fi link forwarding to Windows. <strong>Not yet published on Google Play.</strong> Both Android editions use distinct IDs and can be installed side by side.</p>
+            <p>Separate Google Play compliant project featuring a minimal one-input workflow, full queue/history/pause/resume/retry, finite non-DRM HTTPS HLS (byte-range &amp; audio muxing), bulk link import, on-device image/media/archive tools, and in-process Wi-Fi Device Connect. <strong>Not yet published on Google Play.</strong> Both Android editions use distinct IDs and icons (clean <code>IMD</code> vs. <code>IMD+</code>) and install side by side.</p>
             <div class="actions">
               <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/tree/main/Android/PlayStore">View source</a>
               <a class="button button-secondary" href="privacy/">Privacy Policy</a>
@@ -330,12 +330,11 @@
           </article>
           <article class="spec-item">
             <h3>Direct HTTPS and non-DRM HLS</h3>
-            <p>SSRF-guarded direct downloads and finite unencrypted HLS playlists across all editions. Live streams, encrypted/DRM playlists, byte-range playlists, and external audio renditions are refused on the Play Store edition.</p>
+            <p>SSRF-guarded direct downloads and finite unencrypted HLS playlists across all editions, including byte-range and separate non-DRM audio muxing on the Play Store edition. Live streams and encrypted/DRM playlists are refused.</p>
           </article>
           <article class="spec-item">
             <h3>Local converter and history</h3>
-            <p>Offline media, image, document, and archive conversion on Windows, plus image/media/archive conversion on Android Uncensored +. Persistent SQLite queues and download history stay local.</p>
-            <p class="spec-meta">Converter and SQLite history are not included in the Play Store edition.</p>
+            <p>Offline media, image, document, and archive conversion on Windows; FFmpeg + image/archive tools on Android Uncensored +; and zero-binary Android codec (M4A/WAV/MP4), image (PNG/JPG/WebP), and archive (ZIP/TAR.GZ) tools on Play Store. All editions keep SQLite queues and history strictly local.</p>
           </article>
           <article class="spec-item">
             <h3>Device Connect and notifications</h3>

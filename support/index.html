@@ -134,9 +134,9 @@
 
           <article class="support-card">
             <h3>Android Uncensored edition (+)</h3>
-            <p>App name: <strong>Intense Media Downloader +</strong> (<code>.uncensored</code> APK).</p>
+            <p>App name: <strong>Intense Media Downloader +</strong> (<code>.uncensored</code> APK, <code>IMD+</code> icon).</p>
             <ul>
-              <li><strong>Installation:</strong> Allow unknown-app installation from your browser or file manager when sideloading the APK from GitHub Releases.</li>
+              <li><strong>Installation:</strong> Allow unknown-app installation from your browser or file manager when sideloading the APK from GitHub Releases. If an update shows "App not installed" due to an ephemeral debug signing key change, uninstall the previous Uncensored APK first.</li>
               <li><strong>Output folder:</strong> Downloads and conversions save to <code>Internal Storage/Download/IMD/</code>.</li>
               <li><strong>Library &amp; alerts:</strong> Audio storage permission is requested only when tapping <strong>Scan Device Music</strong>. Check Android notification channels if alerts are muted.</li>
             </ul>
@@ -144,11 +144,11 @@
 
           <article class="support-card">
             <h3>Android Play Store edition</h3>
-            <p>App name: <strong>Intense Media Downloader</strong> (not yet published on Google Play).</p>
+            <p>App name: <strong>Intense Media Downloader</strong> (clean <code>IMD</code> icon; not yet published on Google Play).</p>
             <ul>
-              <li><strong>Supported links:</strong> Direct publicly accessible HTTPS files and finite, unencrypted (non-DRM) HLS playlists only.</li>
-              <li><strong>Unsupported locally:</strong> Streaming/social platforms (YouTube, Spotify, Instagram, Threads, Facebook), DRM, and live HLS streams are intentionally excluded on this edition.</li>
-              <li><strong>Saved files:</strong> Stored inside app-specific storage and opened or shared via Android's <code>FileProvider</code> without broad storage permissions.</li>
+              <li><strong>Supported links:</strong> Direct publicly accessible HTTPS files, multimedia files, and finite non-DRM HLS playlists (including byte-range and separate non-DRM audio muxing).</li>
+              <li><strong>Unsupported locally:</strong> Third-party platform extraction (YouTube, Spotify, Instagram, Threads, Facebook), DRM, and live HLS streams are intentionally excluded on this edition.</li>
+              <li><strong>Saved files:</strong> Saves to public <code>Download/IntenseMediaDownloader/</code> via <code>MediaStore.Downloads</code> (or app storage) with zero broad storage permissions, plus on-device image/media/archive tools.</li>
             </ul>
           </article>
 

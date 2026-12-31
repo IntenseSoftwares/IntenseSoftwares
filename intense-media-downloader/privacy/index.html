@@ -108,7 +108,7 @@
           </div>
         </div>
         <p class="lede">This is the single canonical Privacy Policy for Intense Media Downloader across all three editions. None of the editions include ads, analytics, telemetry, crash-reporting SDKs, accounts, or developer-operated collection servers. Because the editions have different capabilities, their exact local storage, permissions, and network requests are listed separately below.</p>
-        <p class="meta-line">Last updated: 31 December 2026 &middot; Applies to v5.1.0</p>
+        <p class="meta-line">Last updated: 1 January 2027 &middot; Applies to v5.1.0</p>
       </div>
     </section>
 
@@ -166,7 +166,7 @@
                     <th scope="row">Local history DB</th>
                     <td>SQLite (<code>intense_media.db</code>)</td>
                     <td>SQLite (<code>ImdDatabase</code> v2)</td>
-                    <td>None (lists files in app folder)</td>
+                    <td>SQLite (<code>imd_playstore.db</code>)</td>
                   </tr>
                   <tr>
                     <th scope="row">Optional cookies</th>
@@ -221,9 +221,10 @@
             </ul>
             <h3>Android Play Store edition (Intense Media Downloader)</h3>
             <ul>
-              <li>Preferences (theme, notification toggles, sound choice/volume, Device Connect display name/enabled flag) in <code>imd_playstore_prefs</code>.</li>
-              <li>Device Connect identity key, device ID, and paired Windows device metadata/shared secrets in Keystore-backed <code>EncryptedSharedPreferences</code> (<code>imd_playstore_dc_secure</code>), falling back to app-private <code>imd_playstore_dc_fallback</code> only if Keystore fails.</li>
-              <li>No SQLite download history database is maintained. The Downloads tab lists files currently present inside app-specific storage (internal folder name <code>Download/IntenseLinkDownloader/</code> under external app files, or <code>files/IntenseLinkDownloader/</code> internally; this legacy directory name is retained solely for storage compatibility with existing installs).</li>
+              <li>Preferences (theme, save location mode, concurrency, duplicate skipping, notification toggles, sound choice/volume, Device Connect display name/enabled flag) in <code>imd_playstore_prefs</code>.</li>
+              <li>Device Connect identity key, Argon2id PIN hash/secret, device ID, and paired device metadata/shared secrets in Keystore-backed <code>EncryptedSharedPreferences</code> (<code>imd_playstore_dc_secure</code>), falling back to app-private <code>imd_playstore_dc_fallback</code> only if Keystore fails.</li>
+              <li>Download queue, progress, history, and Device Connect transfer records in local SQLite (<code>imd_playstore.db</code>).</li>
+              <li>Downloaded and converted files saved to public <code>Download/IntenseMediaDownloader/</code> via <code>MediaStore.Downloads</code> (API 29+), or app-specific storage (internal folder name retained for compatibility with existing installs).</li>
               <li>Backups and device-to-device transfers are disabled via <code>android:allowBackup="false"</code>, <code>backup_rules.xml</code>, and <code>data_extraction_rules.xml</code>.</li>
             </ul>
           </section>
@@ -250,8 +251,7 @@
           <section id="imports">
             <h2>6. Imported files and Telegram exports</h2>
             <ul>
-              <li><strong>Windows &amp; Android Uncensored +:</strong> Telegram Desktop exports (<code>.zip</code>, HTML, JSON), CSV, TXT, and pasted text are parsed locally. ZIP archives are read in memory without executing scripts or extracting embedded HTML/JS/attachments. On Windows, only extracted link metadata (URL, provider, type, title, optional message date, status) is kept in SQLite, not full chat histories.</li>
-              <li><strong>Android Play Store:</strong> Bulk imports and Telegram export parsing are not included.</li>
+              <li><strong>All editions:</strong> Supported text/data exports (<code>.zip</code>, HTML, JSON, CSV, TXT, Markdown) are parsed locally in memory without executing scripts or extracting embedded attachments. On Windows, only extracted link metadata is kept in SQLite, not full chat histories. Android Play Store uses Android's Storage Access Framework document picker with strict entry and size limits.</li>
             </ul>
           </section>
 
@@ -293,8 +293,9 @@
             <h3>Android Play Store (<code>Android/PlayStore</code>)</h3>
             <ul>
               <li><code>INTERNET</code>: user-requested HTTPS downloads and optional local Wi-Fi Device Connect transfers.</li>
+              <li><code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>: normal (non-runtime) permissions for optional local Wi-Fi Device Connect discovery.</li>
               <li><code>POST_NOTIFICATIONS</code>: optional runtime permission (Android 13+) for download alerts.</li>
-              <li><code>FOREGROUND_SERVICE</code> and <code>FOREGROUND_SERVICE_DATA_SYNC</code>: keeps user-started downloads running with a visible notification.</li>
+              <li><code>FOREGROUND_SERVICE</code> and <code>FOREGROUND_SERVICE_DATA_SYNC</code>: keeps user-started active downloads running with a visible notification and Cancel action (stops immediately on finish/cancel/timeout).</li>
               <li>No storage, all-files, location, contacts, camera, microphone, media-library, or account permission is requested. AndroidX adds the internal signature-level <code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>.</li>
             </ul>
           </section>
@@ -304,7 +305,7 @@
             <ul>
               <li><strong>Windows:</strong> When enabled, checks GitHub Releases for <code>yt-dlp/yt-dlp</code> (or nightly), <code>denoland/deno</code>, <code>BtbN/FFmpeg-Builds</code> (optional <code>IntenseSoftwares/Intense-Projects-Libraries</code> fallback), and app updates from <code>IntenseSoftwares/IntenseMediaDownloader</code>. External tool archives are verified against SHA-256 checksums before swap; app updates verify Tauri Ed25519 signatures against the bundled public key.</li>
               <li><strong>Android Uncensored +:</strong> Bundles <code>youtubedl-android</code> (<code>yt-dlp</code> + FFmpeg), <code>OkHttp</code>, <code>BouncyCastle</code>, <code>commons-compress</code>, and AndroidX/Compose. Includes a manual <strong>Update yt-dlp</strong> button in Settings.</li>
-              <li><strong>Android Play Store:</strong> Bundles only <code>AndroidX</code> / Jetpack Compose (including <code>security-crypto</code> and <code>FileProvider</code>), Kotlin Coroutines, <code>OkHttp</code>, and <code>BouncyCastle</code>. No advertising, analytics, or self-updater SDK is bundled.</li>
+              <li><strong>Android Play Store:</strong> Bundles only <code>AndroidX</code> / Jetpack Compose (including <code>security-crypto</code> and <code>FileProvider</code>), Kotlin Coroutines, <code>OkHttp</code>, <code>BouncyCastle</code>, and pure-Java <code>commons-compress</code> (ZIP/TAR.GZ archives). No native extraction binaries, advertising, analytics, or self-updater SDK is bundled.</li>
             </ul>
           </section>
 
@@ -314,7 +315,7 @@
             <ul>
               <li><strong>Windows:</strong> Clearing entries from Downloads, History, Failed, or Import History removes SQLite records only; saved media files stay untouched unless you confirm deletion. Remove cookie profiles in Settings (or click <strong>Clear Social Session Data</strong>). Uninstall or delete <code>%APPDATA%\Intense Media Downloader</code> to remove all local state.</li>
               <li><strong>Android Uncensored +:</strong> Delete jobs, paired devices, or saved files in the app or file manager, or clear App Storage / uninstall the app.</li>
-              <li><strong>Android Play Store:</strong> Delete saved files from the <strong>Downloads</strong> tab (with confirmation), remove paired Windows devices from <strong>Connect</strong>, or clear App Storage / uninstall to wipe all preferences, keys, and downloads.</li>
+              <li><strong>Android Play Store:</strong> Delete saved files or clear history from the <strong>Queue</strong> tab (with confirmation), remove paired devices from <strong>Connect</strong>, or clear App Storage / uninstall to wipe all preferences, keys, and database entries.</li>
             </ul>
           </section>
 
