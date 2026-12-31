@@ -5,60 +5,117 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Privacy Policy for the KMV Notice Board Android application by Intense Softwares.">
-  <meta name="theme-color" content="#3159cf">
+  <meta name="theme-color" content="#fbfcfe">
   <link rel="canonical" href="https://intensesoftwares.github.io/IntenseSoftwares/kmv-notice-board/privacy/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Privacy Policy — KMV Notice Board">
-  <meta property="og:description" content="Privacy information for the KMV Notice Board Android application.">
+  <meta property="og:site_name" content="Intense Softwares">
+  <meta property="og:title" content="Privacy Policy | KMV Notice Board | Intense Softwares">
+  <meta property="og:description" content="Privacy Policy for the KMV Notice Board Android application by Intense Softwares.">
   <meta property="og:url" content="https://intensesoftwares.github.io/IntenseSoftwares/kmv-notice-board/privacy/">
-  <title>Privacy Policy - KMV Notice Board</title>
+  <meta property="og:image" content="https://intensesoftwares.github.io/IntenseSoftwares/kmv-notice-board/assets/logo.png">
+  <title>Privacy Policy | KMV Notice Board | Intense Softwares</title>
   <link rel="icon" href="../assets/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="../assets/logo.png">
+  <link rel="preload" href="../../assets/TARRGETLASERITAL.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try{var t=localStorage.getItem('site-theme');document.documentElement.dataset.theme=(t==='light'||t==='dark')?t:(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');}catch(e){}</script>
   <link rel="stylesheet" href="../../styles.css">
   <script src="../../script.js" defer></script>
 </head>
 
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <header class="site-header">
+
+  <header class="site-header" data-site-header>
     <div class="container header-inner">
       <a class="brand" href="../../" aria-label="Intense Softwares home">
-        <img class="brand-logo" data-brand-logo data-logo-light="../../assets/logo.png" data-logo-dark="../../assets/logowhite.png" src="../../assets/logo.png" alt="">
-        <span class="brand-name"><span>Intense</span><span>Softwares</span></span>
+        <img class="brand-logo brand-logo-light" src="../../assets/logo.png" alt="" width="38" height="38">
+        <img class="brand-logo brand-logo-dark" src="../../assets/logowhite.png" alt="" width="38" height="38">
+        <span class="brand-wordmark">Intense Softwares</span>
       </a>
-      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false"
-        aria-controls="site-navigation" aria-label="Toggle navigation">
-        <svg aria-hidden="true" viewBox="0 0 24 24">
-          <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-linecap="round"
-            stroke-width="2"></path>
-        </svg>
-      </button>
-      <nav class="site-nav" id="site-navigation" data-site-nav data-open="false" aria-label="Primary navigation">
-        <ul>
-          <li><a href="../../">Home</a></li>
-          <li><a href="../../#apps">Apps</a></li>
-          <li><a href="https://github.com/IntenseSoftwares">GitHub</a></li>
-          <li><a href="../../support/">Support</a></li>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../../">Home</a></li>
+          <li class="nav-dropdown" data-dropdown>
+            <button class="nav-dropdown-trigger is-active" type="button" aria-expanded="false" aria-controls="apps-menu" data-dropdown-trigger>
+              <span>Apps</span><svg class="chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            </button>
+            <div class="nav-dropdown-panel" id="apps-menu" data-dropdown-panel hidden>
+              <a href="../../intense-media-downloader/">
+                <span class="dropdown-title">Intense Media Downloader</span>
+                <span class="dropdown-meta">Windows &amp; Android</span>
+              </a>
+              <a href="../../paint-2d/">
+                <span class="dropdown-title">Paint 2D</span>
+                <span class="dropdown-meta">Windows</span>
+              </a>
+              <a href="../../kmv-notice-board/">
+                <span class="dropdown-title">KMV Notice Board</span>
+                <span class="dropdown-meta">Android</span>
+              </a>
+            </div>
+          </li>
+          <li><a class="nav-link" href="../../support/">Support</a></li>
+          <li><a class="nav-link" href="https://github.com/IntenseSoftwares">GitHub</a></li>
         </ul>
       </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 13A8.5 8.5 0 0 1 11 3.1 8.6 8.6 0 1 0 20.9 13Z"></path></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+          <span class="sr-only" data-theme-label>Switch to dark mode</span>
+        </button>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-navigation" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><line class="menu-line menu-line-top" x1="4" y1="7" x2="20" y2="7"></line><line class="menu-line menu-line-mid" x1="4" y1="12" x2="20" y2="12"></line><line class="menu-line menu-line-bot" x1="4" y1="17" x2="20" y2="17"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-navigation" data-mobile-drawer data-open="false" aria-hidden="true">
+      <div class="mobile-drawer-inner">
+        <nav aria-label="Mobile navigation">
+          <a class="mobile-nav-link" href="../../">Home</a>
+          <div class="mobile-group">
+            <p class="mobile-group-label">Apps</p>
+            <a class="mobile-nav-link" href="../../intense-media-downloader/">Intense Media Downloader</a>
+            <a class="mobile-nav-link" href="../../paint-2d/">Paint 2D</a>
+            <a class="mobile-nav-link" href="../../kmv-notice-board/">KMV Notice Board</a>
+          </div>
+          <a class="mobile-nav-link" href="../../support/">Support</a>
+          <a class="mobile-nav-link" href="https://github.com/IntenseSoftwares">GitHub</a>
+        </nav>
+      </div>
     </div>
   </header>
+  <div class="mobile-scrim" data-mobile-scrim data-open="false" aria-hidden="true"></div>
 
   <main id="main-content">
-    <section class="page-hero" aria-labelledby="page-title">
+    <section class="page-header" aria-labelledby="page-title">
       <div class="container">
-        <img class="policy-app-logo" src="../assets/logo.png" alt="KMV Notice Board logo">
-        <p class="eyebrow">KMV Notice Board</p>
-        <h1 id="page-title">Privacy Policy</h1>
-        <p class="lede">This policy explains how KMV Notice Board, developed by Intense Softwares, handles information
-          when the app is used.</p>
-        <p class="kicker">Last updated: 1 September 2026</p>
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href="../../">Home</a></li>
+            <li><a href="../">KMV Notice Board</a></li>
+            <li aria-current="page">Privacy Policy</li>
+          </ol>
+        </nav>
+        <div class="product-identity">
+          <img class="product-hero-icon" src="../assets/logo.png" alt="KMV Notice Board logo" width="52" height="52">
+          <div>
+            <p class="eyebrow" style="margin-bottom: 0.25rem;">KMV Notice Board</p>
+            <h1 id="page-title" style="margin-bottom: 0;">Privacy Policy</h1>
+          </div>
+        </div>
+        <p class="lede">This policy explains how KMV Notice Board, developed by Intense Softwares, handles information when the app is used.</p>
+        <p class="meta-line">Last updated: 1 September 2026</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container policy-layout">
         <aside class="policy-nav" aria-label="Privacy policy sections">
-          <h2>In this policy</h2>
+          <h2>Contents</h2>
           <ol>
             <li><a href="#information">Information collected</a></li>
             <li><a href="#network">Network access</a></li>
@@ -68,55 +125,41 @@
             <li><a href="#third-parties">Third parties</a></li>
             <li><a href="#advertising">Advertising</a></li>
             <li><a href="#children">Children's privacy</a></li>
-            <li><a href="#changes">Changes to this policy</a></li>
+            <li><a href="#changes">Changes and contact</a></li>
           </ol>
         </aside>
         <article class="policy-content">
           <section id="information">
             <h2>1. Information collected</h2>
-            <p>KMV Notice Board does not require account creation for its core functionality. The app does not
-              intentionally collect names, email addresses, phone numbers or other personal information for normal use.
-            </p>
-            <p>Some application state may be stored locally on the device so that the app can work as intended. This can
-              include seen notice identifiers, successful update timestamps, rating-prompt preferences and similar app
-              settings.</p>
+            <p>KMV Notice Board does not require account creation for its core functionality. The app does not intentionally collect names, email addresses, phone numbers, or other personal information for normal use.</p>
+            <p>Some application state is stored locally on the device so the app can function as intended, including seen notice identifiers, successful update timestamps, rating-prompt preferences, and similar settings.</p>
           </section>
           <section id="network">
             <h2>2. Network access</h2>
-            <p>The app connects directly to Khalisani Mahavidyalaya's public notice portal to retrieve publicly
-              available notices. These connections are made from the user's device using the user's network connection.
-            </p>
-            <p>Intense Softwares does not proxy these notice requests through a developer-operated backend and does not
-              operate a server for notice delivery.</p>
+            <p>The app connects directly to Khalisani Mahavidyalaya's public notice portal to retrieve publicly available notices using your device's internet connection. Intense Softwares does not proxy these requests through a developer-operated backend.</p>
           </section>
           <section id="notifications">
             <h2>3. Notifications</h2>
-            <p>The app may request Android notification permission. If permission is granted, notifications may be used
-              to alert the user about newly detected public notices.</p>
+            <p>The app may request Android notification permission. If granted, notifications alert you about newly detected public notices.</p>
           </section>
           <section id="storage">
             <h2>4. Local storage</h2>
             <p>Local app data may include:</p>
             <ul>
-              <li>seen notice identifiers;</li>
-              <li>the last successful update time;</li>
-              <li>app-open or rating-prompt state; and</li>
-              <li>similar settings needed for the app experience.</li>
+              <li>Seen notice identifiers</li>
+              <li>Last successful update time</li>
+              <li>App-open or rating-prompt state</li>
+              <li>Basic preferences needed for app behavior</li>
             </ul>
-            <p>This information is stored on the device rather than in a developer-operated online account or database.
-            </p>
+            <p>This information is stored on the device rather than in a developer-operated online account or database.</p>
           </section>
           <section id="documents">
             <h2>5. PDFs and documents</h2>
-            <p>When a user opens a notice, the app may retrieve public notice PDFs or other documents from the college's
-              notice system. Intense Softwares does not claim ownership of those documents.</p>
+            <p>When you open a notice, the app may retrieve public PDFs or documents from the college's notice system. Intense Softwares does not claim ownership of those documents.</p>
           </section>
           <section id="third-parties">
             <h2>6. Third parties</h2>
-            <p>The app may open Google Play when a user chooses to rate, install or update the app. It may also open
-              external websites when a user selects a link. Those destinations handle information according to their own
-              policies.</p>
-            <p>KMV Notice Board does not intentionally sell personal data.</p>
+            <p>The app may open Google Play or external websites when you select a link. Those destinations handle information under their own policies. KMV Notice Board does not intentionally sell personal data.</p>
           </section>
           <section id="advertising">
             <h2>7. Advertising</h2>
@@ -124,26 +167,12 @@
           </section>
           <section id="children">
             <h2>8. Children's privacy</h2>
-            <p>The app is not designed to collect personal information from children. Because the app does not require
-              accounts or intentionally collect personal information for normal use, it is intended to limit the
-              information needed to provide its core notice-viewing functionality.</p>
+            <p>The app is not designed to collect personal information from children and does not require accounts or personal profiles.</p>
           </section>
           <section id="changes">
-            <h2>9. Changes to this policy</h2>
-            <p>
-              This policy may be updated when the app's behavior changes. The date at
-              the top of this page will be updated when a revised policy is published.
-            </p>
-            <p>
-              For support or privacy-related enquiries, contact
-              <a href="mailto:contact.intensenetwork@gmail.com">
-                contact.intensenetwork@gmail.com
-              </a>.
-            </p>
-            <p>
-              You can also visit
-              <a href="../../support/">KMV Notice Board Support</a>.
-            </p>
+            <h2>9. Changes and contact</h2>
+            <p>This policy may be updated when the app's behavior changes, with a revised date shown at the top of this page.</p>
+            <p>For support or privacy questions, email <a href="mailto:contact.intensenetwork@gmail.com">contact.intensenetwork@gmail.com</a> or visit <a href="../../support/#kmv-notice-board">KMV Notice Board Support</a>.</p>
           </section>
         </article>
       </div>
@@ -152,23 +181,62 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
-        <a class="footer-brand" href="../../" aria-label="Intense Softwares home">
-          <img class="brand-logo" data-brand-logo data-logo-light="../../assets/logo.png" data-logo-dark="../../assets/logowhite.png" src="../../assets/logo.png" alt="">
-          <span class="brand-name"><span>Intense</span><span>Softwares</span></span>
-        </a>
-        <p class="footer-note">Independent software and applications for Android and Windows.</p>
+      <div class="footer-top">
+        <div class="footer-brand-block">
+          <a class="brand" href="../../" aria-label="Intense Softwares home">
+            <img class="brand-logo brand-logo-light" src="../../assets/logo.png" alt="" width="34" height="34">
+            <img class="brand-logo brand-logo-dark" src="../../assets/logowhite.png" alt="" width="34" height="34">
+            <span class="brand-wordmark">Intense Softwares</span>
+          </a>
+          <p>Independent software for Windows and Android, built for practical everyday use.</p>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h2 class="footer-heading">Products</h2>
+            <ul>
+              <li><a href="../../intense-media-downloader/">Intense Media Downloader</a></li>
+              <li><a href="../../paint-2d/">Paint 2D</a></li>
+              <li><a href="../../kmv-notice-board/">KMV Notice Board</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h2 class="footer-heading">Resources</h2>
+            <ul>
+              <li><a href="../../support/">Support</a></li>
+              <li><a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/wiki">Documentation (Wiki)</a></li>
+              <li><a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases">Releases</a></li>
+              <li><a href="https://github.com/IntenseSoftwares">GitHub</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h2 class="footer-heading">Company</h2>
+            <ul>
+              <li><a href="../../">Home</a></li>
+              <li><a href="../../#approach">Approach</a></li>
+              <li><a href="../../support/#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h2 class="footer-heading">Legal</h2>
+            <ul>
+              <li><a href="../../privacy/">Website Privacy</a></li>
+              <li><a href="../../terms/">Website Terms</a></li>
+              <li><a href="../../intense-media-downloader/privacy/">IMD Privacy Policy</a></li>
+              <li><a href="../../intense-media-downloader/terms/">IMD Terms of Use</a></li>
+              <li><a href="../../paint-2d/privacy/">Paint 2D Privacy</a></li>
+              <li><a href="../../paint-2d/terms/">Paint 2D Terms</a></li>
+              <li><a href="../../kmv-notice-board/privacy/" aria-current="page">KMV Notice Board Privacy</a></li>
+            </ul>
+          </div>
+        </div>
       </div>
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="../../">Home</a>
-        <a href="../../#apps">Apps</a>
-        <a href="https://github.com/IntenseSoftwares">GitHub</a>
-        <a href="../../support/">Support</a>
-        <a href="../../privacy/">Privacy Policy</a>
-        <a href="../../terms/">Terms &amp; Conditions</a>
-      </nav>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year>2026</span> Intense Softwares.</p>
+        <p>Maintained by Parijat Das.</p>
+      </div>
     </div>
-    <p class="footer-bottom">© <span data-current-year>2026</span> Intense Softwares.</p>
   </footer>
 </body>
 

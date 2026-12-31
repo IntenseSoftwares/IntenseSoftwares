@@ -4,210 +4,220 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description"
-    content="KMV Notice Board is an independent Android app for viewing publicly available Khalisani Mahavidyalaya notices.">
-  <meta name="theme-color" content="#3159cf">
+  <meta name="description" content="KMV Notice Board is an independent Android app for viewing publicly available Khalisani Mahavidyalaya notices.">
+  <meta name="theme-color" content="#fbfcfe">
   <link rel="canonical" href="https://intensesoftwares.github.io/IntenseSoftwares/kmv-notice-board/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="KMV Notice Board — Khalisani Mahavidyalaya Notices">
-  <meta property="og:description"
-    content="An independent application for viewing publicly available Khalisani Mahavidyalaya notices.">
+  <meta property="og:site_name" content="Intense Softwares">
+  <meta property="og:title" content="KMV Notice Board | Intense Softwares">
+  <meta property="og:description" content="KMV Notice Board is an independent Android app for viewing publicly available Khalisani Mahavidyalaya notices.">
   <meta property="og:url" content="https://intensesoftwares.github.io/IntenseSoftwares/kmv-notice-board/">
-  <title>KMV Notice Board - Khalisani Mahavidyalaya Notices</title>
+  <meta property="og:image" content="https://intensesoftwares.github.io/IntenseSoftwares/kmv-notice-board/assets/logo.png">
+  <title>KMV Notice Board | Intense Softwares</title>
   <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="preload" href="../assets/TARRGETLASERITAL.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try{var t=localStorage.getItem('site-theme');document.documentElement.dataset.theme=(t==='light'||t==='dark')?t:(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');}catch(e){}</script>
   <link rel="stylesheet" href="../styles.css">
   <script src="../script.js" defer></script>
 </head>
 
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <header class="site-header">
+
+  <header class="site-header" data-site-header>
     <div class="container header-inner">
       <a class="brand" href="../" aria-label="Intense Softwares home">
-        <img class="brand-logo" data-brand-logo data-logo-light="../assets/logo.png" data-logo-dark="../assets/logowhite.png" src="../assets/logo.png" alt="">
-        <span class="brand-name"><span>Intense</span><span>Softwares</span></span>
+        <img class="brand-logo brand-logo-light" src="../assets/logo.png" alt="" width="38" height="38">
+        <img class="brand-logo brand-logo-dark" src="../assets/logowhite.png" alt="" width="38" height="38">
+        <span class="brand-wordmark">Intense Softwares</span>
       </a>
-      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false"
-        aria-controls="site-navigation" aria-label="Toggle navigation">
-        <svg aria-hidden="true" viewBox="0 0 24 24">
-          <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-linecap="round"
-            stroke-width="2"></path>
-        </svg>
-      </button>
-      <nav class="site-nav" id="site-navigation" data-site-nav data-open="false" aria-label="Primary navigation">
-        <ul>
-          <li><a href="../">Home</a></li>
-          <li><a href="../#apps">Apps</a></li>
-          <li><a href="https://github.com/IntenseSoftwares">GitHub</a></li>
-          <li><a href="../support/">Support</a></li>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../">Home</a></li>
+          <li class="nav-dropdown" data-dropdown>
+            <button class="nav-dropdown-trigger is-active" type="button" aria-expanded="false" aria-controls="apps-menu" data-dropdown-trigger>
+              <span>Apps</span><svg class="chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            </button>
+            <div class="nav-dropdown-panel" id="apps-menu" data-dropdown-panel hidden>
+              <a href="../intense-media-downloader/">
+                <span class="dropdown-title">Intense Media Downloader</span>
+                <span class="dropdown-meta">Windows &amp; Android</span>
+              </a>
+              <a href="../paint-2d/">
+                <span class="dropdown-title">Paint 2D</span>
+                <span class="dropdown-meta">Windows</span>
+              </a>
+              <a href="../kmv-notice-board/" aria-current="page">
+                <span class="dropdown-title">KMV Notice Board</span>
+                <span class="dropdown-meta">Android</span>
+              </a>
+            </div>
+          </li>
+          <li><a class="nav-link" href="../support/">Support</a></li>
+          <li><a class="nav-link" href="https://github.com/IntenseSoftwares">GitHub</a></li>
         </ul>
       </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 13A8.5 8.5 0 0 1 11 3.1 8.6 8.6 0 1 0 20.9 13Z"></path></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+          <span class="sr-only" data-theme-label>Switch to dark mode</span>
+        </button>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-navigation" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><line class="menu-line menu-line-top" x1="4" y1="7" x2="20" y2="7"></line><line class="menu-line menu-line-mid" x1="4" y1="12" x2="20" y2="12"></line><line class="menu-line menu-line-bot" x1="4" y1="17" x2="20" y2="17"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-navigation" data-mobile-drawer data-open="false" aria-hidden="true">
+      <div class="mobile-drawer-inner">
+        <nav aria-label="Mobile navigation">
+          <a class="mobile-nav-link" href="../">Home</a>
+          <div class="mobile-group">
+            <p class="mobile-group-label">Apps</p>
+            <a class="mobile-nav-link" href="../intense-media-downloader/">Intense Media Downloader</a>
+            <a class="mobile-nav-link" href="../paint-2d/">Paint 2D</a>
+            <a class="mobile-nav-link" href="../kmv-notice-board/" aria-current="page">KMV Notice Board</a>
+          </div>
+          <a class="mobile-nav-link" href="../support/">Support</a>
+          <a class="mobile-nav-link" href="https://github.com/IntenseSoftwares">GitHub</a>
+        </nav>
+      </div>
     </div>
   </header>
+  <div class="mobile-scrim" data-mobile-scrim data-open="false" aria-hidden="true"></div>
 
   <main id="main-content">
-    <section class="page-hero" aria-labelledby="page-title">
-      <div class="container hero-grid">
+    <section class="page-header" aria-labelledby="page-title">
+      <div class="container product-hero-grid">
         <div>
-          <p class="eyebrow">Android application</p>
-          <p class="kicker">By Intense Softwares</p>
-
-          <h1 id="page-title">KMV Notice Board</h1>
-
-          <p class="lede">
-            KMV Notice Board helps students keep track of publicly available
-            notices from Khalisani Mahavidyalaya. It is an independent
-            application and is not presented as a college-operated service.
-          </p>
-
-          <div class="actions">
-            <a class="button button-primary"
-              href="https://play.google.com/store/apps/details?id=com.intensesoftwares.kmvnoticeboard">
-              Get it on Google Play
-            </a>
-
-            <a class="button button-secondary" href="https://github.com/IntenseSoftwares">
-              GitHub
-            </a>
-
-            <a class="button button-secondary" href="https://www.khalisanicollege.ac.in/news.php">
-              College Notice Portal
-            </a>
-          </div>
-        </div>
-
-        <div class="app-preview" role="img" aria-label="Preview of the KMV Notice Board interface">
-
-          <div class="phone" aria-hidden="true">
-            <div class="phone-screen">
-
-              <div class="phone-status">
-                <span>9:41</span>
-                <span>●●●</span>
-              </div>
-
-              <div class="phone-title">
-                <img class="phone-logo" src="assets/logo.png" alt=""> Notice Board
-              </div>
-
-              <p class="phone-label">Latest notices</p>
-
-              <div class="notice-row">
-                <span class="notice-type">EXAMINATION</span>
-                <div class="notice-line"></div>
-                <div class="notice-line"></div>
-              </div>
-
-              <div class="notice-row">
-                <span class="notice-type">ACADEMIC</span>
-                <div class="notice-line"></div>
-                <div class="notice-line"></div>
-              </div>
-
-              <div class="notice-row">
-                <span class="notice-type">TENDER</span>
-                <div class="notice-line"></div>
-                <div class="notice-line"></div>
-              </div>
-
+          <nav aria-label="Breadcrumb">
+            <ol class="breadcrumb">
+              <li><a href="../">Home</a></li>
+              <li><a href="../#apps">Apps</a></li>
+              <li aria-current="page">KMV Notice Board</li>
+            </ol>
+          </nav>
+          <div class="product-identity">
+            <img class="product-hero-icon" src="assets/logo.png" alt="KMV Notice Board logo" width="60" height="60">
+            <div>
+              <p class="eyebrow" style="margin-bottom: 0.25rem;">Android application</p>
+              <h1 id="page-title" style="margin-bottom: 0;">KMV Notice Board</h1>
             </div>
           </div>
-
-          <p class="preview-caption">
-            Concept illustration of the app interface.
-          </p>
-
+          <p class="lede">An independent Android application for keeping up with publicly available examination, academic, and tender notices from Khalisani Mahavidyalaya. It is not operated or endorsed by the college.</p>
+          <div class="actions" style="margin-bottom: 1.2rem;">
+            <a class="button button-primary" href="https://www.khalisanicollege.ac.in/news.php">College notice portal</a>
+            <a class="button button-secondary" href="../support/#kmv-notice-board">Support</a>
+            <a class="button button-secondary" href="privacy/">Privacy Policy</a>
+          </div>
+          <p class="notice"><strong>Availability note:</strong> The Google Play listing for <code>com.intensesoftwares.kmvnoticeboard</code> returned HTTP 404 and could not be verified as publicly active during the last site audit. Public notices remain directly accessible on the college notice portal.</p>
         </div>
+
+        <aside class="facts-panel" aria-label="KMV Notice Board overview">
+          <h2>At a glance</h2>
+          <dl class="facts-list">
+            <div>
+              <dt>Platform</dt>
+              <dd>Android</dd>
+            </div>
+            <div>
+              <dt>Package ID</dt>
+              <dd><code>com.intensesoftwares.kmvnoticeboard</code></dd>
+            </div>
+            <div>
+              <dt>Cost and ads</dt>
+              <dd>Free, no advertisements</dd>
+            </div>
+            <div>
+              <dt>Account</dt>
+              <dd>Not required</dd>
+            </div>
+            <div>
+              <dt>Notice source</dt>
+              <dd>Khalisani Mahavidyalaya public notice website</dd>
+            </div>
+          </dl>
+        </aside>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="features-title">
+    <section class="section section-subtle" aria-labelledby="features-title">
       <div class="container split-grid">
         <div>
-          <p class="eyebrow">Designed for updates</p>
-          <h2 id="features-title">The notices you need, in one place.</h2>
-          <p class="lede">The app retrieves data directly from Khalisani Mahavidyalaya's public notice website, then
-            presents it in a convenient mobile experience.</p>
+          <p class="eyebrow">Features</p>
+          <h2 id="features-title">Public notices in one mobile view</h2>
+          <p class="lede">The app fetches notices directly from the college's public notice system using your device's internet connection, with no intermediary server operated by Intense Softwares.</p>
         </div>
-        <div>
-          <ul class="feature-list" aria-label="KMV Notice Board features">
-            <li>Examination, academic and tender notices</li>
-            <li>Local notice history</li>
-            <li>New notice notifications</li>
-            <li>Direct notice and PDF viewing</li>
-            <li>Pull to refresh</li>
-            <li>Last successful update timestamp</li>
-            <li>No advertisements or account required</li>
-          </ul>
-        </div>
+        <ul class="check-list" aria-label="KMV Notice Board features">
+          <li>Examination, academic, and tender notice categories</li>
+          <li>Local notice history and last successful update timestamp</li>
+          <li>Optional notifications for newly detected notices</li>
+          <li>Direct notice and PDF viewing from the college portal</li>
+          <li>Pull-to-refresh for immediate manual checks</li>
+          <li>No advertisements or account creation</li>
+        </ul>
       </div>
     </section>
 
-    <section class="section section-muted" aria-labelledby="how-title">
+    <section class="section" aria-labelledby="how-title">
       <div class="container">
-        <div class="section-heading">
+        <div class="section-header">
           <p class="eyebrow">How it works</p>
-          <h2 id="how-title">From the public portal to your device.</h2>
-          <p>The app contacts the college's public notice system using your device's internet connection.</p>
+          <h2 id="how-title">Direct from the public portal</h2>
+          <p>All requests travel from your Android device directly to the college's public notice system.</p>
         </div>
-        <div class="flow"
-          aria-label="College public notice portal, then KMV Notice Board, then notice list, then notification or PDF viewer">
-          <div class="flow-step">College public notice portal</div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-step">KMV Notice Board</div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-step">Notice list</div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-step">Notification or PDF viewer</div>
-        </div>
+        <ol class="steps-list">
+          <li><strong>Public portal</strong><span>Khalisani Mahavidyalaya publishes notices online.</span></li>
+          <li><strong>Direct fetch</strong><span>Your device reads the public notice feed directly.</span></li>
+          <li><strong>Local list</strong><span>Seen notice IDs and timestamps stay on the device.</span></li>
+          <li><strong>Alert or PDF</strong><span>Open the notice page or PDF document directly.</span></li>
+        </ol>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="sources-title">
+    <section class="section section-subtle" id="sources" aria-labelledby="sources-title">
       <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Public notice sources</p>
-          <h2 id="sources-title">Categories from the college notice system.</h2>
-          <p>These links open the publicly available source pages maintained by Khalisani Mahavidyalaya.</p>
+        <div class="section-header">
+          <p class="eyebrow">Public sources</p>
+          <h2 id="sources-title">Official college notice categories</h2>
+          <p>These links open the public pages maintained by Khalisani Mahavidyalaya.</p>
         </div>
-        <div class="info-grid">
-          <article class="info-card">
-            <div class="info-card-icon" aria-hidden="true">E</div>
+        <div class="links-grid">
+          <article class="links-card">
             <h3>Examination</h3>
-            <p>Exam-related public notices from the college portal.</p>
-            <p><a href="https://khalisanicollege.in/NoticePortal/NoticeWebsite_KHSM.aspx?ntid=2">Open examination
-                notices</a></p>
+            <p>Examination-related public notices from the college portal.</p>
+            <a class="text-link" href="https://khalisanicollege.in/NoticePortal/NoticeWebsite_KHSM.aspx?ntid=2">Open examination notices</a>
           </article>
-          <article class="info-card">
-            <div class="info-card-icon" aria-hidden="true">A</div>
+          <article class="links-card">
             <h3>Academic</h3>
             <p>Academic public notices from the college portal.</p>
-            <p><a href="https://khalisanicollege.in/NoticePortal/NoticeWebsite_KHSM.aspx?ntid=3">Open academic
-                notices</a></p>
+            <a class="text-link" href="https://khalisanicollege.in/NoticePortal/NoticeWebsite_KHSM.aspx?ntid=3">Open academic notices</a>
           </article>
-          <article class="info-card">
-            <div class="info-card-icon" aria-hidden="true">T</div>
+          <article class="links-card">
             <h3>Tender</h3>
             <p>Tender-related public notices from the college portal.</p>
-            <p><a href="https://khalisanicollege.in/NoticePortal/NoticeWebsite_KHSM.aspx?ntid=4">Open tender notices</a>
-            </p>
+            <a class="text-link" href="https://khalisanicollege.in/NoticePortal/NoticeWebsite_KHSM.aspx?ntid=4">Open tender notices</a>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section section-muted" aria-labelledby="privacy-title">
+    <section class="section" aria-labelledby="privacy-title">
       <div class="container split-grid">
         <div>
-          <p class="eyebrow">Privacy</p>
-          <h2 id="privacy-title">Built without an account or ads.</h2>
-          <p class="lede">The app does not need an account for normal use. Notice state and settings are stored locally
-            on the device, and the app contacts the college's public website directly to retrieve notices.</p>
+          <p class="eyebrow">Privacy and support</p>
+          <h2 id="privacy-title">No developer backend or ads</h2>
+          <p class="lede">Notice state and preferences remain on your device. Intense Softwares does not operate a server for notice delivery.</p>
         </div>
-        <div class="notice">
-          <strong>Important:</strong> Intense Softwares does not operate a server for notice delivery. The app uses the
-          user's internet connection to reach the public college notice portal.
-          <p><a href="privacy/">Read the KMV Notice Board privacy policy</a></p>
+        <div class="links-card">
+          <h3>Helpful links</h3>
+          <p><a class="text-link" href="privacy/">KMV Notice Board Privacy Policy</a></p>
+          <p><a class="text-link" href="../support/#kmv-notice-board">KMV Notice Board Support</a></p>
+          <p><a class="text-link" href="mailto:contact.intensenetwork@gmail.com">Email Intense Softwares</a></p>
         </div>
       </div>
     </section>
@@ -215,23 +225,62 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
-        <a class="footer-brand" href="../" aria-label="Intense Softwares home">
-          <img class="brand-logo" data-brand-logo data-logo-light="../assets/logo.png" data-logo-dark="../assets/logowhite.png" src="../assets/logo.png" alt="">
-          <span class="brand-name"><span>Intense</span><span>Softwares</span></span>
-        </a>
-        <p class="footer-note">Independent software and applications for Android and Windows.</p>
+      <div class="footer-top">
+        <div class="footer-brand-block">
+          <a class="brand" href="../" aria-label="Intense Softwares home">
+            <img class="brand-logo brand-logo-light" src="../assets/logo.png" alt="" width="34" height="34">
+            <img class="brand-logo brand-logo-dark" src="../assets/logowhite.png" alt="" width="34" height="34">
+            <span class="brand-wordmark">Intense Softwares</span>
+          </a>
+          <p>Independent software for Windows and Android, built for practical everyday use.</p>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h2 class="footer-heading">Products</h2>
+            <ul>
+              <li><a href="../intense-media-downloader/">Intense Media Downloader</a></li>
+              <li><a href="../paint-2d/">Paint 2D</a></li>
+              <li><a href="../kmv-notice-board/" aria-current="page">KMV Notice Board</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h2 class="footer-heading">Resources</h2>
+            <ul>
+              <li><a href="../support/">Support</a></li>
+              <li><a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/wiki">Documentation (Wiki)</a></li>
+              <li><a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases">Releases</a></li>
+              <li><a href="https://github.com/IntenseSoftwares">GitHub</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h2 class="footer-heading">Company</h2>
+            <ul>
+              <li><a href="../">Home</a></li>
+              <li><a href="../#approach">Approach</a></li>
+              <li><a href="../support/#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h2 class="footer-heading">Legal</h2>
+            <ul>
+              <li><a href="../privacy/">Website Privacy</a></li>
+              <li><a href="../terms/">Website Terms</a></li>
+              <li><a href="../intense-media-downloader/privacy/">IMD Privacy Policy</a></li>
+              <li><a href="../intense-media-downloader/terms/">IMD Terms of Use</a></li>
+              <li><a href="../paint-2d/privacy/">Paint 2D Privacy</a></li>
+              <li><a href="../paint-2d/terms/">Paint 2D Terms</a></li>
+              <li><a href="../kmv-notice-board/privacy/">KMV Notice Board Privacy</a></li>
+            </ul>
+          </div>
+        </div>
       </div>
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="../">Home</a>
-        <a href="../#apps">Apps</a>
-        <a href="https://github.com/IntenseSoftwares">GitHub</a>
-        <a href="../support/">Support</a>
-        <a href="../privacy/">Privacy Policy</a>
-        <a href="../terms/">Terms &amp; Conditions</a>
-      </nav>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year>2026</span> Intense Softwares.</p>
+        <p>Maintained by Parijat Das.</p>
+      </div>
     </div>
-    <p class="footer-bottom">© <span data-current-year>2026</span> Intense Softwares.</p>
   </footer>
 </body>
 

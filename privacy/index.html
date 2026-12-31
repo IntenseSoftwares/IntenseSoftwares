@@ -4,59 +4,116 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy information for the Intense Softwares website, including its theme preference and external services.">
-  <meta name="theme-color" content="#3159cf">
+  <meta name="description" content="Privacy Policy for the Intense Softwares website, including local storage preferences and third-party requests.">
+  <meta name="theme-color" content="#fbfcfe">
   <link rel="canonical" href="https://intensesoftwares.github.io/IntenseSoftwares/privacy/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Privacy Policy — Intense Softwares">
-  <meta property="og:description" content="How the Intense Softwares website handles information.">
+  <meta property="og:site_name" content="Intense Softwares">
+  <meta property="og:title" content="Website Privacy Policy | Intense Softwares">
+  <meta property="og:description" content="Privacy Policy for the Intense Softwares website, including local storage preferences and third-party requests.">
   <meta property="og:url" content="https://intensesoftwares.github.io/IntenseSoftwares/privacy/">
-  <title>Privacy Policy — Intense Softwares</title>
+  <meta property="og:image" content="https://intensesoftwares.github.io/IntenseSoftwares/assets/logo.png">
+  <title>Website Privacy Policy | Intense Softwares</title>
   <link rel="icon" href="../assets/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="../assets/logo.png">
+  <link rel="preload" href="../assets/TARRGETLASERITAL.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try{var t=localStorage.getItem('site-theme');document.documentElement.dataset.theme=(t==='light'||t==='dark')?t:(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');}catch(e){}</script>
   <link rel="stylesheet" href="../styles.css">
   <script src="../script.js" defer></script>
 </head>
 
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <header class="site-header">
+
+  <header class="site-header" data-site-header>
     <div class="container header-inner">
       <a class="brand" href="../" aria-label="Intense Softwares home">
-        <img class="brand-logo" data-brand-logo data-logo-light="../assets/logo.png" data-logo-dark="../assets/logowhite.png" src="../assets/logo.png" alt="">
-        <span class="brand-name"><span>Intense</span><span>Softwares</span></span>
+        <img class="brand-logo brand-logo-light" src="../assets/logo.png" alt="" width="38" height="38">
+        <img class="brand-logo brand-logo-dark" src="../assets/logowhite.png" alt="" width="38" height="38">
+        <span class="brand-wordmark">Intense Softwares</span>
       </a>
-      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-navigation" aria-label="Toggle navigation">
-        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path></svg>
-      </button>
-      <nav class="site-nav" id="site-navigation" data-site-nav data-open="false" aria-label="Primary navigation">
-        <ul>
-          <li><a href="../">Home</a></li>
-          <li><a href="../#apps">Apps</a></li>
-          <li><a href="https://github.com/IntenseSoftwares">GitHub</a></li>
-          <li><a href="../support/">Support</a></li>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../">Home</a></li>
+          <li class="nav-dropdown" data-dropdown>
+            <button class="nav-dropdown-trigger" type="button" aria-expanded="false" aria-controls="apps-menu" data-dropdown-trigger>
+              <span>Apps</span><svg class="chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            </button>
+            <div class="nav-dropdown-panel" id="apps-menu" data-dropdown-panel hidden>
+              <a href="../intense-media-downloader/">
+                <span class="dropdown-title">Intense Media Downloader</span>
+                <span class="dropdown-meta">Windows &amp; Android</span>
+              </a>
+              <a href="../paint-2d/">
+                <span class="dropdown-title">Paint 2D</span>
+                <span class="dropdown-meta">Windows</span>
+              </a>
+              <a href="../kmv-notice-board/">
+                <span class="dropdown-title">KMV Notice Board</span>
+                <span class="dropdown-meta">Android</span>
+              </a>
+            </div>
+          </li>
+          <li><a class="nav-link" href="../support/">Support</a></li>
+          <li><a class="nav-link" href="https://github.com/IntenseSoftwares">GitHub</a></li>
         </ul>
       </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 13A8.5 8.5 0 0 1 11 3.1 8.6 8.6 0 1 0 20.9 13Z"></path></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+          <span class="sr-only" data-theme-label>Switch to dark mode</span>
+        </button>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-navigation" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><line class="menu-line menu-line-top" x1="4" y1="7" x2="20" y2="7"></line><line class="menu-line menu-line-mid" x1="4" y1="12" x2="20" y2="12"></line><line class="menu-line menu-line-bot" x1="4" y1="17" x2="20" y2="17"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-navigation" data-mobile-drawer data-open="false" aria-hidden="true">
+      <div class="mobile-drawer-inner">
+        <nav aria-label="Mobile navigation">
+          <a class="mobile-nav-link" href="../">Home</a>
+          <div class="mobile-group">
+            <p class="mobile-group-label">Apps</p>
+            <a class="mobile-nav-link" href="../intense-media-downloader/">Intense Media Downloader</a>
+            <a class="mobile-nav-link" href="../paint-2d/">Paint 2D</a>
+            <a class="mobile-nav-link" href="../kmv-notice-board/">KMV Notice Board</a>
+          </div>
+          <a class="mobile-nav-link" href="../support/">Support</a>
+          <a class="mobile-nav-link" href="https://github.com/IntenseSoftwares">GitHub</a>
+        </nav>
+      </div>
     </div>
   </header>
+  <div class="mobile-scrim" data-mobile-scrim data-open="false" aria-hidden="true"></div>
 
   <main id="main-content">
-    <section class="page-hero" aria-labelledby="page-title">
+    <section class="page-header" aria-labelledby="page-title">
       <div class="container">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href="../">Home</a></li>
+            <li aria-current="page">Website Privacy Policy</li>
+          </ol>
+        </nav>
         <p class="eyebrow">Intense Softwares website</p>
         <h1 id="page-title">Privacy Policy</h1>
-        <p class="lede">This policy describes the information practices of the Intense Softwares website. Product applications have their own privacy policies.</p>
-        <p class="kicker">Last updated: 4 December 2026</p>
+        <p class="lede">This policy describes the information practices of the Intense Softwares website. Individual applications have their own privacy policies linked in the footer.</p>
+        <p class="meta-line">Last updated: 31 December 2026</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container policy-layout">
         <aside class="policy-nav" aria-label="Privacy policy sections">
-          <h2>In this policy</h2>
+          <h2>Contents</h2>
           <ol>
             <li><a href="#site">The website</a></li>
-            <li><a href="#theme">Theme preference</a></li>
-            <li><a href="#services">Third-party services</a></li>
+            <li><a href="#storage">Browser local storage</a></li>
+            <li><a href="#services">Third-party requests</a></li>
             <li><a href="#links">External links and email</a></li>
             <li><a href="#changes">Policy changes</a></li>
             <li><a href="#contact">Contact</a></li>
@@ -65,26 +122,34 @@
         <article class="policy-content">
           <section id="site">
             <h2>1. The website</h2>
-            <p>This is a static website hosted on GitHub Pages. It does not provide website accounts, a contact form or a database, and the site code does not include advertising or analytics scripts.</p>
-            <p>As with other websites, GitHub Pages and the services used to connect to it handle the technical requests needed to deliver pages. Their own privacy information applies to those services.</p>
+            <p>This is a static website hosted on GitHub Pages. It does not offer user accounts, a contact form, or a database, and the site code contains no advertising or analytics scripts.</p>
+            <p>GitHub Pages handles the technical requests needed to deliver pages under GitHub's own privacy practices.</p>
           </section>
-          <section id="theme">
-            <h2>2. Theme preference</h2>
-            <p>The site stores your light or dark theme choice in your browser's local storage under the key <code>site-theme</code>. This keeps the selected appearance when you return to the site. If there is no saved choice, the site uses your device's preferred color scheme.</p>
-            <p>The website code does not use this preference to identify you or send it to Intense Softwares.</p>
+          <section id="storage">
+            <h2>2. Browser local storage</h2>
+            <p>The site uses browser local storage for two functional preferences:</p>
+            <ul>
+              <li><code>site-theme</code>: saves your light or dark theme choice. If unset, the site follows your device color-scheme preference.</li>
+              <li><code>gh-latest-release:IntenseSoftwares/IntenseMediaDownloader</code>: caches the latest public release tag string and timestamp for 15 minutes to avoid repeated GitHub API calls.</li>
+            </ul>
+            <p>Neither value is used to identify you or sent to Intense Softwares.</p>
           </section>
           <section id="services">
-            <h2>3. Third-party services</h2>
-            <p>The Paint 2D page loads the Microsoft Store badge component from Microsoft so the Store badge can be displayed and used. Your browser requests that component from Microsoft; Microsoft handles that request under its own privacy terms.</p>
+            <h2>3. Third-party requests</h2>
+            <ul>
+              <li><strong>GitHub API:</strong> Pages that show the current Intense Media Downloader release tag request public release metadata from <code>api.github.com</code>.</li>
+              <li><strong>Microsoft Store badge:</strong> The Paint 2D page loads the Microsoft Store badge script from <code>get.microsoft.com</code> so the official Store badge can render.</li>
+            </ul>
+            <p>Those providers process standard request metadata (such as IP address and browser headers) under their own privacy policies.</p>
           </section>
           <section id="links">
             <h2>4. External links and email</h2>
-            <p>The site links to services such as GitHub, Google Play, Telegram, Instagram, YouTube, X, Linktree and public college websites. If you open one of those links, the destination provider's privacy practices apply.</p>
-            <p>Email links open your email application or service. Intense Softwares receives information only if you choose to send an email; the email provider may process the message as part of its service.</p>
+            <p>This website links to GitHub, Microsoft Store, Telegram, Instagram, YouTube, X, Linktree, and Khalisani Mahavidyalaya's public notice portal. Destination providers apply their own policies when you follow those links.</p>
+            <p>Email links open your mail client. Intense Softwares receives your message only if you choose to send it.</p>
           </section>
           <section id="changes">
             <h2>5. Changes to this policy</h2>
-            <p>This policy may be revised if the website's information practices change. The date at the top of this page will be updated when a new version is published.</p>
+            <p>This policy may be revised when the website's behavior changes, with the updated date shown at the top of this page.</p>
           </section>
           <section id="contact">
             <h2>6. Contact</h2>
@@ -97,23 +162,62 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
-        <a class="footer-brand" href="../" aria-label="Intense Softwares home">
-          <img class="brand-logo" data-brand-logo data-logo-light="../assets/logo.png" data-logo-dark="../assets/logowhite.png" src="../assets/logo.png" alt="">
-          <span class="brand-name"><span>Intense</span><span>Softwares</span></span>
-        </a>
-        <p class="footer-note">Independent software and applications for Android and Windows.</p>
+      <div class="footer-top">
+        <div class="footer-brand-block">
+          <a class="brand" href="../" aria-label="Intense Softwares home">
+            <img class="brand-logo brand-logo-light" src="../assets/logo.png" alt="" width="34" height="34">
+            <img class="brand-logo brand-logo-dark" src="../assets/logowhite.png" alt="" width="34" height="34">
+            <span class="brand-wordmark">Intense Softwares</span>
+          </a>
+          <p>Independent software for Windows and Android, built for practical everyday use.</p>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h2 class="footer-heading">Products</h2>
+            <ul>
+              <li><a href="../intense-media-downloader/">Intense Media Downloader</a></li>
+              <li><a href="../paint-2d/">Paint 2D</a></li>
+              <li><a href="../kmv-notice-board/">KMV Notice Board</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h2 class="footer-heading">Resources</h2>
+            <ul>
+              <li><a href="../support/">Support</a></li>
+              <li><a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/wiki">Documentation (Wiki)</a></li>
+              <li><a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases">Releases</a></li>
+              <li><a href="https://github.com/IntenseSoftwares">GitHub</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h2 class="footer-heading">Company</h2>
+            <ul>
+              <li><a href="../">Home</a></li>
+              <li><a href="../#approach">Approach</a></li>
+              <li><a href="../support/#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h2 class="footer-heading">Legal</h2>
+            <ul>
+              <li><a href="../privacy/" aria-current="page">Website Privacy</a></li>
+              <li><a href="../terms/">Website Terms</a></li>
+              <li><a href="../intense-media-downloader/privacy/">IMD Privacy Policy</a></li>
+              <li><a href="../intense-media-downloader/terms/">IMD Terms of Use</a></li>
+              <li><a href="../paint-2d/privacy/">Paint 2D Privacy</a></li>
+              <li><a href="../paint-2d/terms/">Paint 2D Terms</a></li>
+              <li><a href="../kmv-notice-board/privacy/">KMV Notice Board Privacy</a></li>
+            </ul>
+          </div>
+        </div>
       </div>
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="../">Home</a>
-        <a href="../#apps">Apps</a>
-        <a href="https://github.com/IntenseSoftwares">GitHub</a>
-        <a href="../support/">Support</a>
-        <a href="./" aria-current="page">Privacy Policy</a>
-        <a href="../terms/">Terms &amp; Conditions</a>
-      </nav>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year>2026</span> Intense Softwares.</p>
+        <p>Maintained by Parijat Das.</p>
+      </div>
     </div>
-    <p class="footer-bottom">© <span data-current-year>2026</span> Intense Softwares.</p>
   </footer>
 </body>
 

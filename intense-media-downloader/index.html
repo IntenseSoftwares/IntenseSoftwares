@@ -4,300 +4,369 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description"
-    content="Intense Media Downloader v5.1.0 — Free, open-source Windows and Android media downloader ecosystem with no ads and no telemetry. Features the new Liquid Glass theme, Device Connect local Wi-Fi pairing, Spotify, YouTube Music, YouTube, social media, M3U8/direct downloads, and local conversion.">
-  <meta name="theme-color" content="#3159cf">
+  <meta name="description" content="Free, open-source Windows and Android media downloader and local converter with no ads and no telemetry. Includes edition comparison, downloads, documentation, and unified legal policies.">
+  <meta name="theme-color" content="#fbfcfe">
   <link rel="canonical" href="https://intensesoftwares.github.io/IntenseSoftwares/intense-media-downloader/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Intense Media Downloader v5.1.0 — Windows &amp; Android Media Downloader">
-  <meta property="og:description"
-    content="Free, open-source Windows and Android media downloader and local converter with no ads and no telemetry. Now featuring Liquid Glass theme, distinct Android editions, Device Connect LAN transfers, and public Play Store legal policies.">
+  <meta property="og:site_name" content="Intense Softwares">
+  <meta property="og:title" content="Intense Media Downloader | Intense Softwares">
+  <meta property="og:description" content="Free, open-source Windows and Android media downloader and local converter with no ads and no telemetry. Includes edition comparison, downloads, documentation, and unified legal policies.">
   <meta property="og:url" content="https://intensesoftwares.github.io/IntenseSoftwares/intense-media-downloader/">
-  <title>Intense Media Downloader — Windows &amp; Android Application | Intense Softwares</title>
+  <meta property="og:image" content="https://intensesoftwares.github.io/IntenseSoftwares/intense-media-downloader/assets/imd-icon-1024.png">
+  <title>Intense Media Downloader | Intense Softwares</title>
   <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="assets/imd-icon-1024.png">
+  <link rel="preload" href="../assets/TARRGETLASERITAL.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try{var t=localStorage.getItem('site-theme');document.documentElement.dataset.theme=(t==='light'||t==='dark')?t:(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');}catch(e){}</script>
   <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Intense Media Downloader", "operatingSystem": "Windows 10, Windows 11, Android 8.0+", "applicationCategory": "MultimediaApplication", "softwareVersion": "5.1.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://github.com/IntenseSoftwares/IntenseMediaDownloader/blob/main/LICENSE", "publisher": {"@type": "Organization", "name": "Intense Softwares", "url": "https://intensesoftwares.github.io/IntenseSoftwares/"}, "downloadUrl": "https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest"}</script>
   <script src="../script.js" defer></script>
 </head>
 
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <header class="site-header">
+
+  <header class="site-header" data-site-header>
     <div class="container header-inner">
       <a class="brand" href="../" aria-label="Intense Softwares home">
-        <img class="brand-logo" data-brand-logo data-logo-light="../assets/logo.png" data-logo-dark="../assets/logowhite.png" src="../assets/logo.png" alt="">
-        <span class="brand-name"><span>Intense</span><span>Softwares</span></span>
+        <img class="brand-logo brand-logo-light" src="../assets/logo.png" alt="" width="38" height="38">
+        <img class="brand-logo brand-logo-dark" src="../assets/logowhite.png" alt="" width="38" height="38">
+        <span class="brand-wordmark">Intense Softwares</span>
       </a>
-      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false"
-        aria-controls="site-navigation" aria-label="Toggle navigation">
-        <svg aria-hidden="true" viewBox="0 0 24 24">
-          <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-linecap="round"
-            stroke-width="2"></path>
-        </svg>
-      </button>
-      <nav class="site-nav" id="site-navigation" data-site-nav data-open="false" aria-label="Primary navigation">
-        <ul>
-          <li><a href="../">Home</a></li>
-          <li><a href="../#apps">Apps</a></li>
-          <li><a href="https://github.com/IntenseSoftwares">GitHub</a></li>
-          <li><a href="../support/">Support</a></li>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../">Home</a></li>
+          <li class="nav-dropdown" data-dropdown>
+            <button class="nav-dropdown-trigger is-active" type="button" aria-expanded="false" aria-controls="apps-menu" data-dropdown-trigger>
+              <span>Apps</span><svg class="chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            </button>
+            <div class="nav-dropdown-panel" id="apps-menu" data-dropdown-panel hidden>
+              <a href="../intense-media-downloader/" aria-current="page">
+                <span class="dropdown-title">Intense Media Downloader</span>
+                <span class="dropdown-meta">Windows &amp; Android</span>
+              </a>
+              <a href="../paint-2d/">
+                <span class="dropdown-title">Paint 2D</span>
+                <span class="dropdown-meta">Windows</span>
+              </a>
+              <a href="../kmv-notice-board/">
+                <span class="dropdown-title">KMV Notice Board</span>
+                <span class="dropdown-meta">Android</span>
+              </a>
+            </div>
+          </li>
+          <li><a class="nav-link" href="../support/">Support</a></li>
+          <li><a class="nav-link" href="https://github.com/IntenseSoftwares">GitHub</a></li>
         </ul>
       </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 13A8.5 8.5 0 0 1 11 3.1 8.6 8.6 0 1 0 20.9 13Z"></path></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+          <span class="sr-only" data-theme-label>Switch to dark mode</span>
+        </button>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-navigation" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><line class="menu-line menu-line-top" x1="4" y1="7" x2="20" y2="7"></line><line class="menu-line menu-line-mid" x1="4" y1="12" x2="20" y2="12"></line><line class="menu-line menu-line-bot" x1="4" y1="17" x2="20" y2="17"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-navigation" data-mobile-drawer data-open="false" aria-hidden="true">
+      <div class="mobile-drawer-inner">
+        <nav aria-label="Mobile navigation">
+          <a class="mobile-nav-link" href="../">Home</a>
+          <div class="mobile-group">
+            <p class="mobile-group-label">Apps</p>
+            <a class="mobile-nav-link" href="../intense-media-downloader/" aria-current="page">Intense Media Downloader</a>
+            <a class="mobile-nav-link" href="../paint-2d/">Paint 2D</a>
+            <a class="mobile-nav-link" href="../kmv-notice-board/">KMV Notice Board</a>
+          </div>
+          <a class="mobile-nav-link" href="../support/">Support</a>
+          <a class="mobile-nav-link" href="https://github.com/IntenseSoftwares">GitHub</a>
+        </nav>
+      </div>
     </div>
   </header>
+  <div class="mobile-scrim" data-mobile-scrim data-open="false" aria-hidden="true"></div>
 
   <main id="main-content">
-    <section class="page-hero" aria-labelledby="page-title">
-      <div class="container imd-hero-grid">
+    <section class="page-header" aria-labelledby="page-title">
+      <div class="container product-hero-grid">
         <div>
-          <div class="product-logo-wrap imd-logo-wrap">
-            <img class="product-logo" src="assets/imd-icon.svg" alt="Intense Media Downloader application icon" width="176" height="176">
+          <nav aria-label="Breadcrumb">
+            <ol class="breadcrumb">
+              <li><a href="../">Home</a></li>
+              <li><a href="../#apps">Apps</a></li>
+              <li aria-current="page">Intense Media Downloader</li>
+            </ol>
+          </nav>
+          <div class="product-identity">
+            <img class="product-hero-icon directory-icon-dark-edge" src="assets/imd-icon.svg" alt="Intense Media Downloader icon" width="60" height="60">
+            <div>
+              <p class="eyebrow" style="margin-bottom: 0.25rem;">Windows &amp; Android &middot; <span data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">v5.1.0</span></p>
+              <h1 id="page-title" style="margin-bottom: 0;">Intense Media Downloader</h1>
+            </div>
           </div>
-          <p class="eyebrow">v5.1.0 · Free · Open Source · No Ads · No Telemetry</p>
-          <p class="kicker">Windows &amp; Android ecosystem by Intense Softwares</p>
-          <h1 id="page-title">Intense Media Downloader</h1>
-          <p class="lede">A free, open-source Windows and Android media downloader and local converter with no ads, no telemetry, and no cloud account required. Now featuring the translucent <strong>Liquid Glass</strong> theme across all editions, separated Android package IDs, Spotify, YouTube Music, YouTube, public Instagram/Threads/Facebook, Telegram bulk imports, direct HTTPS &amp; M3U8/HLS downloads, and encrypted local Wi-Fi Device Connect.</p>
-          <div class="actions">
-            <a class="button button-primary" href="#downloads">
-              Download v5.1.0
-            </a>
-            <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/wiki">
-              Wiki Docs
-            </a>
-            <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader">
-              GitHub
-            </a>
-            <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest#release-notes">
-              Release notes
-            </a>
+          <p class="lede">A free, open-source media downloader and local converter with no ads, no telemetry, and no cloud account required. Available on Windows, as an Android Uncensored APK (<strong>Intense Media Downloader +</strong>), and as a separate restricted Google Play edition (source only until published).</p>
+          <div class="actions" style="margin-bottom: 1.2rem;">
+            <a class="button button-primary" href="#downloads"><span>Downloads (<span data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">v5.1.0</span>)</span></a>
+            <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/wiki">Wiki documentation</a>
+            <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader">Source code</a>
+            <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest">Release notes</a>
           </div>
-          <p class="notice" style="margin-top: 1.35rem;"><strong>Important:</strong> Only download content you have permission to save. Intense Media Downloader does not bypass DRM, paywalls, account restrictions or anti-bot checks, and it is not affiliated with Spotify, YouTube, Google, Meta or Telegram.</p>
+          <p class="notice"><strong>Usage notice:</strong> Only download content you have permission to save. Intense Media Downloader does not bypass DRM, paywalls, private-account restrictions, or anti-bot checks, and it is not affiliated with Spotify, YouTube, Google, Meta, or Telegram.</p>
         </div>
 
-        <aside class="imd-overview-card" aria-label="Application overview">
+        <aside class="facts-panel" aria-label="Intense Media Downloader overview">
           <h2>At a glance</h2>
-          <dl class="imd-facts">
+          <dl class="facts-list">
             <div>
-              <dt>Latest version</dt>
+              <dt>Latest release</dt>
               <dd><span data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">v5.1.0</span> (GitHub Releases)</dd>
             </div>
             <div>
-              <dt>Cost &amp; license</dt>
-              <dd>Free &amp; open source (MIT Attribution)</dd>
-            </div>
-            <div>
-              <dt>New in v5.1.0</dt>
-              <dd>Liquid Glass theme (Windows + Android), upgraded Play Store UI &amp; legal pages</dd>
+              <dt>License</dt>
+              <dd>Free, MIT Attribution License (Intense Softwares)</dd>
             </div>
             <div>
               <dt>Windows edition</dt>
-              <dd>Windows 10 &amp; 11 (x64) · Installer &amp; Portable</dd>
+              <dd>Windows 10 &amp; 11 (x64), installer &amp; portable</dd>
             </div>
             <div>
-              <dt>Android Uncensored +</dt>
-              <dd>Android 8.0+ · <code>.uncensored</code> APK (CI-built)</dd>
+              <dt>Android Uncensored</dt>
+              <dd>Intense Media Downloader + (Android 8.0+, APK)</dd>
             </div>
             <div>
-              <dt>Play Store edition</dt>
-              <dd><em>Intense Media Downloader</em> — direct HTTPS &amp; non-DRM HLS (not yet published on Google Play)</dd>
+              <dt>Android Play Store</dt>
+              <dd>Intense Media Downloader (not yet published)</dd>
             </div>
             <div>
-              <dt>Ads &amp; telemetry</dt>
-              <dd>None — local storage, no accounts</dd>
+              <dt>Ads and telemetry</dt>
+              <dd>None (local storage, no accounts)</dd>
             </div>
           </dl>
         </aside>
       </div>
     </section>
 
-    <section class="section" aria-label="Product illustration">
+    <section class="section section-subtle" id="editions" aria-labelledby="editions-title">
       <div class="container">
-        <img src="assets/imd-readme-hero.svg"
-          alt="Abstract Liquid Glass illustration of Intense Media Downloader v5.1.0 running on Windows desktop and Android mobile connected via local Wi-Fi Device Connect"
-          style="width: 100%; height: auto; border-radius: 20px; display: block; box-shadow: 0 20px 60px rgba(10, 15, 31, 0.25);">
+        <div class="section-header">
+          <p class="eyebrow">Editions</p>
+          <h2 id="editions-title">Compare the three editions</h2>
+          <p>The Windows and Android Uncensored editions share the full toolset. The Google Play edition is intentionally restricted to direct HTTPS and finite non-DRM HLS downloads.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Attribute</th>
+                <th scope="col">Windows Desktop</th>
+                <th scope="col">Android Uncensored</th>
+                <th scope="col">Android Play Store</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Display name</th>
+                <td>Intense Media Downloader</td>
+                <td>Intense Media Downloader +</td>
+                <td>Intense Media Downloader</td>
+              </tr>
+              <tr>
+                <th scope="row">Package / ID</th>
+                <td><code>com.intensesoftwares.mediadownloader</code></td>
+                <td><code>com.intensesoftwares.intensemediadownloader.uncensored</code></td>
+                <td><code>com.intensesoftwares.intensemediadownloader</code></td>
+              </tr>
+              <tr>
+                <th scope="row">Platform</th>
+                <td>Windows 10 &amp; 11 (x64)</td>
+                <td>Android 8.0+ (API 26+)</td>
+                <td>Android 8.0+ (API 26+, target 36)</td>
+              </tr>
+              <tr>
+                <th scope="row">Availability</th>
+                <td>Live on GitHub Releases (CI-built)</td>
+                <td>Live on GitHub Releases (CI-built APK)</td>
+                <td>Not yet published on Google Play (source only)</td>
+              </tr>
+              <tr>
+                <th scope="row">Supported downloads</th>
+                <td>Spotify lookup, YouTube / YouTube Music, public Instagram, Threads, Facebook, direct HTTP/HTTPS, non-DRM HLS</td>
+                <td>Spotify lookup, YouTube / YouTube Music, public Instagram, Threads, Facebook, direct HTTP/HTTPS, non-DRM HLS</td>
+                <td>Direct public HTTPS files and finite unencrypted (non-DRM) HLS playlists only</td>
+              </tr>
+              <tr>
+                <th scope="row">External engines</th>
+                <td>Managed <code>yt-dlp</code>, <code>Deno</code>, <code>FFmpeg</code>, <code>FFprobe</code> (SHA-256 verified)</td>
+                <td>Bundled <code>youtubedl-android</code> (<code>yt-dlp</code> + FFmpeg)</td>
+                <td>None (uses OkHttp only; no <code>yt-dlp</code> or FFmpeg)</td>
+              </tr>
+              <tr>
+                <th scope="row">Converter &amp; bulk import</th>
+                <td>Offline media, image, doc, archive converter; Telegram/CSV/JSON/TXT bulk import; Music Library</td>
+                <td>Offline image, audio/video, archive converter; bulk export import; audio Music Library scan</td>
+                <td>Not included</td>
+              </tr>
+              <tr>
+                <th scope="row">Themes</th>
+                <td>System, Light, Dark, Liquid Glass (3 accents)</td>
+                <td>System, Light, Dark, Liquid Glass</td>
+                <td>System, Light, Dark, Liquid Glass</td>
+              </tr>
+              <tr>
+                <th scope="row">Output storage</th>
+                <td>User-selected folder; app data in <code>%APPDATA%\Intense Media Downloader</code></td>
+                <td>Public <code>Internal Storage/Download/IMD/</code> via Scoped Storage</td>
+                <td>App-specific storage (no broad storage permission)</td>
+              </tr>
+              <tr>
+                <th scope="row">Device Connect</th>
+                <td><code>IMD-DC-v1</code> local Wi-Fi (off by default)</td>
+                <td><code>IMD-DC-v1</code> local Wi-Fi (off by default)</td>
+                <td><code>IMD-DC-v1</code> local Wi-Fi link forwarding to Windows</td>
+              </tr>
+              <tr>
+                <th scope="row">Updates</th>
+                <td>Signed in-app Ed25519 updater (installer)</td>
+                <td>Manual APK updates; in-app <code>yt-dlp</code> update trigger</td>
+                <td>Manual Android Studio builds until Play Store release</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
     <section class="section" id="downloads" aria-labelledby="downloads-title">
       <div class="container">
-        <div class="section-heading">
+        <div class="section-header">
           <p class="eyebrow">Downloads</p>
-          <h2 id="downloads-title">Get Intense Media Downloader v5.1.0.</h2>
-          <p>Choose the right edition for your device. Windows and Android Uncensored + packages are published automatically via GitHub Actions.</p>
+          <h2 id="downloads-title">Get Intense Media Downloader <span data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">v5.1.0</span></h2>
+          <p>Windows and Android Uncensored + artifacts are built and published on GitHub Releases. Choose the installer, portable archive, or APK rather than GitHub's "Source code (zip)" unless building from source.</p>
         </div>
 
         <div class="download-grid">
-          <article class="download-card download-card-recommended">
-            <p class="platform-label">Windows 10 / 11 (x64) · Recommended</p>
+          <article class="download-card download-card-primary">
+            <p class="product-card-platform">Windows 10 / 11 (x64) &middot; Recommended</p>
             <h3>Windows Installer (.exe)</h3>
             <p class="download-filename">Intense-Media-Downloader-Windows-x64-setup.exe</p>
-            <p>Per-user installation with no administrator prompt, Start Menu shortcut, native <code>rodio</code> notification sounds, Liquid Glass theme, and signed in-app auto-updates.</p>
+            <p>Per-user installation without an administrator prompt, Start Menu shortcut, native notification sounds, Liquid Glass theme, and signed in-app auto-updates.</p>
             <div class="actions">
-              <a class="button button-primary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest/download/Intense-Media-Downloader-Windows-x64-setup.exe">
-                Download Installer (.exe)
-              </a>
-              <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest">
-                Release page
-              </a>
+              <a class="button button-primary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest/download/Intense-Media-Downloader-Windows-x64-setup.exe">Download installer</a>
+              <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest">Release page</a>
             </div>
           </article>
 
           <article class="download-card">
-            <p class="platform-label">Windows 10 / 11 (x64) · Portable</p>
-            <h3>Portable Windows Version (.zip)</h3>
+            <p class="product-card-platform">Windows 10 / 11 (x64) &middot; Portable</p>
+            <h3>Portable Windows Archive (.zip)</h3>
             <p class="download-filename">Intense-Media-Downloader-Windows-x64-Portable.zip</p>
-            <p>Extract to any user-writable folder and run <code>intense-media-downloader.exe</code>. Settings, SQLite history and managed tools stay in <code>%APPDATA%\Intense Media Downloader</code>.</p>
+            <p>Extract to any writable folder and run <code>intense-media-downloader.exe</code>. Settings, SQLite history, and managed tools stay in <code>%APPDATA%\Intense Media Downloader</code>.</p>
             <div class="actions">
-              <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest/download/Intense-Media-Downloader-Windows-x64-Portable.zip">
-                Download Portable (.zip)
-              </a>
+              <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest/download/Intense-Media-Downloader-Windows-x64-Portable.zip">Download portable ZIP</a>
             </div>
           </article>
 
           <article class="download-card">
-            <p class="platform-label">Android 8.0+ · Full edition</p>
+            <p class="product-card-platform">Android 8.0+ &middot; Uncensored edition</p>
             <h3>Intense Media Downloader + (.apk)</h3>
             <p class="download-filename">Intense-Media-Downloader-Plus-Android-Uncensored.apk</p>
-            <p>Full-featured edition (<code>com.intensesoftwares.intensemediadownloader.uncensored</code>) saving to public <code>Download/IMD/</code>, with <code>yt-dlp</code> + FFmpeg, Spotify lookup, bulk import, local conversion, Liquid Glass theme, and Device Connect.</p>
+            <p>Full-featured Android build saving to public <code>Download/IMD/</code>, with <code>yt-dlp</code> + FFmpeg, Spotify lookup, bulk imports, offline conversion, and Device Connect. Note: v5.1.0 CI APKs are currently debug-signed development builds until release signing secrets are configured.</p>
             <div class="actions">
-              <a class="button button-primary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest/download/Intense-Media-Downloader-Plus-Android-Uncensored.apk">
-                Download Android APK
-              </a>
+              <a class="button button-primary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest/download/Intense-Media-Downloader-Plus-Android-Uncensored.apk">Download APK</a>
+              <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest/download/SHA256SUMS-Android-Uncensored-Plus.txt">Android SHA-256</a>
             </div>
           </article>
 
           <article class="download-card">
-            <p class="platform-label">Android 8.0+ · Play Store edition</p>
+            <p class="product-card-platform">Android 8.0+ &middot; Play Store edition</p>
             <h3>Intense Media Downloader (Play Store)</h3>
             <p class="download-filename">com.intensesoftwares.intensemediadownloader</p>
-            <p>Separate Google Play compliant edition for direct publicly accessible <strong>HTTPS</strong> files and finite non-DRM <strong>HLS</strong> streams, plus optional local Wi-Fi link forwarding to Windows. <strong>Not yet published on Google Play.</strong></p>
+            <p>Separate Google Play compliant project supporting direct public HTTPS files, finite non-DRM HLS playlists, and optional Wi-Fi link forwarding to Windows. <strong>Not yet published on Google Play.</strong> Both Android editions use distinct IDs and can be installed side by side.</p>
             <div class="actions">
-              <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/tree/main/Android/PlayStore">
-                View Source
-              </a>
-              <a class="button button-secondary" href="privacy-policy/">
-                Privacy Policy
-              </a>
+              <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/tree/main/Android/PlayStore">View source</a>
+              <a class="button button-secondary" href="privacy/">Privacy Policy</a>
             </div>
           </article>
         </div>
 
-        <p class="notice" style="margin-top: 1.25rem;"><strong>Tip:</strong> Choose the <code>.exe</code> installer, <code>Portable.zip</code>, or Android <code>.apk</code> above. Avoid “Source code (zip)” unless building from source. On Android, Uncensored + and the Play Store edition use separate package IDs and can be installed side by side.</p>
-
-        <div class="download-meta-links" aria-label="Additional release links">
-          <a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases">View all releases</a>
-          <a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader">Source code</a>
+        <div class="meta-links" aria-label="Additional release links">
+          <a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases">All releases</a>
           <a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/blob/main/CHANGELOG.md">Changelog</a>
           <a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest/download/SHA256SUMS.txt">Windows SHA-256</a>
           <a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest/download/SHA256SUMS-Android-Uncensored-Plus.txt">Android SHA-256</a>
+          <a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/blob/main/INSTALLATION.md">Installation guide</a>
         </div>
       </div>
     </section>
 
-    <section class="section section-muted" aria-labelledby="features-title">
+    <section class="section section-subtle" id="features" aria-labelledby="features-title">
       <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Key capabilities</p>
-          <h2 id="features-title">Built for music, video, direct links, and local control.</h2>
-          <p>Explore what v5.1.0 brings across Windows and Android.</p>
+        <div class="section-header">
+          <p class="eyebrow">Capabilities</p>
+          <h2 id="features-title">Key features in <span data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">v5.1.0</span></h2>
+          <p>Features below note where capabilities differ across editions.</p>
         </div>
-        <div class="feature-detail-grid">
-          <article class="feature-detail-card">
-            <h3>1. New Liquid Glass Theme</h3>
-            <p>Available alongside <strong>System</strong>, <strong>Light</strong>, and <strong>Dark</strong> on Windows, Android Uncensored +, and Android Play Store. Layered translucent surfaces, specular hairline borders, crisp typography, and smart fallbacks for devices without blur support or with reduced transparency.</p>
-            <ul class="feature-chip-list">
-              <li>Windows</li><li>Liquid Glass</li><li>Graceful Fallback</li><li>3 Accents</li>
-            </ul>
+
+        <div class="spec-grid">
+          <article class="spec-item">
+            <h3>Themes including Liquid Glass</h3>
+            <p>System, Light, Dark, and translucent Liquid Glass themes across all three editions, with automatic high-contrast fallbacks when blur or transparency is reduced.</p>
           </article>
-          <article class="feature-detail-card">
-            <h3>2. Free, Open Source &amp; Private</h3>
-            <p>Zero ads, subscriptions, telemetry, analytics, or cloud accounts. Settings, SQLite history, caches, logs, and optional DPAPI-encrypted cookies stay strictly local on your device.</p>
-            <ul class="feature-chip-list">
-              <li>Free</li><li>Open Source</li><li>No Ads</li><li>No Telemetry</li>
-            </ul>
+          <article class="spec-item">
+            <h3>Music and video</h3>
+            <p>Zero-credential Spotify metadata lookup, native YouTube Music collection resolution, Songs-filter Art Track prioritization, square artwork checks, and video output in MP4, MKV, or WebM.</p>
+            <p class="spec-meta">Windows &amp; Android Uncensored + only.</p>
           </article>
-          <article class="feature-detail-card">
-            <h3>3. Music &amp; Video (Windows &amp; Uncensored +)</h3>
-            <p>Zero-credential Spotify metadata matching, native YouTube Music InnerTube collections, Songs-filter Art Track prioritization, square 1:1 artwork validation, and video downloads in <code>MP4</code>, <code>MKV</code>, or <code>WebM</code>.</p>
-            <ul class="feature-chip-list">
-              <li>MP3 / M4A / FLAC</li><li>MP4 / MKV / WebM</li><li>Candidate Review</li>
-            </ul>
+          <article class="spec-item">
+            <h3>Social media and bulk imports</h3>
+            <p>Anonymous-first public Instagram, Threads, and Facebook extraction with optional isolated DPAPI-encrypted cookies on Windows, plus in-memory Telegram Desktop ZIP, HTML, JSON, CSV, and TXT parsing.</p>
+            <p class="spec-meta">Windows &amp; Android Uncensored + (browser cookie import is Windows-only).</p>
           </article>
-          <article class="feature-detail-card">
-            <h3>4. Social Media &amp; Bulk Import</h3>
-            <p>Anonymous-first public Instagram, Threads, and Facebook extraction with isolated optional cookies on Windows, plus in-memory Telegram Desktop <code>.zip</code>, HTML, JSON, CSV, and TXT link extraction.</p>
-            <ul class="feature-chip-list">
-              <li>Instagram</li><li>Threads</li><li>Facebook</li><li>Telegram Exports</li>
-            </ul>
+          <article class="spec-item">
+            <h3>Direct HTTPS and non-DRM HLS</h3>
+            <p>SSRF-guarded direct downloads and finite unencrypted HLS playlists across all editions. Live streams, encrypted/DRM playlists, byte-range playlists, and external audio renditions are refused on the Play Store edition.</p>
           </article>
-          <article class="feature-detail-card">
-            <h3>5. Direct HTTPS, Non-DRM HLS &amp; Converter</h3>
-            <p>SSRF-guarded direct downloads across all editions, finite non-DRM HLS playlists (encrypted/live streams refused), and offline media, image, document, and archive conversion on Windows &amp; Android Uncensored +.</p>
-            <ul class="feature-chip-list">
-              <li>HTTPS-only (Play Store)</li><li>Non-DRM HLS</li><li>Offline Converter</li>
-            </ul>
+          <article class="spec-item">
+            <h3>Local converter and history</h3>
+            <p>Offline media, image, document, and archive conversion on Windows, plus image/media/archive conversion on Android Uncensored +. Persistent SQLite queues and download history stay local.</p>
+            <p class="spec-meta">Converter and SQLite history are not included in the Play Store edition.</p>
           </article>
-          <article class="feature-detail-card">
-            <h3>6. Device Connect &amp; Notifications</h3>
-            <p>Off by default. Pair Windows and Android on local Wi-Fi using Argon2id PIN hashing, X25519 + Ed25519, 6-digit verification codes, and ChaCha20-Poly1305 encryption. Configurable notifications with built-in chimes and custom sounds.</p>
-            <ul class="feature-chip-list">
-              <li>IMD-DC-v1</li><li>No Cloud Server</li><li>Native Audio</li>
-            </ul>
+          <article class="spec-item">
+            <h3>Device Connect and notifications</h3>
+            <p>Off by default. Pair Windows and Android over local Wi-Fi using Argon2id PIN hashing, X25519 + Ed25519, 6-digit verification codes, and ChaCha20-Poly1305 encryption. Configurable chimes and custom sounds.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="how-title">
+    <section class="section" aria-labelledby="links-title">
       <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">How it works</p>
-          <h2 id="how-title">Simple to install and use.</h2>
-          <p>No GitHub account, Python installation, Node.js, or command-line setup required.</p>
+        <div class="section-header">
+          <p class="eyebrow">Documentation and legal</p>
+          <h2 id="links-title">Unified policies, guides, and support</h2>
+          <p>One canonical Privacy Policy and one canonical Terms of Use cover all three editions of Intense Media Downloader.</p>
         </div>
-        <div class="flow"
-          aria-label="Choose your edition, verify tools if needed, paste links, and download or sync over Wi-Fi">
-          <div class="flow-step">1. Install your edition</div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-step">2. Pick your theme (incl. Liquid Glass)</div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-step">3. Paste links or import</div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-step">4. Download or sync locally</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-muted" aria-labelledby="links-title">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Policies, docs &amp; support</p>
-          <h2 id="links-title">Legal policies, updates, and documentation.</h2>
-        </div>
-        <div class="info-grid">
-          <article class="info-card">
-            <h3>Play Store Privacy &amp; Terms</h3>
-            <p>Dedicated policies for the Google Play edition of <strong>Intense Media Downloader</strong> (<code>com.intensesoftwares.intensemediadownloader</code>), documenting actual permissions, local storage, HTTPS downloads, and optional local Wi-Fi Device Connect.</p>
-            <p style="margin-top: 0.65rem;">
-              <a href="privacy-policy/">Privacy Policy</a> ·
-              <a href="terms-and-conditions/">Terms &amp; Conditions</a>
-            </p>
+        <div class="links-grid">
+          <article class="links-card">
+            <h3>Privacy Policy</h3>
+            <p>Consolidated privacy documentation covering Windows, Android Uncensored +, and Android Play Store data practices.</p>
+            <a class="text-link" href="privacy/">Read Privacy Policy</a>
           </article>
-          <article class="info-card">
-            <h3>Windows Privacy &amp; Terms</h3>
-            <p>Policies covering local SQLite storage, optional DPAPI-encrypted cookies, Telegram parsing, and third-party requests for the Windows desktop app.</p>
-            <p style="margin-top: 0.65rem;">
-              <a href="privacy/">Windows Privacy Policy</a> ·
-              <a href="terms/">Windows Terms of Use</a>
-            </p>
+          <article class="links-card">
+            <h3>Terms of Use</h3>
+            <p>Consolidated terms covering edition scope, MIT Attribution License, copyright duties, and third-party services.</p>
+            <a class="text-link" href="terms/">Read Terms of Use</a>
           </article>
-          <article class="info-card">
-            <h3>Documentation &amp; Support</h3>
-            <p>Explore installation guides, Device Connect setup, troubleshooting, and report issues on GitHub or Telegram.</p>
-            <p style="margin-top: 0.65rem;">
-              <a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/wiki">GitHub Wiki</a> ·
-              <a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/issues">Issues</a> ·
-              <a href="https://t.me/IntenseSupport">Telegram</a>
-            </p>
+          <article class="links-card">
+            <h3>Documentation and support</h3>
+            <p>Read setup guides in the Wiki, browse troubleshooting steps, or open an issue on GitHub.</p>
+            <p><a class="text-link" href="../support/#intense-media-downloader">Support hub</a> &middot; <a class="text-link" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/wiki">Wiki</a> &middot; <a class="text-link" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/issues">Issues</a></p>
           </article>
         </div>
       </div>
@@ -306,25 +375,62 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
-        <a class="footer-brand" href="../" aria-label="Intense Softwares home">
-          <img class="brand-logo" data-brand-logo data-logo-light="../assets/logo.png" data-logo-dark="../assets/logowhite.png" src="../assets/logo.png" alt="">
-          <span class="brand-name"><span>Intense</span><span>Softwares</span></span>
-        </a>
-        <p class="footer-note">Independent software and applications for Android and Windows.</p>
+      <div class="footer-top">
+        <div class="footer-brand-block">
+          <a class="brand" href="../" aria-label="Intense Softwares home">
+            <img class="brand-logo brand-logo-light" src="../assets/logo.png" alt="" width="34" height="34">
+            <img class="brand-logo brand-logo-dark" src="../assets/logowhite.png" alt="" width="34" height="34">
+            <span class="brand-wordmark">Intense Softwares</span>
+          </a>
+          <p>Independent software for Windows and Android, built for practical everyday use.</p>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h2 class="footer-heading">Products</h2>
+            <ul>
+              <li><a href="../intense-media-downloader/" aria-current="page">Intense Media Downloader</a></li>
+              <li><a href="../paint-2d/">Paint 2D</a></li>
+              <li><a href="../kmv-notice-board/">KMV Notice Board</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h2 class="footer-heading">Resources</h2>
+            <ul>
+              <li><a href="../support/">Support</a></li>
+              <li><a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/wiki">Documentation (Wiki)</a></li>
+              <li><a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases">Releases</a></li>
+              <li><a href="https://github.com/IntenseSoftwares">GitHub</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h2 class="footer-heading">Company</h2>
+            <ul>
+              <li><a href="../">Home</a></li>
+              <li><a href="../#approach">Approach</a></li>
+              <li><a href="../support/#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h2 class="footer-heading">Legal</h2>
+            <ul>
+              <li><a href="../privacy/">Website Privacy</a></li>
+              <li><a href="../terms/">Website Terms</a></li>
+              <li><a href="../intense-media-downloader/privacy/">IMD Privacy Policy</a></li>
+              <li><a href="../intense-media-downloader/terms/">IMD Terms of Use</a></li>
+              <li><a href="../paint-2d/privacy/">Paint 2D Privacy</a></li>
+              <li><a href="../paint-2d/terms/">Paint 2D Terms</a></li>
+              <li><a href="../kmv-notice-board/privacy/">KMV Notice Board Privacy</a></li>
+            </ul>
+          </div>
+        </div>
       </div>
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="../">Home</a>
-        <a href="../#apps">Apps</a>
-        <a href="https://github.com/IntenseSoftwares">GitHub</a>
-        <a href="../support/">Support</a>
-        <a href="privacy-policy/">Play Store Privacy Policy</a>
-        <a href="terms-and-conditions/">Play Store Terms</a>
-        <a href="../privacy/">Site Privacy</a>
-        <a href="../terms/">Site Terms</a>
-      </nav>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year>2026</span> Intense Softwares.</p>
+        <p>Maintained by Parijat Das.</p>
+      </div>
     </div>
-    <p class="footer-bottom">© <span data-current-year>2026</span> Intense Softwares.</p>
   </footer>
 </body>
 
