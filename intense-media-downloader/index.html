@@ -5,15 +5,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description"
-    content="Free, open-source Windows desktop media downloader and converter with no ads and no telemetry. Supports Spotify, YouTube Music, YouTube, public Instagram/Threads/Facebook posts, Telegram bulk imports, M3U8/direct downloads, and local format conversion.">
+    content="Free, open-source Windows and Android media downloader and converter with no ads and no telemetry. Supports Spotify, YouTube Music, YouTube, public Instagram/Threads/Facebook posts, Telegram bulk imports, M3U8/direct downloads, local conversion, configurable notification sounds, and Device Connect LAN queue transfers.">
   <meta name="theme-color" content="#3159cf">
   <link rel="canonical" href="https://intensesoftwares.github.io/IntenseSoftwares/intense-media-downloader/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Intense Media Downloader — Free, Open-Source Windows Media Downloader">
+  <meta property="og:title" content="Intense Media Downloader — Windows &amp; Android Media Downloader">
   <meta property="og:description"
-    content="Free, open-source Windows desktop media downloader and local converter with no ads and no telemetry. Spotify, YouTube Music, YouTube, public social media, M3U8 streams, bulk imports, and local conversion.">
+    content="Free, open-source Windows and Android media downloader and local converter with no ads and no telemetry. Includes Device Connect local Wi-Fi pairing, configurable notifications and sounds, Spotify, YouTube Music, YouTube, social media, M3U8 streams, and bulk imports.">
   <meta property="og:url" content="https://intensesoftwares.github.io/IntenseSoftwares/intense-media-downloader/">
-  <title>Intense Media Downloader — Windows Desktop Application | Intense Softwares</title>
+  <title>Intense Media Downloader — Windows &amp; Android Application | Intense Softwares</title>
   <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="../styles.css">
   <script src="../script.js" defer></script>
@@ -53,9 +53,9 @@
             <img class="product-logo" src="assets/imd-icon.svg" alt="Intense Media Downloader application icon" width="176" height="176">
           </div>
           <p class="eyebrow">Free · Open Source · No Ads · No Telemetry</p>
-          <p class="kicker">Windows desktop application by Intense Softwares</p>
+          <p class="kicker">Windows &amp; Android ecosystem by Intense Softwares</p>
           <h1 id="page-title">Intense Media Downloader</h1>
-          <p class="lede">A free, open-source Windows media downloader and local converter with no ads, no telemetry, and no account required. Supports Spotify, YouTube Music, YouTube, public Instagram, Threads &amp; Facebook posts, Telegram bulk imports, direct HTTP/HTTPS downloads, M3U8/HLS streams, and local format conversion.</p>
+          <p class="lede">A free, open-source Windows and Android media downloader and local converter with no ads, no telemetry, and no cloud account required. Supports Spotify, YouTube Music, YouTube, public Instagram, Threads &amp; Facebook posts, Telegram bulk imports, direct HTTP/HTTPS downloads, M3U8/HLS streams, local format conversion, configurable notifications &amp; sounds, and Device Connect local Wi-Fi queue transfers.</p>
           <div class="actions">
             <a class="button button-primary" href="#downloads">
               Download for Windows
@@ -85,8 +85,12 @@
               <dd>None — local SQLite storage, no accounts</dd>
             </div>
             <div>
-              <dt>Platform</dt>
-              <dd>Windows 10 &amp; Windows 11 (x64)</dd>
+              <dt>Platforms</dt>
+              <dd>Windows 10 &amp; 11 (x64) · Android 8.0+ (Uncensored APK)</dd>
+            </div>
+            <div>
+              <dt>Play Store edition</dt>
+              <dd>Separate source-only Android Studio project (not yet on Google Play)</dd>
             </div>
             <div>
               <dt>Latest release</dt>
@@ -160,17 +164,17 @@
             <p>Parses master and media <code>.m3u8</code> playlists with variant resolution/bandwidth selection, VOD and live recording controls, FFmpeg remuxing, and explicit DRM refusal.</p>
           </article>
           <article class="feature-detail-card">
-            <h3>8. Unified Downloads, Failed &amp; Notifications</h3>
-            <p>Tracks every subsystem in one <strong>Downloads</strong> page (<strong>Active</strong>, <strong>Completed</strong>, <strong>All</strong>, plus Sessions &amp; Batches) and one <strong>Failed</strong> page separating errors from review/auth items. Includes per-event notification controls, adjustable playback volume (0–100%), built-in chimes, validated custom sounds, and persistent deduplication.</p>
-            <ul class="feature-chip-list" aria-label="Management features">
-              <li>Active / Completed / All</li><li>Provider filters</li><li>Failed diagnostics</li><li>Volume-adjustable sounds</li>
+            <h3>8. Notifications &amp; Custom Sounds</h3>
+            <p>Configurable alerts for individual completion/failure, entire-queue completion, review/authorization holds, app updates, tool updates, and incoming Device Connect queues. Windows plays built-in chimes or imported audio files (<code>.wav</code>, <code>.mp3</code>, <code>.ogg</code>, <code>.m4a</code>, <code>.flac</code>) natively on a non-blocking background thread with 0–100% volume and Restore Defaults. Android uses proper Notification Channels and respects system channel settings.</p>
+            <ul class="feature-chip-list" aria-label="Notification features">
+              <li>Queue completion</li><li>Custom sounds</li><li>Volume slider</li><li>Android channels</li>
             </ul>
           </article>
           <article class="feature-detail-card">
-            <h3>9. Music Library, Tutorials &amp; Themes</h3>
-            <p>Scans local audio folders with metadata/artwork editing, duplicate detection, and confirmation-gated file operations. Includes a first-launch tour, top-to-bottom per-page guided tutorials, Light/Dark/System themes, and signed in-app updates.</p>
-            <ul class="feature-chip-list" aria-label="Additional features">
-              <li>Music Library</li><li>Guided tutorials</li><li>Light &amp; Dark themes</li><li>Signed updates</li>
+            <h3>9. Device Connect (Local Wi-Fi)</h3>
+            <p>Pair your Windows PC and Android devices directly on the same local Wi-Fi network without a cloud server or account. Disabled by default. Uses Argon2id PIN hashing, X25519 + Ed25519 pairing with 6-digit code confirmation, ChaCha20-Poly1305 encryption, and receiver-side URL re-classification before adding accepted queues.</p>
+            <ul class="feature-chip-list" aria-label="Device Connect features">
+              <li>Windows ↔ Android</li><li>Encrypted LAN</li><li>No cloud server</li><li>Review / Accept / Reject</li>
             </ul>
           </article>
         </div>
@@ -214,20 +218,43 @@
       </div>
     </section>
 
+    <section class="section section-muted" id="device-connect" aria-labelledby="dc-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Device Connect</p>
+          <h2 id="dc-title">Send download queues between Windows and Android on your Wi-Fi.</h2>
+          <p>Off by default. Zero cloud servers, zero accounts — direct encrypted local-network transfers.</p>
+        </div>
+        <div class="flow"
+          aria-label="Enable Device Connect, then name the device, then set a PIN, then pair another device, then send a download queue">
+          <div class="flow-step">1. Enable Device Connect</div>
+          <div class="flow-arrow" aria-hidden="true">↓</div>
+          <div class="flow-step">2. Name the device</div>
+          <div class="flow-arrow" aria-hidden="true">↓</div>
+          <div class="flow-step">3. Set a PIN</div>
+          <div class="flow-arrow" aria-hidden="true">↓</div>
+          <div class="flow-step">4. Pair another device</div>
+          <div class="flow-arrow" aria-hidden="true">↓</div>
+          <div class="flow-step">5. Send a download queue</div>
+        </div>
+        <p class="notice" style="margin-top: 1.5rem;"><strong>Important:</strong> The receiving Intense Media Downloader application must be <strong>open with Device Connect enabled</strong> on the same local Wi-Fi network to receive downloads.</p>
+      </div>
+    </section>
+
     <section class="section" id="downloads" aria-labelledby="downloads-title">
       <div class="container">
         <div class="section-heading">
           <p class="eyebrow">Downloads</p>
-          <h2 id="downloads-title">Get Intense Media Downloader for Windows.</h2>
-          <p>Current version: <strong data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">Latest release</strong> for Windows 10 and Windows 11 (64-bit). All downloads are published automatically via GitHub Actions.</p>
+          <h2 id="downloads-title">Get Intense Media Downloader for Windows &amp; Android.</h2>
+          <p>Current version: <strong data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">Latest release</strong>. Windows and Android Uncensored packages are built and published automatically via GitHub Actions.</p>
         </div>
 
         <div class="download-grid">
           <article class="download-card download-card-recommended">
-            <p class="platform-label">Recommended</p>
+            <p class="platform-label">Windows · Recommended</p>
             <h3>Windows Installer (.exe)</h3>
             <p class="download-filename">Intense-Media-Downloader-Windows-x64-setup.exe</p>
-            <p>Best for most users. Installs per-user, creates a Start Menu shortcut and supports automatic signed application updates inside Settings.</p>
+            <p>Windows 10 &amp; 11 (64-bit). Installs per-user, creates a Start Menu shortcut and supports automatic signed application updates inside Settings.</p>
             <div class="actions">
               <a class="button button-primary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest">
                 Download for Windows
@@ -239,7 +266,7 @@
           </article>
 
           <article class="download-card">
-            <p class="platform-label">No installation</p>
+            <p class="platform-label">Windows · No installation</p>
             <h3>Portable Windows Version (.zip)</h3>
             <p class="download-filename">Intense-Media-Downloader-Windows-x64-Portable.zip</p>
             <p>Extract to any user-writable folder and run <code>intense-media-downloader.exe</code>. Settings, SQLite history and managed tools are kept in <code>%APPDATA%\Intense Media Downloader</code>.</p>
@@ -249,9 +276,33 @@
               </a>
             </div>
           </article>
+
+          <article class="download-card">
+            <p class="platform-label">Android 8.0+ · Full edition</p>
+            <h3>Android Uncensored (.apk)</h3>
+            <p class="download-filename">Intense-Media-Downloader-Android-Uncensored.apk</p>
+            <p>Full-featured native Android edition with media downloads, bulk import, local conversion, notification channels/custom sounds, and Device Connect pairing with Windows.</p>
+            <div class="actions">
+              <a class="button button-primary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases/latest/download/Intense-Media-Downloader-Android-Uncensored.apk">
+                Download Android APK
+              </a>
+            </div>
+          </article>
+
+          <article class="download-card">
+            <p class="platform-label">Android · Play Store edition</p>
+            <h3>Android Play Store (Coming later)</h3>
+            <p class="download-filename">Android/PlayStore/ (source-only)</p>
+            <p>A separate, Play Store compliant edition for direct HTTPS files and sending links to paired Windows PCs. <strong>Not yet published on Google Play</strong>; source code is ready for manual Android Studio builds in the repository.</p>
+            <div class="actions">
+              <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/tree/main/Android/PlayStore">
+                View Source on GitHub
+              </a>
+            </div>
+          </article>
         </div>
 
-        <p class="notice" style="margin-top: 1.25rem;"><strong>Tip for downloading on GitHub:</strong> Choose the <code>.exe</code> installer or <code>Portable.zip</code> listed above. You do not need to download “Source code (zip)” unless you are a developer building from source.</p>
+        <p class="notice" style="margin-top: 1.25rem;"><strong>Tip for downloading on GitHub:</strong> Choose the <code>.exe</code> installer, <code>Portable.zip</code>, or Android <code>.apk</code> listed above. You do not need to download “Source code (zip)” unless you are a developer building from source.</p>
 
         <div class="download-meta-links" aria-label="Additional release links">
           <a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/releases">View all releases</a>
