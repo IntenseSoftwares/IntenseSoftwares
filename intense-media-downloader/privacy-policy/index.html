@@ -5,15 +5,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description"
-    content="Privacy Policy for Intense Link Downloader (Google Play edition of Intense Media Downloader) by Intense Softwares. Documents actual permissions, local storage, direct HTTPS downloads, and optional local Wi-Fi Device Connect.">
+    content="Privacy Policy for Intense Media Downloader (Google Play edition for Android) by Intense Softwares. Documents actual permissions, local storage, direct HTTPS downloads, and optional local Wi-Fi Device Connect.">
   <meta name="theme-color" content="#3159cf">
   <link rel="canonical" href="https://intensesoftwares.github.io/IntenseSoftwares/intense-media-downloader/privacy-policy/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Privacy Policy — Intense Link Downloader (Google Play Edition)">
+  <meta property="og:title" content="Privacy Policy — Intense Media Downloader (Google Play Edition)">
   <meta property="og:description"
-    content="Verified data practices for Intense Link Downloader (com.intensesoftwares.intensemediadownloader): no ads, no analytics, no accounts, and no developer servers.">
+    content="Verified data practices for Intense Media Downloader (Google Play edition, com.intensesoftwares.intensemediadownloader): no ads, no analytics, no accounts, and no developer servers.">
   <meta property="og:url" content="https://intensesoftwares.github.io/IntenseSoftwares/intense-media-downloader/privacy-policy/">
-  <title>Privacy Policy — Intense Link Downloader (Play Store) | Intense Softwares</title>
+  <title>Privacy Policy — Intense Media Downloader (Play Store) | Intense Softwares</title>
   <link rel="icon" href="../assets/favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="../../styles.css">
   <script src="../../script.js" defer></script>
@@ -48,10 +48,10 @@
   <main id="main-content">
     <section class="page-hero" aria-labelledby="page-title">
       <div class="container">
-        <img class="policy-app-logo imd-logo" src="../assets/imd-icon.svg" alt="Intense Link Downloader application icon" width="56" height="56">
+        <img class="policy-app-logo imd-logo" src="../assets/imd-icon.svg" alt="Intense Media Downloader application icon" width="56" height="56">
         <p class="eyebrow">Google Play Edition · Android</p>
-        <h1 id="page-title">Privacy Policy — Intense Link Downloader</h1>
-        <p class="lede">This Privacy Policy applies specifically to <strong>Intense Link Downloader</strong> (package ID: <code>com.intensesoftwares.intensemediadownloader</code>), the Google Play edition of Intense Media Downloader developed by Intense Softwares. The app contains no ads, no analytics, no accounts, and no developer-operated collection servers.</p>
+        <h1 id="page-title">Privacy Policy — Intense Media Downloader (Play Store)</h1>
+        <p class="lede">This Privacy Policy applies specifically to the Google Play Android edition of <strong>Intense Media Downloader</strong> (package ID: <code>com.intensesoftwares.intensemediadownloader</code>), developed by Intense Softwares. The app contains no ads, no analytics, no accounts, and no developer-operated collection servers.</p>
         <p class="kicker">Last updated: 31 December 2026 · Applies to version 5.1.0</p>
       </div>
     </section>
@@ -80,13 +80,13 @@
         <article class="policy-content">
           <section id="scope">
             <h2>1. Scope and edition</h2>
-            <p>This policy covers the Google Play Android application <strong>Intense Link Downloader</strong> (<code>com.intensesoftwares.intensemediadownloader</code>). It does <strong>not</strong> replace the separate policies for the Windows desktop edition (<a href="../privacy/">Windows Privacy Policy</a>) or any other application.</p>
-            <p>Intense Softwares does <strong>not</strong> operate a cloud backend, account service, relay server, advertising network, analytics service, or crash-reporting service for Intense Link Downloader. No personal data is sent to Intense Softwares by the application.</p>
+            <p>This policy covers the Google Play Android application <strong>Intense Media Downloader</strong> (<code>com.intensesoftwares.intensemediadownloader</code>). It does <strong>not</strong> replace the separate policies for the Windows desktop edition (<a href="../privacy/">Windows Privacy Policy</a>) or any other application.</p>
+            <p>Intense Softwares does <strong>not</strong> operate a cloud backend, account service, relay server, advertising network, analytics service, or crash-reporting service for the Play Store edition of Intense Media Downloader. No personal data is sent to Intense Softwares by the application.</p>
           </section>
 
           <section id="processed">
             <h2>2. Information processed</h2>
-            <p>When you use Intense Link Downloader, the app processes only the data required to perform the action you request:</p>
+            <p>When you use Intense Media Downloader (Google Play edition), the app processes only the data required to perform the action you request:</p>
             <ul>
               <li><strong>URLs and pasted/shared links:</strong> Links you paste, type, or share from another app (via Android’s plain-text share sheet) are analyzed locally on your device to classify whether they are direct HTTPS files, finite non-DRM HLS playlists, or links intended to be forwarded to a paired Windows computer.</li>
               <li><strong>Download metadata:</strong> For direct HTTPS files and supported non-DRM HLS playlists, the app inspects HTTP response headers (such as <code>Content-Type</code> and <code>Content-Length</code>) and playlist text in memory to show the filename, file type, size, and encryption check before downloading.</li>
@@ -101,7 +101,7 @@
             <ul>
               <li><strong>Preferences (<code>imd_playstore_prefs</code>):</strong> Theme selection, notification preferences, sound selection/volume, and Device Connect enabled flag/display name.</li>
               <li><strong>Encrypted pairing store (<code>imd_playstore_dc_secure</code>):</strong> Stored with Android Keystore-backed <code>EncryptedSharedPreferences</code> (AES-256-GCM MasterKey, AES-256-SIV keys, AES-256-GCM values). If a device’s Keystore fails to initialize, the app falls back to app-private SharedPreferences (<code>imd_playstore_dc_fallback</code>) inside the app’s private sandbox.</li>
-              <li><strong>Downloaded files:</strong> Saved inside app-specific storage (<code>Download/IntenseLinkDownloader/</code> under the app’s external files directory, or internal <code>files/IntenseLinkDownloader/</code> if external storage is unavailable).</li>
+              <li><strong>Downloaded files:</strong> Saved inside app-specific storage (internal folder name <code>Download/IntenseLinkDownloader/</code> under the app’s external files directory, or internal <code>files/IntenseLinkDownloader/</code> if external storage is unavailable — retained for compatibility with existing installs).</li>
               <li><strong>Backups disabled:</strong> The app sets <code>android:allowBackup="false"</code> and explicitly excludes its preferences and pairing stores from cloud backups and device-to-device transfers in <code>backup_rules.xml</code> and <code>data_extraction_rules.xml</code>.</li>
             </ul>
             <p>No SQLite download history database is maintained. The Downloads tab lists files currently present in the app’s download folder.</p>
@@ -174,7 +174,7 @@
 
           <section id="children">
             <h2>10. Children’s privacy</h2>
-            <p>Intense Link Downloader is a general-purpose utility app and does not knowingly collect personal information from children. Because the app has no accounts, ads, analytics, or developer servers, it does not request or store children’s personal profiles.</p>
+            <p>Intense Media Downloader (Google Play edition) is a general-purpose utility app and does not knowingly collect personal information from children. Because the app has no accounts, ads, analytics, or developer servers, it does not request or store children’s personal profiles.</p>
           </section>
 
           <section id="rights">
@@ -189,7 +189,7 @@
 
           <section id="contact">
             <h2>13. Contact</h2>
-            <p>For privacy questions regarding Intense Link Downloader, contact Intense Softwares at <a href="mailto:contact.intensenetwork@gmail.com">contact.intensenetwork@gmail.com</a>.</p>
+            <p>For privacy questions regarding Intense Media Downloader (Google Play edition), contact Intense Softwares at <a href="mailto:contact.intensenetwork@gmail.com">contact.intensenetwork@gmail.com</a>.</p>
             <p>Related links: <a href="../terms-and-conditions/">Play Store Terms and Conditions</a> · <a href="../">Product page</a> · <a href="../privacy/">Windows Privacy Policy</a> · <a href="../../support/">Support</a></p>
           </section>
         </article>
