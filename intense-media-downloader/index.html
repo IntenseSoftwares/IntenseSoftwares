@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Free, open-source Windows and Android media downloader and local converter with no ads and no telemetry. Includes edition comparison, downloads, documentation, and unified legal policies.">
+  <meta name="description" content="Free, open-source Windows and Android media downloader and local converter with no ads and no telemetry. Full feature parity across Windows, Android Uncensored +, and Android Play Store editions.">
   <meta name="theme-color" content="#fbfcfe">
   <link rel="canonical" href="https://intensesoftwares.github.io/IntenseSoftwares/intense-media-downloader/">
   <meta property="og:type" content="website">
@@ -109,7 +109,7 @@
               <h1 id="page-title" style="margin-bottom: 0;">Intense Media Downloader</h1>
             </div>
           </div>
-          <p class="lede">A free, open-source media downloader and local converter with no ads, no telemetry, and no cloud account required. Available on Windows, as an Android Uncensored APK (<strong>Intense Media Downloader +</strong>), and as a separate restricted Google Play edition (source only until published).</p>
+          <p class="lede">A free, open-source media downloader and local converter with no ads, no telemetry, and no cloud account required. Available on Windows, as an Android Uncensored APK (<strong>Intense Media Downloader +</strong>), and as a separate Android Play Store edition (source only until published) with full feature parity, a single-input workflow, and minimal main Settings.</p>
           <div class="actions" style="margin-bottom: 1.2rem;">
             <a class="button button-primary" href="#downloads"><span>Downloads (<span data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">v5.1.0</span>)</span></a>
             <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/wiki">Wiki documentation</a>
@@ -124,7 +124,11 @@
           <dl class="facts-list">
             <div>
               <dt>Latest release</dt>
-              <dd><span data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">v5.1.0</span> (GitHub Releases)</dd>
+              <dd><span data-gh-release-version="IntenseSoftwares/IntenseMediaDownloader">v5.1.0</span> (31 Dec 2026 &middot; GitHub Releases)</dd>
+            </div>
+            <div>
+              <dt>GitHub stats</dt>
+              <dd>3 stars &middot; 0 forks (as of 1 Jan 2027)</dd>
             </div>
             <div>
               <dt>License</dt>
@@ -132,15 +136,15 @@
             </div>
             <div>
               <dt>Windows edition</dt>
-              <dd>Windows 10 &amp; 11 (x64), installer &amp; portable</dd>
+              <dd>Windows 10 &amp; 11 (x64) &middot; 6.6 MB installer / 8.9 MB portable</dd>
             </div>
             <div>
               <dt>Android Uncensored</dt>
-              <dd>Intense Media Downloader + (Android 8.0+, APK)</dd>
+              <dd>Intense Media Downloader + (159.7 MB universal / 67.6 MB arm64-v8a)</dd>
             </div>
             <div>
               <dt>Android Play Store</dt>
-              <dd>Intense Media Downloader (not yet published)</dd>
+              <dd>Intense Media Downloader (source only; 148.4 MB unsigned release APK)</dd>
             </div>
             <div>
               <dt>Ads and telemetry</dt>
@@ -156,7 +160,7 @@
         <div class="section-header">
           <p class="eyebrow">Editions</p>
           <h2 id="editions-title">Compare the three editions</h2>
-          <p>The Windows and Android Uncensored editions share the full toolset. The Google Play edition is intentionally restricted to direct HTTPS and finite non-DRM HLS downloads.</p>
+          <p>All three editions share the full download, conversion, and Device Connect toolset. The Play Store edition pairs full parity with a single-input home screen (per-download settings appear after link entry) and minimal main Settings.</p>
         </div>
 
         <div class="table-wrap">
@@ -198,19 +202,19 @@
                 <th scope="row">Supported downloads</th>
                 <td>Spotify lookup, YouTube / YouTube Music, public Instagram, Threads, Facebook, direct HTTP/HTTPS, non-DRM HLS</td>
                 <td>Spotify lookup, YouTube / YouTube Music, public Instagram, Threads, Facebook, direct HTTP/HTTPS, non-DRM HLS</td>
-                <td>Direct public HTTPS files, multimedia files, and finite non-DRM HLS (including byte-range &amp; separate non-DRM audio muxing)</td>
+                <td>Spotify lookup, YouTube / YouTube Music, public Instagram, Threads, Facebook, direct HTTP/HTTPS, non-DRM HLS (byte-range &amp; audio muxing)</td>
               </tr>
               <tr>
                 <th scope="row">External engines</th>
                 <td>Managed <code>yt-dlp</code>, <code>Deno</code>, <code>FFmpeg</code>, <code>FFprobe</code> (SHA-256 verified)</td>
                 <td>Bundled <code>youtubedl-android</code> (<code>yt-dlp</code> + FFmpeg)</td>
-                <td>None (uses OkHttp, built-in Android media codecs &amp; pure-Java <code>commons-compress</code>; no <code>yt-dlp</code> or FFmpeg)</td>
+                <td>Bundled <code>youtubedl-android</code> (<code>yt-dlp</code> + FFmpeg) with built-in Android codec fallback</td>
               </tr>
               <tr>
                 <th scope="row">Converter &amp; bulk import</th>
                 <td>Offline media, image, doc, archive converter; Telegram/CSV/JSON/TXT bulk import; Music Library</td>
                 <td>Offline image, audio/video, archive converter; bulk export import; audio Music Library scan</td>
-                <td>On-device image (PNG/JPG/WebP), media (M4A/WAV/MP4) &amp; archive (ZIP/TAR.GZ) tools; bulk link file import (no Music Library permission)</td>
+                <td>Offline image (PNG/JPG/WebP), audio/video (MP3/M4A/OPUS/FLAC/WAV/MP4/MKV/WEBM), archive (ZIP/TAR.GZ) tools; bulk export import; on-demand Music Library scan</td>
               </tr>
               <tr>
                 <th scope="row">Themes</th>
@@ -222,19 +226,19 @@
                 <th scope="row">Output storage</th>
                 <td>User-selected folder; app data in <code>%APPDATA%\Intense Media Downloader</code></td>
                 <td>Public <code>Internal Storage/Download/IMD/</code> via Scoped Storage</td>
-                <td>Public <code>Download/IntenseMediaDownloader/</code> via <code>MediaStore.Downloads</code> or app storage (no broad storage permission)</td>
+                <td>Public <code>Download/IntenseMediaDownloader/&lt;Category&gt;/</code> via <code>MediaStore.Downloads</code> (or app storage)</td>
               </tr>
               <tr>
                 <th scope="row">Device Connect</th>
                 <td><code>IMD-DC-v1</code> local Wi-Fi (off by default)</td>
                 <td><code>IMD-DC-v1</code> local Wi-Fi (off by default)</td>
-                <td><code>IMD-DC-v1</code> local Wi-Fi (in-process while open; off by default)</td>
+                <td><code>IMD-DC-v1</code> local Wi-Fi (background host service when enabled; off by default)</td>
               </tr>
               <tr>
                 <th scope="row">Updates</th>
                 <td>Signed in-app Ed25519 updater (installer)</td>
                 <td>Manual APK updates; in-app <code>yt-dlp</code> update trigger</td>
-                <td>Manual Android Studio builds until Play Store release</td>
+                <td>Manual Android Studio builds; in-app <code>yt-dlp</code> update trigger</td>
               </tr>
             </tbody>
           </table>
@@ -287,7 +291,7 @@
             <p class="product-card-platform">Android 8.0+ &middot; Play Store edition</p>
             <h3>Intense Media Downloader (Play Store)</h3>
             <p class="download-filename">com.intensesoftwares.intensemediadownloader</p>
-            <p>Separate Google Play compliant project featuring a minimal one-input workflow, full queue/history/pause/resume/retry, finite non-DRM HTTPS HLS (byte-range &amp; audio muxing), bulk link import, on-device image/media/archive tools, and in-process Wi-Fi Device Connect. <strong>Not yet published on Google Play.</strong> Both Android editions use distinct IDs and icons (clean <code>IMD</code> vs. <code>IMD+</code>) and install side by side.</p>
+            <p>Separate Android Studio project now with full Uncensored feature parity (<code>yt-dlp</code> + FFmpeg, Spotify/YouTube/Instagram/Threads/Facebook, bulk imports, Music Library scan, background-capable Device Connect, full queue/history/pause/resume/retry), paired with a single-input home screen (<code>Input link to download</code>) revealing per-download settings after link entry and minimal main Settings. <strong>Not yet published on Google Play</strong> (note: bundling <code>yt-dlp</code>/self-updaters and platform extractors carries Play Store review risk). 148.4 MB unsigned release APK verified with 21/21 unit tests and 16 KB zip alignment. Installs side by side with <code>IMD+</code>.</p>
             <div class="actions">
               <a class="button button-secondary" href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/tree/main/Android/PlayStore">View source</a>
               <a class="button button-secondary" href="privacy/">Privacy Policy</a>
@@ -320,21 +324,21 @@
           </article>
           <article class="spec-item">
             <h3>Music and video</h3>
-            <p>Zero-credential Spotify metadata lookup, native YouTube Music collection resolution, Songs-filter Art Track prioritization, square artwork checks, and video output in MP4, MKV, or WebM.</p>
-            <p class="spec-meta">Windows &amp; Android Uncensored + only.</p>
+            <p>Zero-credential Spotify metadata lookup, YouTube / YouTube Music resolution, and video output in MP4, MKV, or WebM across Windows, Android Uncensored +, and Android Play Store (with per-link settings shown after entering a URL on Play Store).</p>
+            <p class="spec-meta">All three editions (Songs-filter Art Track prioritization is Windows).</p>
           </article>
           <article class="spec-item">
             <h3>Social media and bulk imports</h3>
-            <p>Anonymous-first public Instagram, Threads, and Facebook extraction with optional isolated DPAPI-encrypted cookies on Windows, plus in-memory Telegram Desktop ZIP, HTML, JSON, CSV, and TXT parsing.</p>
-            <p class="spec-meta">Windows &amp; Android Uncensored + (browser cookie import is Windows-only).</p>
+            <p>Anonymous-first public Instagram, Threads, and Facebook extraction with optional isolated DPAPI-encrypted cookies on Windows, plus in-memory Telegram Desktop ZIP, HTML, JSON, CSV, and TXT parsing across all editions.</p>
+            <p class="spec-meta">Browser cookie import is Windows-only.</p>
           </article>
           <article class="spec-item">
-            <h3>Direct HTTPS and non-DRM HLS</h3>
-            <p>SSRF-guarded direct downloads and finite unencrypted HLS playlists across all editions, including byte-range and separate non-DRM audio muxing on the Play Store edition. Live streams and encrypted/DRM playlists are refused.</p>
+            <h3>Direct HTTP/HTTPS and non-DRM HLS</h3>
+            <p>SSRF-guarded direct downloads and finite unencrypted HLS playlists across all editions, including byte-range, separate non-DRM audio muxing, and <code>yt-dlp</code> fallback for advanced non-DRM playlists on Android Play Store. Live streams and encrypted/DRM playlists are refused.</p>
           </article>
           <article class="spec-item">
             <h3>Local converter and history</h3>
-            <p>Offline media, image, document, and archive conversion on Windows; FFmpeg + image/archive tools on Android Uncensored +; and zero-binary Android codec (M4A/WAV/MP4), image (PNG/JPG/WebP), and archive (ZIP/TAR.GZ) tools on Play Store. All editions keep SQLite queues and history strictly local.</p>
+            <p>Offline media, image, document, and archive conversion on Windows; bundled FFmpeg (MP3, M4A, OPUS, FLAC, WAV, MP4, MKV, WebM), image (PNG/JPG/WebP), and archive (ZIP/TAR.GZ) tools plus on-demand Music Library scan on both Android editions (with Android codec fallback on Play Store). SQLite queues and history stay strictly local.</p>
           </article>
           <article class="spec-item">
             <h3>Device Connect and notifications</h3>

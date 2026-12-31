@@ -144,16 +144,9 @@
 
           <section id="scope">
             <h2>2. Edition scope and limitations</h2>
-            <h3>Windows Desktop and Android Uncensored (+)</h3>
-            <p>Support user-initiated downloads from public Spotify metadata matched to YouTube Music, YouTube and YouTube Music, public Instagram, Threads, and Facebook links, direct HTTP/HTTPS URLs, finite non-DRM HLS playlists, bulk export imports, offline format conversion, Music Library scanning, and local Wi-Fi Device Connect. Windows additionally supports optional DPAPI-encrypted social/YouTube cookie profiles and optional metadata enrichers.</p>
-            <h3>Android Play Store edition</h3>
-            <p>Intentionally restricted for platform compliance. Locally supports:</p>
-            <ul>
-              <li>Direct, publicly accessible <strong>HTTPS</strong> files and multimedia files where the server permits download.</li>
-              <li>Finite, unencrypted (non-DRM) <strong>HLS (<code>.m3u8</code>)</strong> playlists with publicly accessible HTTPS media segments (including <code>#EXT-X-MAP</code>, byte-range segments, variant selection, and separate non-DRM audio track muxing via Android <code>MediaExtractor</code>/<code>MediaMuxer</code>).</li>
-              <li>Local on-device image (<code>PNG</code>, <code>JPG</code>, <code>WebP</code>), media (<code>M4A</code>, <code>WAV</code>, <code>MP4</code> via built-in Android codecs), and archive (<code>ZIP</code>, <code>TAR.GZ</code>) conversion and bulk link file import via Android's Storage Access Framework.</li>
-            </ul>
-            <p>The Play Store edition does <strong>not</strong> include <code>yt-dlp</code>, bundled FFmpeg binaries, local extraction of streaming or social platforms (YouTube, YouTube Music, Spotify, Instagram, Threads, Facebook), cookie/authentication extraction, HTTP (non-HTTPS) local downloads, live HLS playlists (without <code>#EXT-X-ENDLIST</code>), encrypted/DRM HLS (<code>METHOD</code> other than <code>NONE</code>), discontinuities, low-latency partial segments, or I-frame-only playlists. On Android 15+, background <code>dataSync</code> foreground services may be limited by OS runtime quotas (up to 6 hours per rolling 24-hour window).</p>
+            <h3>Windows Desktop, Android Uncensored (+), and Android Play Store</h3>
+            <p>All three editions support user-initiated downloads from public Spotify metadata matched to YouTube Music, YouTube and YouTube Music, public Instagram, Threads, and Facebook links, direct HTTP/HTTPS URLs, finite non-DRM HLS playlists (with byte-range segments and separate non-DRM audio track muxing on Play Store), bulk export imports (ZIP, HTML, JSON, CSV, TXT, Markdown), offline image/media/archive conversion, on-demand Music Library scanning, and local Wi-Fi Device Connect (<code>IMD-DC-v1</code>). Windows additionally supports optional DPAPI-encrypted social/YouTube cookie profiles and optional metadata enrichers.</p>
+            <p>The Android Play Store edition uses a single-input home screen (<code>Input link to download</code>) that reveals per-download settings after link entry, and minimal main Settings. Note: bundling <code>yt-dlp</code>, self-updating tools, platform extractors, <code>READ_MEDIA_AUDIO</code>, and background <code>DeviceConnectHostService</code> carries Google Play review risk and may be adjusted before any public store submission. On Android 15+, background <code>dataSync</code> foreground services may be limited by OS runtime quotas (up to 6 hours per rolling 24-hour window).</p>
           </section>
 
           <section id="lawful-use">
@@ -174,7 +167,7 @@
 
           <section id="third-parties">
             <h2>6. Third-party services and external tools</h2>
-            <p>Windows and Android Uncensored + interact with external media tools such as <code>yt-dlp</code> (The Unlicense), <code>Deno</code> (MIT), and <code>FFmpeg</code>/<code>FFprobe</code> (LGPL 2.1+ or GPL 2+ depending on build), plus open-source libraries listed in <a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/blob/main/THIRD_PARTY_NOTICES.md">THIRD_PARTY_NOTICES.md</a>.</p>
+            <p>All three editions interact with external media tools such as <code>yt-dlp</code> (The Unlicense) and <code>FFmpeg</code>/<code>FFprobe</code> (LGPL 2.1+ or GPL 2+ depending on build; Windows also uses <code>Deno</code> under MIT), plus open-source libraries listed in <a href="https://github.com/IntenseSoftwares/IntenseMediaDownloader/blob/main/THIRD_PARTY_NOTICES.md">THIRD_PARTY_NOTICES.md</a>.</p>
             <p>External websites and providers (including Spotify, YouTube, Meta, GitHub, MusicBrainz, Cover Art Archive, iTunes Search, or any URL host you enter) operate under their own terms and policies. Intense Softwares does not control third-party availability or changes.</p>
           </section>
 

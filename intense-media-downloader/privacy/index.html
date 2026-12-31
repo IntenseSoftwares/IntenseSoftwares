@@ -166,13 +166,13 @@
                     <th scope="row">Local history DB</th>
                     <td>SQLite (<code>intense_media.db</code>)</td>
                     <td>SQLite (<code>ImdDatabase</code> v2)</td>
-                    <td>SQLite (<code>imd_playstore.db</code>)</td>
+                    <td>SQLite (<code>imd_playstore.db</code> v2)</td>
                   </tr>
                   <tr>
                     <th scope="row">Optional cookies</th>
                     <td>Yes (DPAPI-encrypted; Spotify stripped)</td>
                     <td>No browser cookie import</td>
-                    <td>No cookies feature</td>
+                    <td>No browser cookie import</td>
                   </tr>
                   <tr>
                     <th scope="row">Clipboard monitoring</th>
@@ -190,7 +190,7 @@
                     <th scope="row">Self-updater / tool updates</th>
                     <td>GitHub Releases (Ed25519 / SHA-256)</td>
                     <td>Manual APK; optional in-app <code>yt-dlp</code> update</td>
-                    <td>None (distributed via store when published)</td>
+                    <td>Manual build; optional in-app <code>yt-dlp</code> update</td>
                   </tr>
                 </tbody>
               </table>
@@ -221,10 +221,10 @@
             </ul>
             <h3>Android Play Store edition (Intense Media Downloader)</h3>
             <ul>
-              <li>Preferences (theme, save location mode, concurrency, duplicate skipping, notification toggles, sound choice/volume, Device Connect display name/enabled flag) in <code>imd_playstore_prefs</code>.</li>
+              <li>Preferences (theme, default formats/quality, save location mode, concurrency, duplicate skipping, notification toggles, sound choice/volume, Device Connect display name/enabled flag) in <code>imd_playstore_prefs</code>.</li>
               <li>Device Connect identity key, Argon2id PIN hash/secret, device ID, and paired device metadata/shared secrets in Keystore-backed <code>EncryptedSharedPreferences</code> (<code>imd_playstore_dc_secure</code>), falling back to app-private <code>imd_playstore_dc_fallback</code> only if Keystore fails.</li>
-              <li>Download queue, progress, history, and Device Connect transfer records in local SQLite (<code>imd_playstore.db</code>).</li>
-              <li>Downloaded and converted files saved to public <code>Download/IntenseMediaDownloader/</code> via <code>MediaStore.Downloads</code> (API 29+), or app-specific storage (internal folder name retained for compatibility with existing installs).</li>
+              <li>Download queue, progress, per-job save location, history, and Device Connect transfer records in local SQLite (<code>imd_playstore.db</code> schema v2).</li>
+              <li>Downloaded and converted files saved to public <code>Download/IntenseMediaDownloader/&lt;Category&gt;/</code> via <code>MediaStore.Downloads</code> (API 29+), Android 8–9 public Downloads (when writable), or app-specific storage (internal folder name retained for compatibility with existing installs).</li>
               <li>Backups and device-to-device transfers are disabled via <code>android:allowBackup="false"</code>, <code>backup_rules.xml</code>, and <code>data_extraction_rules.xml</code>.</li>
             </ul>
           </section>
@@ -259,12 +259,12 @@
             <h2>7. Direct third-party network requests</h2>
             <p>Your device connects directly to external services (or via an optional HTTP/SOCKS proxy configured on Windows) depending on the edition and actions you choose:</p>
             <ul>
-              <li><strong>Spotify public metadata (Windows &amp; Android Uncensored +):</strong> <code>open.spotify.com</code>, <code>spotify.link</code>, <code>i.scdn.co</code> via public oEmbed/embed endpoints with no API keys, login, or cookies.</li>
-              <li><strong>YouTube &amp; YouTube Music (Windows &amp; Android Uncensored +):</strong> <code>www.youtube.com</code>, <code>music.youtube.com</code>, <code>youtu.be</code>, <code>i.ytimg.com</code>, <code>yt3.googleusercontent.com</code> for resolving tracks, collections, formats, artwork, and media streams.</li>
-              <li><strong>Public social links (Windows &amp; Android Uncensored +):</strong> <code>www.instagram.com</code>, <code>www.threads.com</code>, <code>www.threads.net</code>, <code>www.facebook.com</code>, <code>fb.watch</code>, and (on Windows) tokenless Meta oEmbed endpoints (<code>graph.facebook.com</code>, <code>graph.threads.net</code>, <code>graph.threads.com</code>) only for URLs you submit. Signed expiring CDN URLs are kept in memory on Windows and not written to SQLite or sidecars.</li>
+              <li><strong>Spotify public metadata (all editions):</strong> <code>open.spotify.com</code>, <code>spotify.link</code>, <code>i.scdn.co</code> via public oEmbed/embed endpoints with no API keys, login, or cookies.</li>
+              <li><strong>YouTube &amp; YouTube Music (all editions):</strong> <code>www.youtube.com</code>, <code>music.youtube.com</code>, <code>youtu.be</code>, <code>i.ytimg.com</code>, <code>yt3.googleusercontent.com</code> for resolving tracks, collections, formats, artwork, and media streams.</li>
+              <li><strong>Public social links (all editions):</strong> <code>www.instagram.com</code>, <code>www.threads.com</code>, <code>www.threads.net</code>, <code>www.facebook.com</code>, <code>fb.watch</code>, and (on Windows) tokenless Meta oEmbed endpoints (<code>graph.facebook.com</code>, <code>graph.threads.net</code>, <code>graph.threads.com</code>) only for URLs you submit. Signed expiring CDN URLs are kept in memory on Windows and not written to SQLite or sidecars.</li>
               <li><strong>Optional metadata enrichers (Windows only, when enabled):</strong> MusicBrainz (<code>musicbrainz.org</code>), Cover Art Archive (<code>coverartarchive.org</code>), and iTunes Search (<code>itunes.apple.com</code>).</li>
-              <li><strong>Direct and HLS URLs (all editions):</strong> Requests go directly to the exact host you submit. The Play Store edition enforces HTTPS-only (<code>usesCleartextTraffic="false"</code>) and blocks private, loopback, link-local, and multicast IP addresses.</li>
-              <li><strong>GitHub (Windows updates &amp; optional Android Uncensored + <code>yt-dlp</code> update):</strong> <code>api.github.com</code> and <code>github.com</code> for release checks and tool downloads.</li>
+              <li><strong>Direct and HLS URLs (all editions):</strong> Requests go directly to the exact host you submit over HTTP or HTTPS (via <code>network_security_config.xml</code> on both Android editions) while blocking private, loopback, link-local, and multicast IP addresses by default.</li>
+              <li><strong>GitHub (Windows updates &amp; optional Android <code>yt-dlp</code> update):</strong> <code>api.github.com</code> and <code>github.com</code> for release checks and tool downloads.</li>
             </ul>
             <p>Note: Opening Privacy Policy or Terms links from inside the app opens this static website (hosted on GitHub Pages) in your default browser.</p>
           </section>
@@ -292,11 +292,11 @@
             </ul>
             <h3>Android Play Store (<code>Android/PlayStore</code>)</h3>
             <ul>
-              <li><code>INTERNET</code>: user-requested HTTPS downloads and optional local Wi-Fi Device Connect transfers.</li>
-              <li><code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>: normal (non-runtime) permissions for optional local Wi-Fi Device Connect discovery.</li>
-              <li><code>POST_NOTIFICATIONS</code>: optional runtime permission (Android 13+) for download alerts.</li>
-              <li><code>FOREGROUND_SERVICE</code> and <code>FOREGROUND_SERVICE_DATA_SYNC</code>: keeps user-started active downloads running with a visible notification and Cancel action (stops immediately on finish/cancel/timeout).</li>
-              <li>No storage, all-files, location, contacts, camera, microphone, media-library, or account permission is requested. AndroidX adds the internal signature-level <code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>.</li>
+              <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>: user-requested downloads and optional local Wi-Fi Device Connect discovery.</li>
+              <li><code>POST_NOTIFICATIONS</code>: optional runtime permission (Android 13+) for progress, completion, failure, update, and Device Connect alerts.</li>
+              <li><code>FOREGROUND_SERVICE</code> and <code>FOREGROUND_SERVICE_DATA_SYNC</code>: keeps user-started active downloads and optional Device Connect hosting running with a visible notification (stops on finish/cancel/timeout).</li>
+              <li><code>READ_MEDIA_AUDIO</code> (Android 13+) / <code>READ_EXTERNAL_STORAGE</code> (max SDK 32): requested only when you tap <strong>Scan Device Music</strong>.</li>
+              <li><code>WRITE_EXTERNAL_STORAGE</code> (max SDK 28): saving downloads to <code>Download/IntenseMediaDownloader/</code> on Android 8 and 9 only.</li>
             </ul>
           </section>
 
@@ -305,7 +305,7 @@
             <ul>
               <li><strong>Windows:</strong> When enabled, checks GitHub Releases for <code>yt-dlp/yt-dlp</code> (or nightly), <code>denoland/deno</code>, <code>BtbN/FFmpeg-Builds</code> (optional <code>IntenseSoftwares/Intense-Projects-Libraries</code> fallback), and app updates from <code>IntenseSoftwares/IntenseMediaDownloader</code>. External tool archives are verified against SHA-256 checksums before swap; app updates verify Tauri Ed25519 signatures against the bundled public key.</li>
               <li><strong>Android Uncensored +:</strong> Bundles <code>youtubedl-android</code> (<code>yt-dlp</code> + FFmpeg), <code>OkHttp</code>, <code>BouncyCastle</code>, <code>commons-compress</code>, and AndroidX/Compose. Includes a manual <strong>Update yt-dlp</strong> button in Settings.</li>
-              <li><strong>Android Play Store:</strong> Bundles only <code>AndroidX</code> / Jetpack Compose (including <code>security-crypto</code> and <code>FileProvider</code>), Kotlin Coroutines, <code>OkHttp</code>, <code>BouncyCastle</code>, and pure-Java <code>commons-compress</code> (ZIP/TAR.GZ archives). No native extraction binaries, advertising, analytics, or self-updater SDK is bundled.</li>
+              <li><strong>Android Play Store:</strong> Bundles <code>youtubedl-android</code> (<code>yt-dlp</code> + FFmpeg <code>0.18.1</code>), <code>AndroidX</code> / Jetpack Compose (including <code>security-crypto</code> and <code>FileProvider</code>), Kotlin Coroutines, <code>OkHttp</code>, <code>BouncyCastle</code>, and pure-Java <code>commons-compress</code> (ZIP/TAR.GZ archives). Includes a manual <strong>Update</strong> button for <code>yt-dlp</code> in Settings. No advertising or analytics SDK is bundled.</li>
             </ul>
           </section>
 
@@ -325,7 +325,7 @@
               <li>Windows DPAPI encryption for imported cookies and Device Connect secrets; SHA-256 verification for downloaded tools; Ed25519 signature verification for app updates.</li>
               <li>Android Keystore-backed AES-256 encryption for Device Connect keys and secrets, with cloud backups disabled on both Android editions.</li>
               <li>SSRF guards blocking loopback/private network addresses on direct downloads by default (configurable opt-in on Windows for personal local servers).</li>
-              <li>Play Store edition enforces HTTPS-only downloads, refuses encrypted/DRM or live HLS playlists, and uses non-exported <code>FileProvider</code> grants for Open/Share actions.</li>
+              <li>Both Android editions refuse encrypted/DRM or live HLS playlists, block embedded URL credentials and private/local IPs on direct downloads, and use non-exported <code>FileProvider</code> grants for Open/Share actions.</li>
               <li>Log redaction strips cookie values, Meta session tokens, and expiring signed query parameters.</li>
             </ul>
           </section>
